@@ -1,0 +1,31 @@
+{
+  "scope": "isolated_basic",
+  "form": "Nbrn",
+  "level": 91,
+  "time_of_day": "day",
+  "seed": 16988,
+  "a000_rank": 4,
+  "items": [
+    "ram2",
+    null,
+    "ckng",
+    "rhth",
+    "rlif",
+    "klmm"
+  ],
+  "target": {
+    "type": "dummy",
+    "hp": 1000000,
+    "armor": 25
+  },
+  "commands": [
+    {
+      "tick": 134,
+      "auto_attack": false
+    },
+    {
+      "tick": 177,
+      "auto_attack": true
+    }
+  ]
+}

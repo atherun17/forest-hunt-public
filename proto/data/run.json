@@ -1,0 +1,247 @@
+{
+  "name": "바람개비 목초지",
+  "duration": 480,
+  "player_defaults": {
+    "max_hp": 120,
+    "move_speed_mps": 5.0,
+    "pickup_radius_m": 3.5,
+    "hp_regen_per_sec": 0.0,
+    "armor_flat": 0,
+    "crit_chance": 0.05,
+    "crit_damage_multiplier": 1.5,
+    "invulnerability_sec": 0.5,
+    "max_weapon_slots": 4,
+    "max_passive_slots": 6
+  },
+  "xp_curve": [
+    {
+      "level": 1,
+      "xp_to_next": 15,
+      "cumulative_xp": 0
+    },
+    {
+      "level": 2,
+      "xp_to_next": 35,
+      "cumulative_xp": 15
+    },
+    {
+      "level": 3,
+      "xp_to_next": 55,
+      "cumulative_xp": 50
+    },
+    {
+      "level": 4,
+      "xp_to_next": 75,
+      "cumulative_xp": 105
+    },
+    {
+      "level": 5,
+      "xp_to_next": 95,
+      "cumulative_xp": 180
+    },
+    {
+      "level": 6,
+      "xp_to_next": 115,
+      "cumulative_xp": 275
+    },
+    {
+      "level": 7,
+      "xp_to_next": 135,
+      "cumulative_xp": 390
+    },
+    {
+      "level": 8,
+      "xp_to_next": 155,
+      "cumulative_xp": 525
+    },
+    {
+      "level": 9,
+      "xp_to_next": 175,
+      "cumulative_xp": 680
+    },
+    {
+      "level": 10,
+      "xp_to_next": 195,
+      "cumulative_xp": 855
+    },
+    {
+      "level": 11,
+      "xp_to_next": 215,
+      "cumulative_xp": 1050
+    },
+    {
+      "level": 12,
+      "xp_to_next": 235,
+      "cumulative_xp": 1265
+    },
+    {
+      "level": 13,
+      "xp_to_next": 255,
+      "cumulative_xp": 1500
+    },
+    {
+      "level": 14,
+      "xp_to_next": 275,
+      "cumulative_xp": 1755
+    },
+    {
+      "level": 15,
+      "xp_to_next": 295,
+      "cumulative_xp": 2030
+    },
+    {
+      "level": 16,
+      "xp_to_next": 343,
+      "cumulative_xp": 2325
+    },
+    {
+      "level": 17,
+      "xp_to_next": 391,
+      "cumulative_xp": 2668
+    },
+    {
+      "level": 18,
+      "xp_to_next": 439,
+      "cumulative_xp": 3059
+    },
+    {
+      "level": 19,
+      "xp_to_next": 487,
+      "cumulative_xp": 3498
+    },
+    {
+      "level": 20,
+      "xp_to_next": 535,
+      "cumulative_xp": 3985
+    },
+    {
+      "level": 21,
+      "xp_to_next": 583,
+      "cumulative_xp": 4520
+    },
+    {
+      "level": 22,
+      "xp_to_next": 631,
+      "cumulative_xp": 5103
+    },
+    {
+      "level": 23,
+      "xp_to_next": 679,
+      "cumulative_xp": 5734
+    },
+    {
+      "level": 24,
+      "xp_to_next": 727,
+      "cumulative_xp": 6413
+    },
+    {
+      "level": 25,
+      "xp_to_next": 775,
+      "cumulative_xp": 7140
+    },
+    {
+      "level": 26,
+      "xp_to_next": 823,
+      "cumulative_xp": 7915
+    },
+    {
+      "level": 27,
+      "xp_to_next": 871,
+      "cumulative_xp": 8738
+    },
+    {
+      "level": 28,
+      "xp_to_next": 919,
+      "cumulative_xp": 9609
+    },
+    {
+      "level": 29,
+      "xp_to_next": 967,
+      "cumulative_xp": 10528
+    },
+    {
+      "level": 30,
+      "xp_to_next": 1015,
+      "cumulative_xp": 11495
+    },
+    {
+      "level": 31,
+      "xp_to_next": 1110,
+      "cumulative_xp": 12510
+    },
+    {
+      "level": 32,
+      "xp_to_next": 1205,
+      "cumulative_xp": 13620
+    },
+    {
+      "level": 33,
+      "xp_to_next": 1300,
+      "cumulative_xp": 14825
+    },
+    {
+      "level": 34,
+      "xp_to_next": 1395,
+      "cumulative_xp": 16125
+    },
+    {
+      "level": 35,
+      "xp_to_next": 1490,
+      "cumulative_xp": 17520
+    },
+    {
+      "level": 36,
+      "xp_to_next": 1585,
+      "cumulative_xp": 19010
+    },
+    {
+      "level": 37,
+      "xp_to_next": 1680,
+      "cumulative_xp": 20595
+    },
+    {
+      "level": 38,
+      "xp_to_next": 1775,
+      "cumulative_xp": 22275
+    },
+    {
+      "level": 39,
+      "xp_to_next": 1870,
+      "cumulative_xp": 24050
+    },
+    {
+      "level": 40,
+      "xp_to_next": null,
+      "cumulative_xp": 25920
+    }
+  ],
+  "starting_bracelet": {
+    "radius_m": 2.5,
+    "hit_radius_m": 0.45,
+    "orbit_speed_rps": 0.55,
+    "damage": 10,
+    "repeat_hit_sec": 0.85
+  },
+  "gem_speed": 9.5,
+  "supplies": {
+    "recover": {
+      "name": "생명의 이슬",
+      "description": "떨어진 체력을 즉시 회복한다.",
+      "detail": "체력 35 회복",
+      "amount": 35
+    },
+    "pulse": {
+      "name": "별빛 파동",
+      "description": "주변의 적에게 별빛을 터뜨린다.",
+      "detail": "반경 5 안의 적에게 피해 40",
+      "amount": 40,
+      "radius": 5
+    },
+    "ward": {
+      "name": "수호의 잎",
+      "description": "잠시 적의 공격을 막아 준다.",
+      "detail": "4초 동안 피해 방지",
+      "amount": 4
+    }
+  }
+}

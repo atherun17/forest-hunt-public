@@ -1,0 +1,13 @@
+M4-A17 로고와 타이틀 배경
+
+로고
+- 레터링의 바탕은 Adobe Source Han Serif K Bold 2.003R (본명조 Bold)다.
+- 원본: https://github.com/adobe-fonts/source-han-serif/blob/2.003R/OTF/Korean/SourceHanSerifK-Bold.otf
+- 라이선스: SIL Open Font License 1.1.
+  https://github.com/adobe-fonts/source-han-serif/blob/2.003R/LICENSE.txt
+- Copyright 2017–2022 Adobe, Reserved Font Name “Source”. 이 폴더에는 해당 글꼴 바이너리가 없으며 로고는 렌더한 PNG다.
+- 자간·배치·닳은 놋쇠 질감·숫자 1의 유성 획: M4-A17 자체 제작.
+
+타이틀 배경
+- M4-A17용으로 내장 ImageGen에서 생성한 원화. 광장의 결계석은 내장 ImageGen으로 부분 인페인트했다. 전달 규격은 2560×1440 PNG다.
+- 작화 참고: docs/art/ART_ORDERS.md §15, docs/GDD.md §3.1 및 D10·D11, qa/m5_c09/10-brent.webp.

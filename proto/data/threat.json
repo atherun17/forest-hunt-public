@@ -1,0 +1,15 @@
+{
+  "damage_mult": 1.0,
+  "heal_mult": 0.5,
+  "heal_radius_m": 10.0,
+  "taunt_mult": 1.1,
+  "taunt_bonus": 10.0,
+  "discovery": 5.0,
+  "near_radius_m": 2.0,
+  "near_per_sec": 1.0,
+  "drop_radius_m": 15.0,
+  "melee_switch_mult": 1.1,
+  "ranged_switch_mult": 1.3,
+  "raid_wake_radius_m": 6.5,
+  "hero_mult": 1.0
+}

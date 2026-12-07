@@ -1,0 +1,238 @@
+{
+  "minibosses": [
+    {
+      "id": "miniboss_briar_alpha",
+      "name": "광폭한 들개 우두머리",
+      "lair": true,
+      "raid_sec": 240,
+      "hp": 4200,
+      "move_speed_mps": 3.4,
+      "contact_damage": 16,
+      "xp_drop": 120,
+      "wake_radius_m": 6.0,
+      "telegraph_counter_multiplier": 2.6,
+      "turn_radius_m": 7.0,
+      "home_regen_ratio_per_sec": 0.05,
+      "camp_strike_damage": 40,
+      "camp_strike_sec": 1.2,
+      "early_kill_xp_bonus": 0.5,
+      "guaranteed_drop": {
+        "item_id": "rare_rune_fragment",
+        "count": 2
+      },
+      "patterns": [
+        {
+          "id": "briar_lunge",
+          "telegraph_sec": 0.9,
+          "damage": 24,
+          "cooldown_sec": 5,
+          "charge_distance_m": 9.0,
+          "lane_half_width_m": 0.8,
+          "charge_speed_mps": 15.0,
+          "recover_sec": 0.6,
+          "min_range_m": 2.6,
+          "max_range_m": 9.0
+        },
+        {
+          "id": "briar_howl",
+          "telegraph_sec": 1.2,
+          "damage": 18,
+          "cooldown_sec": 7,
+          "radius_m": 4.5,
+          "slow_multiplier": 0.6,
+          "slow_sec": 2.0,
+          "max_range_m": 4.0
+        }
+      ]
+    }
+  ],
+  "boss": {
+    "id": "borg",
+    "force_taunt_duration_mult": 0.5,
+    "name": "철갑 엄니, 보르그",
+    "spawn_sec": 360,
+    "total_hp": 9600,
+    "move_speed_mps": 2.1,
+    "contact_damage": 22,
+    "collider_radius_m": 2.2,
+    "kill_reward": {
+      "item_id": "edeline_rune_core",
+      "count": 1
+    },
+    "parts": [
+      {
+        "id": "moonlit_antlers",
+        "name": "철갑 엄니",
+        "position": "front_head",
+        "model_node": "tusks",
+        "part_hp": 1600,
+        "drop_item_id": "shattered_moon_antler",
+        "drop_count_min": 1,
+        "drop_count_max": 2,
+        "break_effect": {
+          "pattern_id": "lunar_shockwave",
+          "arc_scale_multiplier": 0.75
+        },
+        "bonus_drop": {
+          "item_id": "rare_rune_fragment",
+          "count": 2
+        }
+      },
+      {
+        "id": "ancient_moss_carapace",
+        "name": "광석 등껍질",
+        "position": "top_back",
+        "model_node": "carapace",
+        "part_hp": 1600,
+        "drop_item_id": "mossy_rune_carapace",
+        "drop_count_min": 1,
+        "drop_count_max": 2,
+        "break_effect": {
+          "boss_damage_taken_multiplier_add": 0.20
+        },
+        "bonus_drop": {
+          "item_id": "rare_rune_fragment",
+          "count": 2
+        }
+      }
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "hp_ratio_min": 0.5,
+        "hp_ratio_max": 1.0,
+        "move_speed_multiplier": 1.0,
+        "pattern_cooldown_multiplier": 1.0,
+        "unlocked_patterns": [
+          "moonlit_charge",
+          "lunar_shockwave",
+          "thorny_snare"
+        ]
+      },
+      {
+        "phase": 2,
+        "hp_ratio_min": 0.0,
+        "hp_ratio_max": 0.5,
+        "move_speed_multiplier": 1.15,
+        "pattern_cooldown_multiplier": 0.8,
+        "unlocked_patterns": [
+          "moonlit_charge",
+          "lunar_shockwave",
+          "thorny_snare",
+          "ancient_rune_burst"
+        ]
+      }
+    ],
+    "patterns": [
+      {
+        "id": "moonlit_charge",
+        "name": "철갑 돌진",
+        "telegraph_sec": 1.2,
+        "damage": 28,
+        "cooldown_sec": 7.0,
+        "charge_speed_mps": 13.0,
+        "charge_distance_m": 16.0,
+        "wall_stun_sec": 1.5,
+        "recover_sec": 1.0
+      },
+      {
+        "id": "lunar_shockwave",
+        "name": "엄니 충격파",
+        "telegraph_sec": 1.0,
+        "damage": 22,
+        "cooldown_sec": 6.0,
+        "range_m": 12.0,
+        "arc_deg": 75,
+        "wave_count": 3
+      },
+      {
+        "id": "thorny_snare",
+        "name": "광석 파편 지대",
+        "telegraph_sec": 1.3,
+        "damage": 16,
+        "cooldown_sec": 9.0,
+        "zone_count": 4,
+        "zone_radius_m": 2.4,
+        "zone_duration_sec": 3.0,
+        "slow_multiplier": 0.7
+      },
+      {
+        "id": "ancient_rune_burst",
+        "name": "붉은 광석 폭발",
+        "telegraph_sec": 1.5,
+        "damage": 34,
+        "cooldown_sec": 10.0,
+        "rune_count": 6,
+        "rune_radius_m": 3.0,
+        "min_phase": 2
+      }
+    ],
+    "corpse_drops": [
+      {
+        "item_id": "rare_rune_fragment",
+        "count": 6
+      },
+      {
+        "item_id": "wardens_vine_tail",
+        "count": 2
+      }
+    ]
+  },
+  "elites": [
+    {
+      "id": "elite_horn_boar",
+      "kind": "horn_boar",
+      "count": 1,
+      "spawn_sec": 240,
+      "hp_mult": 3.6,
+      "scale_mult": 1.6,
+      "damage_mult": 1.5,
+      "speed_mult": 1.0
+    },
+    {
+      "id": "elite_briar_wolf",
+      "kind": "briar_wolf",
+      "count": 2,
+      "spawn_sec": 300,
+      "hp_mult": 3.6,
+      "scale_mult": 1.6,
+      "damage_mult": 1.5,
+      "speed_mult": 1.0
+    }
+  ],
+  "prototype_prey": [
+    {
+      "id": "mirage",
+      "kill_reward": {
+        "item_id": "mirage_glow_scale",
+        "count": 4
+      },
+      "corpse_drops": [
+        {
+          "item_id": "mirage_sinew",
+          "count": 3
+        },
+        {
+          "item_id": "mirage_fin_sap",
+          "count": 3
+        }
+      ],
+      "part_drops": [
+        "mirage_tail_fin",
+        "mirage_dorsal_fin"
+      ]
+    },
+    {
+      "id": "ark_04",
+      "kill_reward": {
+        "item_id": "akra_heart_core",
+        "count": 1
+      },
+      "corpse_drops": [],
+      "part_drops": [
+        "akra_wing_membrane",
+        "akra_core_shard"
+      ]
+    }
+  ]
+}

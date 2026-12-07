@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/third_party/teh_bucket_boar/boar.glb" id="1_body"]
+[ext_resource type="PackedScene" path="res://assets/models/a1_borg/gear_broken.glb" id="2_gear"]
+
+[ext_resource type="PackedScene" path="res://assets/models/a1_borg/coat_and_guards.glb" id="3_trim"]
+
+[node name="Borg" type="Node3D"]
+
+[node name="WildBoar" parent="." instance=ExtResource("1_body")]
+
+[node name="EncounterEquipment" parent="." instance=ExtResource("2_gear")]
+
+[node name="CoatAndHoofGuards" parent="." instance=ExtResource("3_trim")]

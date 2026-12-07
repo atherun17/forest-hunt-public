@@ -1,0 +1,7 @@
+Name: Teleport Spell
+Author: Ogrebane
+Source: https://opengameart.org/content/teleport-spell
+License: CC0 1.0 Universal
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Official page directly checked: 2026-11-27
+Archive: individual source file

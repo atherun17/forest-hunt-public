@@ -1,0 +1,155 @@
+{
+  "_설명": "MS-W01 보르그 판 동기 장면 대본(2026-11-27, 이슈 #402, 설계 docs/story/plot.md §8, 요약 GDD §4.2). 예준이 왜 브렌트를 지키고 왜 보르그를 잡는지를 '처음 한 번' 장면으로 보인다. 키는 plot §8.4의 S번호다. S1은 prologue_ko.json arrival에 끼웠다(이 파일에는 없음). S7은 발렌 영입 의뢰(M3-W01), 리나 영입 의뢰 본문은 quests_ko.json lina다. 필드: name(연대기 제목), when(뜨는 때), stops(판을 멈추는 대화 상자면 true, 말풍선·자막이면 false), cast(나오는 이), beats(차례대로). beats는 prologue와 같다: speaker+line은 대사, caption은 화면 아래 자막(말하는 이 없음), place는 장면이 옮겨 가는 자리(inn·stone·guild, 화면을 바꾸거나 짧게 어둡게 한다), objective는 장면 끝에 뜨는 목표 한 줄. 말풍선 장면(stops=false)에서 speaker 줄은 그 인물 머리 위 말풍선, caption은 판을 멈추지 않는 화면 아래 자막이다. if_side는 그 동료가 곁에 있을 때만 붙는 줄, if_not_side는 없을 때만 붙는 줄이다. 본 장면은 판 밖에 남아 다시 나오지 않고 결계석 연대기에서 다시 본다. 첫 판에서 보지 못하고 지나간 장면은 다음 판의 같은 때 처음 한 번 나온다. 예준 이름은 대사에 넣지 않는다. 되살아남·새 판·출정·귀환은 쓰지 않는다. 카일·세라는 이 판에서 영입하지 않는 마을 사람(공방 주인, 결계석지기)이다. extras는 곁들임 마을 말(plot §8.4 아래)로, 판을 멈추지 않는 말풍선이다. 상인 두 줄은 npc_lines_ko.json merchant(idle·after_borg)에도 넣었다. 풍차지기 줄은 npc_lines에 키가 없어 이 파일에만 두며, MS-C04가 목초지 풍차 곁에 풍차지기를 세울 때 쓴다. 예준 답이 있는 줄은 상대 말풍선 뒤 예준 말풍선으로 짝지어 보인다.",
+  "s2_first_morning": {
+    "name": "묽은 국과 여기부터",
+    "when": "first:day1_morning",
+    "stops": true,
+    "cast": ["yejun", "lina", "sera"],
+    "note": "프롤로그 arrival 바로 뒤, 첫 판 1일째 아침. 판 시계가 흐르기 전이다. 끝나면 바로 s3_guild_notice로 잇는다.",
+    "beats": [
+      {"place": "inn"},
+      {"caption": "이튿날 아침, 리나가 여관 문 앞에서 기다린다."},
+      {"speaker": "lina", "line": "아침 국은 입에 맞았어요?"},
+      {"speaker": "yejun", "line": "빵으로 그릇 바닥까지 싹 닦아 먹었어요!"},
+      {"speaker": "lina", "line": "에이, 묽은걸요. 목초지 길이 막혀서 고기가 안 들어와요."},
+      {"speaker": "lina", "line": "꿀도 밀도 끊겼어요. 북동쪽에 큰 놈이 내려왔대요."},
+      {"speaker": "lina", "line": "나가는 길에 결계석에도 들러요. 세라 언니가 돌봐요."},
+      {"place": "stone"},
+      {"caption": "광장 한가운데 결계석. 갈라진 틈으로 빛이 가늘게 샌다."},
+      {"speaker": "yejun", "line": "이 돌, 금 갔어요. 아파요?"},
+      {"speaker": "sera", "line": "아프다기보다… 지쳤어요. 요즘은 밤마다 빛이 약해져요."},
+      {"speaker": "sera", "line": "이 빛이 마을을 덮어 줘요. 밤 짐승이 못 넘어오게요."},
+      {"speaker": "yejun", "line": "그럼 이 빛이 꺼지면요?"},
+      {"speaker": "sera", "line": "…문 없는 집이 되겠지요."},
+      {"speaker": "yejun", "line": "세상은 너무 커서 어디부터 구할지 몰랐어요."},
+      {"speaker": "yejun", "line": "여기부터 할게요. 국 주신 데부터요."},
+      {"caption": "결계석 틈의 빛이 한 번, 아주 조금 깜박인다.", "wardstone_flicker": true},
+      {"speaker": "sera", "line": "…그렇군요. 그럼 길드부터 가 보세요."}
+    ]
+  },
+  "s3_guild_notice": {
+    "name": "엄니 그림 쪽지",
+    "when": "after:s2_first_morning",
+    "stops": true,
+    "cast": ["yejun", "valen"],
+    "note": "s2 바로 뒤, 광장 동쪽 길드 앞(영웅이 처음 서는 곳). 게시판에 보르그 쪽지가 붙어 있다. 끝나면 objective가 뜨고 첫 판 시계가 0:00부터 흐른다.",
+    "beats": [
+      {"place": "guild"},
+      {"caption": "길드 게시판에 쪽지 한 장. 엄니 달린 짐승이 크게 그려져 있다."},
+      {"speaker": "valen", "line": "북동 목초지에 엄니 달린 놈이 내려왔다. 보르그다."},
+      {"speaker": "valen", "line": "돌담을 밀고 풍차 날개를 꺾었다. 목초지 길도 막혔다."},
+      {"speaker": "yejun", "line": "국이 묽은 게 걔 때문이에요?"},
+      {"speaker": "valen", "line": "그래. 새벽 울림 뒤로 쭉 쫓았다."},
+      {"speaker": "valen", "line": "방패로 막을 순 있다. 혼자선 못 벤다. 베는 건 네 몫이다."},
+      {"speaker": "yejun", "line": "벨게요! 국도 진하게 돌려놓을게요!"},
+      {"speaker": "valen", "line": "헛소리 마라. 오늘은 흔적부터 따라가라."},
+      {"speaker": "valen", "line": "놈을 보거든 덤비지 마라. 돌아와서 말해."},
+      {"objective": "북동 목초지의 흔적 따라가기"}
+    ]
+  },
+  "s4_trails": {
+    "name": "목초지에 남은 것",
+    "when": "first:trail_found",
+    "stops": false,
+    "cast": ["yejun"],
+    "note": "1구역 흔적을 처음 찾을 때 그 흔적 자리에서 자막 한 줄. 마을 가까이에서 둥지 쪽으로 피해가 이어진다. 흔적 순서대로 trail_1~trail_4. 흔적이 3곳뿐인 판이면 trail_3을 건너뛰고 trail_4를 마지막 흔적에 쓴다. bark는 자막 뒤 예준 말풍선(넣지 않아도 된다).",
+    "trail_1": {"caption": "목초지 들머리 돌담도 밀려 있다. 발자국이 북동쪽으로 간다."},
+    "trail_2": {"caption": "풍차 날개 하나가 꺾여 풀밭에 박혀 있다.", "bark": {"speaker": "yejun", "line": "풍차가 팔을 다쳤어요!"}},
+    "trail_3": {"caption": "벌통 돌담이 파헤쳐져 있다. 흘린 꿀에 벌이 엉겨 있다."},
+    "trail_4": {"caption": "둥지 둘레 흙에서 쇳내가 난다.", "bark": {"speaker": "yejun", "line": "쇠 냄새 나요. 누가 냄비 태웠어요?"}}
+  },
+  "s5_first_night": {
+    "name": "북동쪽의 울음",
+    "when": "first:night_8_00",
+    "stops": false,
+    "cast": ["sera", "yejun"],
+    "note": "첫 판 첫 밤 8:00. 북동쪽 먼 울음 소리, 결계석 빛이 두어 번 흐려졌다 돌아온다, 광장의 주민이 집으로 들어간다. 세라는 결계석 곁 말풍선, 예준은 있는 자리 말풍선. 밤 습격 경고보다 늦게, 겹치지 않게 띄운다.",
+    "beats": [
+      {"caption": "북동쪽 멀리서 낮은 울음이 길게 번진다."},
+      {"caption": "집집마다 덧문이 닫힌다. 결계석 빛이 두어 번 흐려진다."},
+      {"speaker": "sera", "line": "빛이 약해졌어요… 다들 무서운가 봐요."},
+      {"speaker": "yejun", "line": "무서운 건 제가 잡을게요!"}
+    ]
+  },
+  "s6_borg_flees": {
+    "name": "세상보다 큰 것",
+    "when": "first:borg_flee",
+    "stops": false,
+    "cast": ["yejun", "valen"],
+    "note": "보르그 첫 조우에서 보르그가 둥지로 달아날 때(M5-C10 연출이 끝난 뒤). 발렌이 곁에 있으면 if_side, 없으면 if_not_side.",
+    "beats": [
+      {"speaker": "yejun", "line": "…저거, 세상보다 커요."}
+    ],
+    "if_side": {
+      "valen": [
+        {"speaker": "valen", "line": "봤으면 됐다. 다음엔 둘이 간다."}
+      ]
+    },
+    "if_not_side": [
+      {"speaker": "yejun", "line": "덤비지 말랬어요. 일단 가서 말할게요!"}
+    ]
+  },
+  "s8_borg_down": {
+    "name": "국 약속",
+    "when": "first:hunt_borg",
+    "stops": false,
+    "cast": ["yejun"],
+    "note": "보르그 첫 토벌 순간, 쓰러지는 연출 뒤 예준 말풍선 한 줄. s3의 '국도 진하게 돌려놓을게요'를 갚는다.",
+    "beats": [
+      {"speaker": "yejun", "line": "잡았어요! 이제 국 진해져요!"}
+    ]
+  },
+  "s9_first_pot": {
+    "name": "모여드는 불빛",
+    "when": "objective_done:recruit_lina_first_campfire",
+    "stops": true,
+    "cast": ["yejun", "lina", "valen", "kyle", "sera"],
+    "note": "토벌 뒤 첫 새벽, 리나 영입 의뢰 '결계석에 올리는 첫 냄비'의 목표(요리)를 마친 직후, 의뢰 done 줄(quests_ko.json lina)보다 앞. 첫 캠프파이어 스틸컷(still_first_campfire, M4-A15) 위에서 나온다. 결계석 빛이 고르게 환해지는 연출이 이 장면의 몫이다. 금은 메워지지 않는다(남는 것). 끝나면 리나 의뢰 done 줄(영입) → stone_talks after_borg로 잇는다.",
+    "beats": [
+      {"still": "still_first_campfire"},
+      {"caption": "냄비에서 김이 오른다. 냄새를 따라 사람들이 하나둘 모여든다.", "crowd_reveal": true},
+      {"caption": "풍차지기도, 시장 상인도, 망치를 든 채인 카일도."},
+      {"speaker": "lina", "line": "맛 봐요. 목살이 들어가니까 국이 달라졌어요!"},
+      {"speaker": "yejun", "line": "진해요! 세상에서 제일 진해요!"},
+      {"caption": "결계석 빛이 고르게 번진다. 금은 그대로인데, 빛이 덜 떨린다.", "wardstone_steady": true},
+      {"speaker": "lina", "line": "할머니가 그러셨어요. 결계석은 사람이 많이 모이면 더 환해진다고."},
+      {"speaker": "yejun", "line": "그럼 매일 모을게요. 국으로요."},
+      {"speaker": "valen", "line": "모으는 건 좋다. 냄비는 네가 들어라."}
+    ]
+  },
+  "s10_dozing": {
+    "name": "불 곁의 꾸벅잠",
+    "when": "after:stone_talk_after_borg",
+    "stops": true,
+    "cast": ["yejun", "sera"],
+    "note": "stone_talks after_borg가 끝난 뒤, 판 끝 화면 바로 앞. 마지막 caption 뒤 화면이 어두워지고 판 끝 화면(MS-C01)으로 간다. teaser는 판 끝 화면 아래에 뜨는 다음 이야기 예고 한 줄이다.",
+    "beats": [
+      {"caption": "불 곁에서 고개가 자꾸 꾸벅인다."},
+      {"speaker": "yejun", "line": "안 졸아요… 세상, 아직 덜… 구했…"},
+      {"speaker": "sera", "line": "눈 붙이세요. 깨실 땐 다 끝나 있을 거예요."},
+      {"caption": "세라가 담요를 덮어 주고, 종이에 시각을 적는다."}
+    ],
+    "teaser": "갈대 둑 너머로 무거운 발자국이 이어진다."
+  },
+  "extras": {
+    "merchant_quake": {
+      "when": "before_hunt:borg, idle",
+      "beats": [
+        {"speaker": "merchant", "line": "자네 온 날부터 땅이 울려. 장사가 영 시원찮아."},
+        {"speaker": "yejun", "line": "그럼 제가 조용하게 할게요!"}
+      ]
+    },
+    "windmill_after_borg": {
+      "when": "after_hunt:borg, 목초지 풍차 곁",
+      "beats": [
+        {"speaker": "windmill_keeper", "line": "날개 고칠 나무를 구해 와야겠구먼. 이제 길이 뚫렸으니."}
+      ]
+    },
+    "merchant_after_borg": {
+      "when": "after_hunt:borg, idle",
+      "beats": [
+        {"speaker": "merchant", "line": "그날 새벽 갈대 둑에서 자네 닮은 이를 봤어. 자네는 아니겠지. 걸음이 무거웠거든."}
+      ]
+    }
+  }
+}

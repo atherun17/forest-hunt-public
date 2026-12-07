@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "places": [
+    {
+      "id": "market",
+      "name_key": "port.places.market.name",
+      "role_key": "port.places.market.role"
+    },
+    {
+      "id": "forge",
+      "name_key": "port.places.forge.name",
+      "role_key": "port.places.forge.role"
+    },
+    {
+      "id": "guild",
+      "name_key": "port.places.guild.name",
+      "role_key": "port.places.guild.role"
+    },
+    {
+      "id": "inn",
+      "name_key": "port.places.inn.name",
+      "role_key": "port.places.inn.role"
+    },
+    {
+      "id": "hearth",
+      "name_key": "port.places.hearth.name",
+      "role_key": "port.places.hearth.role"
+    }
+  ],
+  "market": {
+    "slime_gel": {
+      "kind": "material",
+      "buy": 8,
+      "sell": 2
+    },
+    "boar_tusk": {
+      "kind": "material",
+      "buy": 12,
+      "sell": 3
+    },
+    "spore_sac": {
+      "kind": "material",
+      "buy": 10,
+      "sell": 2,
+      "recipe_market_hint": true
+    },
+    "trail_tonic": {
+      "kind": "consumable",
+      "buy": 30,
+      "sell": 7,
+      "effects": {
+        "max_hp_flat": 15
+      }
+    },
+    "wardens_vine_tail": {
+      "kind": "material",
+      "buy": 70,
+      "sell": 17
+    },
+    "wisp_ash": {
+      "kind": "material",
+      "buy": 14,
+      "sell": 3,
+      "recipe_market_hint": true
+    },
+    "stonekin_chunk": {
+      "kind": "material",
+      "buy": 18,
+      "sell": 4,
+      "recipe_market_hint": true
+    },
+    "corrupted_iron": {
+      "kind": "material",
+      "buy": 24,
+      "sell": 6,
+      "recipe_market_hint": true
+    }
+  },
+  "meals": {
+    "hunter_stew": {
+      "gold_cost": 0,
+      "materials": {
+        "wardens_vine_tail": 1
+      },
+      "effects": {
+        "max_hp_flat": 25,
+        "armor_flat": 1
+      }
+    }
+  }
+}

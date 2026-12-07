@@ -1,0 +1,15 @@
+{
+  "scope": "isolated_basic",
+  "form": "Nbrn",
+  "level": 1,
+  "time_of_day": "night",
+  "seed": 16988,
+  "a000_rank": 1,
+  "items": [
+    "rhth"
+  ],
+  "target": {
+    "type": "creep",
+    "id": "ngnb"
+  }
+}

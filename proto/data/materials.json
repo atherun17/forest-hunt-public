@@ -1,0 +1,199 @@
+{
+  "slime_gel": {
+    "id": "slime_gel",
+    "rarity": "common",
+    "source_enemy_id": "charging_stag",
+    "drop_chance": 0.15,
+    "avg_per_full_run": 65
+  },
+  "boar_tusk": {
+    "id": "boar_tusk",
+    "rarity": "common",
+    "source_enemy_id": "horn_boar",
+    "drop_chance": 0.2,
+    "avg_per_full_run": 28,
+    "combat_source_id": "horn_boar"
+  },
+  "briar_fang": {
+    "id": "briar_fang",
+    "rarity": "common",
+    "source_enemy_id": "briar_wolf",
+    "drop_chance": 0.2,
+    "avg_per_full_run": 42
+  },
+  "wisp_ash": {
+    "id": "wisp_ash",
+    "rarity": "common",
+    "source_enemy_id": "ruins_wisp",
+    "drop_chance": 0.22,
+    "avg_per_full_run": 36
+  },
+  "stonekin_chunk": {
+    "id": "stonekin_chunk",
+    "rarity": "common",
+    "source_enemy_id": "cracked_stonekin",
+    "drop_chance": 0.28,
+    "avg_per_full_run": 32
+  },
+  "spore_sac": {
+    "id": "spore_sac",
+    "rarity": "common",
+    "source_enemy_id": "spore_puff",
+    "drop_chance": 0.25,
+    "avg_per_full_run": 24
+  },
+  "corrupted_iron": {
+    "id": "corrupted_iron",
+    "rarity": "common",
+    "source_enemy_id": "corrupted_rune_knight",
+    "drop_chance": 0.6,
+    "avg_per_full_run": 14
+  },
+  "rare_rune_fragment": {
+    "id": "rare_rune_fragment",
+    "rarity": "rare",
+    "source_enemy_id": "corrupted_rune_knight_and_miniboss",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 21
+  },
+  "shattered_moon_antler": {
+    "id": "shattered_moon_antler",
+    "rarity": "boss_part",
+    "source_enemy_id": "borg_moonlit_antlers",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 1.5
+  },
+  "mossy_rune_carapace": {
+    "id": "mossy_rune_carapace",
+    "rarity": "boss_part",
+    "source_enemy_id": "borg_ancient_moss_carapace",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 1.5
+  },
+  "wardens_vine_tail": {
+    "id": "wardens_vine_tail",
+    "rarity": "boss_part",
+    "source_enemy_id": "borg",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 2.0
+  },
+  "edeline_rune_core": {
+    "id": "edeline_rune_core",
+    "rarity": "boss_core",
+    "source_enemy_id": "borg",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 1.0
+  },
+  "ancient_alloy_shard": {
+    "id": "ancient_alloy_shard",
+    "rarity": "boss_part",
+    "source_enemy_id": "akra",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 4
+  },
+  "reed_lizard_scale": {
+    "id": "reed_lizard_scale",
+    "rarity": "common",
+    "source_enemy_id": "reed_lizard",
+    "drop_chance": 0.22,
+    "avg_per_full_run": 36
+  },
+  "mistfrog_gland": {
+    "id": "mistfrog_gland",
+    "rarity": "common",
+    "source_enemy_id": "fog_frog",
+    "drop_chance": 0.25,
+    "avg_per_full_run": 30
+  },
+  "leech_jelly": {
+    "id": "leech_jelly",
+    "rarity": "common",
+    "source_enemy_id": "leech_swarm",
+    "drop_chance": 0.12,
+    "avg_per_full_run": 26
+  },
+  "mutant_wing": {
+    "id": "mutant_wing",
+    "rarity": "common",
+    "source_enemy_id": "wing_mutant",
+    "drop_chance": 0.22,
+    "avg_per_full_run": 30
+  },
+  "ore_beetle_shard": {
+    "id": "ore_beetle_shard",
+    "rarity": "common",
+    "source_enemy_id": "ore_beetle",
+    "drop_chance": 0.28,
+    "avg_per_full_run": 24
+  },
+  "old_toad_wart": {
+    "id": "old_toad_wart",
+    "rarity": "boss_part",
+    "source_enemy_id": "miniboss_old_toad",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 1
+  },
+  "warden_hound_core": {
+    "id": "warden_hound_core",
+    "rarity": "boss_part",
+    "source_enemy_id": "miniboss_gate_hound",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 1
+  },
+  "mirage_glow_scale": {
+    "id": "mirage_glow_scale",
+    "rarity": "boss_part",
+    "source_enemy_id": "miraju",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 4
+  },
+  "mirage_sinew": {
+    "id": "mirage_sinew",
+    "rarity": "boss_part",
+    "source_enemy_id": "miraju",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 3
+  },
+  "mirage_fin_sap": {
+    "id": "mirage_fin_sap",
+    "rarity": "boss_part",
+    "source_enemy_id": "miraju",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 3
+  },
+  "mirage_dorsal_fin": {
+    "id": "mirage_dorsal_fin",
+    "rarity": "boss_part",
+    "source_enemy_id": "miraju_dorsal_fin",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 1
+  },
+  "mirage_tail_fin": {
+    "id": "mirage_tail_fin",
+    "rarity": "boss_part",
+    "source_enemy_id": "miraju_tail",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 1
+  },
+  "akra_heart_core": {
+    "id": "akra_heart_core",
+    "rarity": "boss_core",
+    "source_enemy_id": "akra",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 1
+  },
+  "akra_wing_membrane": {
+    "id": "akra_wing_membrane",
+    "rarity": "boss_part",
+    "source_enemy_id": "akra_wing_membranes",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 1
+  },
+  "akra_core_shard": {
+    "id": "akra_core_shard",
+    "rarity": "boss_part",
+    "source_enemy_id": "akra_thorax_core",
+    "drop_chance": 1.0,
+    "avg_per_full_run": 1
+  }
+}

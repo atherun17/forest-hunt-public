@@ -1,0 +1,817 @@
+{
+  "_meta": {
+    "note": "M5-D01 구역 2·3 도감표. 게임이 아직 읽지 않는다(enemies.json은 도감·스폰표가 훑으므로 별도 파일). 필드 이름은 enemies.json·encounters.json·run_rules.json prey를 따른다. 소재 id는 gear.json·cooking.json·evolutions.json과 같다.",
+    "difficulty": "HP와 피해는 보통 난이도 기준값이다. 쉬움/보통 배율은 1구역처럼 difficulties.json에서 런타임에 곱한다.",
+    "telegraph_floor_sec": 0.45,
+    "scaling_vs_zone1": {
+      "mob_avg_hp": {
+        "meadow": 84.7,
+        "reedwood": 117.7,
+        "citadel": 148.7
+      },
+      "miniboss_hp": {
+        "meadow": 4200,
+        "reedwood": 6400,
+        "citadel": 9000
+      },
+      "big_prey_hp": {
+        "meadow": 9600,
+        "reedwood": 14400,
+        "citadel": 20000
+      },
+      "miniboss_contact_damage": {
+        "meadow": 16,
+        "reedwood": 20,
+        "citadel": 26
+      },
+      "big_prey_contact_damage": {
+        "meadow": 22,
+        "reedwood": 28,
+        "citadel": 34
+      }
+    },
+    "pattern_roles": {
+      "big_attack": "예고가 분명한 큰 공격(2)",
+      "movement": "이동기(1)",
+      "phase_change": "체력 50%에서 바뀌는 패턴(1, replaces가 대체 대상)",
+      "enrage": "분노(1)"
+    },
+    "new_vs_zone1": [
+      "enemies.<id>.attacks[] (1구역은 평평한 필드: dash_telegraph_sec, melee_damage 등)",
+      "zone",
+      "group_size",
+      "hover_range_m",
+      "minibosses[].role",
+      "minibosses[].drops",
+      "big_prey[].patterns[].role / weakened_by_part",
+      "big_prey[].parts[].break_effect.look",
+      "big_prey[].enrage",
+      "big_prey[].nest_id / flee_hp_ratio / flee_speed_mult (1구역은 run_rules.json prey)",
+      "big_prey[].intro_sec / intro_title / id_plate (1구역은 run_rules.json prey.intro_sec_min/max)",
+      "big_prey[].skill_id / skill_name",
+      "phases[].phase = \"enrage\""
+    ]
+  },
+  "enemies": {
+    "reed_lizard": {
+      "id": "reed_lizard",
+      "name": "수초 도마뱀",
+      "zone": "reedwood",
+      "role": "lasher",
+      "hp": 121,
+      "move_speed_mps": 3.0,
+      "contact_damage": 0,
+      "xp_drop": 6,
+      "spawn_start_sec": 0,
+      "collider_radius_m": 0.5,
+      "warning_cue": "cry_lizard",
+      "group_size": [
+        1,
+        2
+      ],
+      "attacks": [
+        {
+          "id": "tongue_lash",
+          "kind": "ranged_line",
+          "telegraph_sec": 0.8,
+          "damage": 14,
+          "cooldown_sec": 4.0,
+          "range_m": 5.5,
+          "lane_half_width_m": 0.5,
+          "recover_sec": 0.7
+        }
+      ],
+      "drops": [
+        {
+          "material_id": "reed_lizard_scale",
+          "chance": 0.22,
+          "count": 1
+        }
+      ]
+    },
+    "fog_frog": {
+      "id": "fog_frog",
+      "name": "독안개 개구리",
+      "zone": "reedwood",
+      "role": "poison_cloud",
+      "hp": 160,
+      "move_speed_mps": 1.8,
+      "contact_damage": 0,
+      "xp_drop": 7,
+      "spawn_start_sec": 30,
+      "collider_radius_m": 0.6,
+      "warning_cue": "cry_frog",
+      "group_size": [
+        1,
+        1
+      ],
+      "attacks": [
+        {
+          "id": "fog_burst",
+          "kind": "ground_cloud",
+          "telegraph_sec": 1.3,
+          "damage": 5,
+          "cooldown_sec": 7.0,
+          "radius_m": 2.6,
+          "cloud_sec": 4.0,
+          "tick_sec": 0.5,
+          "slow_multiplier": 0.75,
+          "max_range_m": 6.0
+        }
+      ],
+      "drops": [
+        {
+          "material_id": "mistfrog_gland",
+          "chance": 0.25,
+          "count": 1
+        }
+      ]
+    },
+    "leech_swarm": {
+      "id": "leech_swarm",
+      "name": "늪지 거머리 떼",
+      "zone": "reedwood",
+      "role": "swarm",
+      "hp": 72,
+      "move_speed_mps": 3.6,
+      "contact_damage": 0,
+      "xp_drop": 2,
+      "spawn_start_sec": 60,
+      "collider_radius_m": 0.35,
+      "warning_cue": "cry_leech",
+      "group_size": [
+        5,
+        8
+      ],
+      "attacks": [
+        {
+          "id": "leech_latch",
+          "kind": "melee",
+          "telegraph_sec": 0.6,
+          "damage": 6,
+          "cooldown_sec": 2.0,
+          "reach_m": 1.0,
+          "slow_multiplier": 0.8,
+          "slow_sec": 2.0
+        }
+      ],
+      "drops": [
+        {
+          "material_id": "leech_jelly",
+          "chance": 0.12,
+          "count": 1
+        }
+      ]
+    },
+    "ruin_hound": {
+      "id": "ruin_hound",
+      "name": "유적 경비 하운드",
+      "zone": "citadel",
+      "role": "armored_rusher",
+      "hp": 187,
+      "move_speed_mps": 3.8,
+      "dash_speed_mps": 9.0,
+      "contact_damage": 0,
+      "xp_drop": 10,
+      "spawn_start_sec": 0,
+      "collider_radius_m": 0.6,
+      "warning_cue": "cry_hound",
+      "group_size": [
+        2,
+        3
+      ],
+      "attacks": [
+        {
+          "id": "guard_lunge",
+          "kind": "dash",
+          "telegraph_sec": 0.7,
+          "damage": 18,
+          "cooldown_sec": 4.5,
+          "charge_distance_m": 7.0,
+          "lane_half_width_m": 0.7,
+          "recover_sec": 0.6
+        },
+        {
+          "id": "alarm_howl",
+          "kind": "ally_buff",
+          "telegraph_sec": 1.0,
+          "damage": 0,
+          "cooldown_sec": 12.0,
+          "radius_m": 6.0,
+          "ally_speed_multiplier": 1.2,
+          "buff_sec": 4.0
+        }
+      ],
+      "drops": [
+        {
+          "material_id": "corrupted_iron",
+          "chance": 0.3,
+          "count": 1
+        }
+      ]
+    },
+    "wing_mutant": {
+      "id": "wing_mutant",
+      "name": "날개 변이체",
+      "zone": "citadel",
+      "role": "flier_ranged",
+      "hp": 138,
+      "move_speed_mps": 4.2,
+      "contact_damage": 0,
+      "xp_drop": 10,
+      "spawn_start_sec": 30,
+      "collider_radius_m": 0.5,
+      "warning_cue": "cry_wing",
+      "hover_range_m": [
+        5.0,
+        8.0
+      ],
+      "attacks": [
+        {
+          "id": "feather_shot",
+          "kind": "ranged_projectile",
+          "telegraph_sec": 0.8,
+          "damage": 12,
+          "cooldown_sec": 3.5,
+          "range_m": 8.0,
+          "projectile_speed_mps": 11.0
+        },
+        {
+          "id": "feather_dive",
+          "kind": "dash",
+          "telegraph_sec": 1.0,
+          "damage": 20,
+          "cooldown_sec": 8.0,
+          "charge_distance_m": 9.0,
+          "lane_half_width_m": 0.8,
+          "recover_sec": 1.0
+        }
+      ],
+      "drops": [
+        {
+          "material_id": "mutant_wing",
+          "chance": 0.22,
+          "count": 1
+        }
+      ]
+    },
+    "ore_beetle": {
+      "id": "ore_beetle",
+      "name": "자폭 광석 딱정벌레",
+      "zone": "citadel",
+      "role": "suicide_bomber",
+      "hp": 121,
+      "move_speed_mps": 3.2,
+      "contact_damage": 0,
+      "xp_drop": 7,
+      "spawn_start_sec": 60,
+      "collider_radius_m": 0.45,
+      "warning_cue": "cry_beetle",
+      "group_size": [
+        1,
+        3
+      ],
+      "attacks": [
+        {
+          "id": "ore_burst",
+          "kind": "suicide_blast",
+          "telegraph_sec": 1.4,
+          "damage": 30,
+          "cooldown_sec": 0.0,
+          "radius_m": 2.8,
+          "fuse_start_m": 1.6,
+          "dies_on_use": true,
+          "killed_early_no_blast": true
+        }
+      ],
+      "drops": [
+        {
+          "material_id": "ore_beetle_shard",
+          "chance": 0.28,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "minibosses": [
+    {
+      "id": "miniboss_old_toad",
+      "name": "갈대 굴의 늙은 두꺼비",
+      "zone": "reedwood",
+      "lair": true,
+      "raid_sec": 240,
+      "hp": 6400,
+      "move_speed_mps": 2.6,
+      "contact_damage": 20,
+      "xp_drop": 180,
+      "wake_radius_m": 6.0,
+      "telegraph_counter_multiplier": 2.6,
+      "turn_radius_m": 6.0,
+      "home_regen_ratio_per_sec": 0.05,
+      "camp_strike_damage": 52,
+      "camp_strike_sec": 1.2,
+      "early_kill_xp_bonus": 0.5,
+      "guaranteed_drop": {
+        "item_id": "rare_rune_fragment",
+        "count": 3
+      },
+      "drops": [
+        {
+          "material_id": "old_toad_wart",
+          "chance": 1.0,
+          "count": 1
+        }
+      ],
+      "patterns": [
+        {
+          "id": "tongue_whip",
+          "telegraph_sec": 1.0,
+          "damage": 28,
+          "cooldown_sec": 6,
+          "range_m": 9.0,
+          "lane_half_width_m": 0.8,
+          "recover_sec": 0.8,
+          "min_range_m": 3.0,
+          "max_range_m": 9.0
+        },
+        {
+          "id": "belly_slam",
+          "telegraph_sec": 1.3,
+          "damage": 34,
+          "cooldown_sec": 8,
+          "radius_m": 4.0,
+          "jump_distance_m": 6.0,
+          "recover_sec": 1.0,
+          "max_range_m": 7.0
+        },
+        {
+          "id": "fog_belch",
+          "telegraph_sec": 1.4,
+          "damage": 8,
+          "cooldown_sec": 10,
+          "radius_m": 4.5,
+          "cloud_sec": 3.0,
+          "tick_sec": 0.5,
+          "slow_multiplier": 0.6,
+          "max_range_m": 5.0
+        }
+      ]
+    },
+    {
+      "id": "miniboss_gate_hound",
+      "name": "성채 문지기 하운드",
+      "zone": "citadel",
+      "lair": true,
+      "raid_sec": 240,
+      "hp": 9000,
+      "move_speed_mps": 3.8,
+      "contact_damage": 26,
+      "xp_drop": 260,
+      "wake_radius_m": 7.0,
+      "telegraph_counter_multiplier": 2.6,
+      "turn_radius_m": 7.0,
+      "home_regen_ratio_per_sec": 0.05,
+      "camp_strike_damage": 64,
+      "camp_strike_sec": 1.2,
+      "early_kill_xp_bonus": 0.5,
+      "guaranteed_drop": {
+        "item_id": "rare_rune_fragment",
+        "count": 4
+      },
+      "drops": [
+        {
+          "material_id": "warden_hound_core",
+          "chance": 1.0,
+          "count": 1
+        }
+      ],
+      "patterns": [
+        {
+          "id": "gate_charge",
+          "telegraph_sec": 1.0,
+          "damage": 36,
+          "cooldown_sec": 6,
+          "charge_distance_m": 11.0,
+          "lane_half_width_m": 1.0,
+          "charge_speed_mps": 16.0,
+          "recover_sec": 0.8,
+          "min_range_m": 3.0,
+          "max_range_m": 11.0
+        },
+        {
+          "id": "rend_combo",
+          "telegraph_sec": 0.8,
+          "damage": 14,
+          "hit_count": 3,
+          "cooldown_sec": 7,
+          "reach_m": 2.2,
+          "arc_deg": 100,
+          "recover_sec": 0.9,
+          "max_range_m": 3.0
+        },
+        {
+          "id": "iron_howl",
+          "telegraph_sec": 1.2,
+          "damage": 24,
+          "cooldown_sec": 9,
+          "radius_m": 5.0,
+          "slow_multiplier": 0.6,
+          "slow_sec": 2.0,
+          "summons": {
+            "enemy_id": "ruin_hound",
+            "count": 2
+          },
+          "max_range_m": 5.0
+        }
+      ]
+    }
+  ],
+  "big_prey": [
+    {
+      "id": "miraju",
+      "name": "안개 지느러미 미라주",
+      "zone": "reedwood",
+      "role": "big_prey",
+      "flavor": "fast_slowing",
+      "total_hp": 14400,
+      "move_speed_mps": 3.4,
+      "contact_damage": 28,
+      "collider_radius_m": 2.0,
+      "intro_sec": 3.5,
+      "enrage": {
+        "hp_ratio": 0.4,
+        "or_raid_sec": 300,
+        "move_speed_multiplier": 1.2,
+        "pattern_cooldown_multiplier": 0.7,
+        "adds_pattern": "tide_rush"
+      },
+      "skill_id": "mirage_mist_field",
+      "phases": [
+        {
+          "phase": 1,
+          "hp_ratio_min": 0.5,
+          "hp_ratio_max": 1.0,
+          "move_speed_multiplier": 1.0,
+          "pattern_cooldown_multiplier": 1.0,
+          "unlocked_patterns": [
+            "tail_lash",
+            "mist_geyser",
+            "mist_dive"
+          ]
+        },
+        {
+          "phase": 2,
+          "hp_ratio_min": 0.0,
+          "hp_ratio_max": 0.5,
+          "move_speed_multiplier": 1.1,
+          "pattern_cooldown_multiplier": 0.85,
+          "unlocked_patterns": [
+            "tail_lash",
+            "mist_geyser_chain",
+            "mist_dive"
+          ],
+          "replaces": {
+            "mist_geyser": "mist_geyser_chain"
+          }
+        },
+        {
+          "phase": "enrage",
+          "unlocked_patterns": [
+            "tail_lash",
+            "mist_geyser_chain",
+            "mist_dive",
+            "tide_rush"
+          ]
+        }
+      ],
+      "patterns": [
+        {
+          "id": "tail_lash",
+          "name": "꼬리 휘감기",
+          "role": "big_attack",
+          "telegraph_sec": 1.3,
+          "damage": 32,
+          "cooldown_sec": 7.0,
+          "range_m": 9.0,
+          "arc_deg": 110,
+          "recover_sec": 1.0,
+          "weakened_by_part": "tail"
+        },
+        {
+          "id": "mist_geyser",
+          "name": "안개 물기둥",
+          "role": "big_attack",
+          "telegraph_sec": 1.5,
+          "damage": 26,
+          "cooldown_sec": 9.0,
+          "zone_count": 5,
+          "zone_radius_m": 2.6,
+          "slow_multiplier": 0.7,
+          "slow_sec": 3.0,
+          "weakened_by_part": "dorsal_fin"
+        },
+        {
+          "id": "mist_dive",
+          "name": "안개 잠수 돌진",
+          "role": "movement",
+          "telegraph_sec": 1.0,
+          "damage": 24,
+          "cooldown_sec": 9.0,
+          "charge_distance_m": 18.0,
+          "charge_speed_mps": 14.0,
+          "lane_half_width_m": 1.4,
+          "recover_sec": 1.2
+        },
+        {
+          "id": "mist_geyser_chain",
+          "name": "연쇄 물기둥",
+          "role": "phase_change",
+          "min_phase": 2,
+          "replaces": "mist_geyser",
+          "telegraph_sec": 1.5,
+          "damage": 26,
+          "cooldown_sec": 9.0,
+          "zone_count": 8,
+          "zone_radius_m": 2.6,
+          "chain_interval_sec": 0.35,
+          "slow_multiplier": 0.7,
+          "slow_sec": 3.0,
+          "weakened_by_part": "dorsal_fin"
+        },
+        {
+          "id": "tide_rush",
+          "name": "성난 물살",
+          "role": "enrage",
+          "telegraph_sec": 1.6,
+          "damage": 40,
+          "cooldown_sec": 11.0,
+          "charge_count": 3,
+          "charge_distance_m": 14.0,
+          "charge_speed_mps": 16.0,
+          "lane_half_width_m": 1.6
+        }
+      ],
+      "parts": [
+        {
+          "id": "dorsal_fin",
+          "name": "등지느러미",
+          "position": "top_back",
+          "model_node": "dorsal_fin",
+          "part_hp": 2400,
+          "drop_item_id": "mirage_dorsal_fin",
+          "drop_count_min": 1,
+          "drop_count_max": 2,
+          "break_effect": {
+            "pattern_id": "mist_geyser",
+            "zone_count_multiplier": 0.6,
+            "damage_multiplier": 0.8,
+            "look": "fin_torn"
+          },
+          "bonus_drop": {
+            "item_id": "rare_rune_fragment",
+            "count": 2
+          }
+        },
+        {
+          "id": "tail",
+          "name": "꼬리",
+          "position": "rear",
+          "model_node": "tail",
+          "part_hp": 2400,
+          "drop_item_id": "mirage_tail_fin",
+          "drop_count_min": 1,
+          "drop_count_max": 2,
+          "break_effect": {
+            "pattern_id": "tail_lash",
+            "arc_scale_multiplier": 0.7,
+            "range_scale_multiplier": 0.75,
+            "look": "tail_severed"
+          },
+          "bonus_drop": {
+            "item_id": "rare_rune_fragment",
+            "count": 2
+          }
+        }
+      ],
+      "kill_reward": {
+        "item_id": "mirage_fin_sap",
+        "count": 1
+      },
+      "corpse_drops": [
+        {
+          "item_id": "rare_rune_fragment",
+          "count": 7
+        },
+        {
+          "item_id": "mirage_glow_scale",
+          "count": 4
+        },
+        {
+          "item_id": "mirage_sinew",
+          "count": 3
+        },
+        {
+          "item_id": "mirage_fin_sap",
+          "count": 2
+        }
+      ],
+      "flee_hp_ratio": 0.3,
+      "flee_speed_mult": 1.4,
+      "nest_id": "reedwood_nest",
+      "intro_title": "안개 지느러미 미라주",
+      "id_plate": null,
+      "skill_name": "미라주의 물안개"
+    },
+    {
+      "id": "akra",
+      "name": "강철 날개 아크라",
+      "zone": "citadel",
+      "role": "big_prey",
+      "flavor": "piercing_critical",
+      "total_hp": 20000,
+      "move_speed_mps": 3.0,
+      "contact_damage": 34,
+      "collider_radius_m": 2.4,
+      "intro_sec": 4.0,
+      "enrage": {
+        "hp_ratio": 0.4,
+        "or_raid_sec": 300,
+        "move_speed_multiplier": 1.2,
+        "pattern_cooldown_multiplier": 0.75,
+        "adds_pattern": "overdrive_barrage"
+      },
+      "skill_id": "akra_steel_feather_barrage",
+      "phases": [
+        {
+          "phase": 1,
+          "hp_ratio_min": 0.5,
+          "hp_ratio_max": 1.0,
+          "move_speed_multiplier": 1.0,
+          "pattern_cooldown_multiplier": 1.0,
+          "unlocked_patterns": [
+            "steel_feather_volley",
+            "core_beam",
+            "sky_swoop"
+          ]
+        },
+        {
+          "phase": 2,
+          "hp_ratio_min": 0.0,
+          "hp_ratio_max": 0.5,
+          "move_speed_multiplier": 1.1,
+          "pattern_cooldown_multiplier": 0.85,
+          "unlocked_patterns": [
+            "feather_rain",
+            "core_beam",
+            "sky_swoop"
+          ],
+          "replaces": {
+            "steel_feather_volley": "feather_rain"
+          }
+        },
+        {
+          "phase": "enrage",
+          "unlocked_patterns": [
+            "feather_rain",
+            "core_beam",
+            "sky_swoop",
+            "overdrive_barrage"
+          ]
+        }
+      ],
+      "patterns": [
+        {
+          "id": "steel_feather_volley",
+          "name": "강철 깃 일제 사격",
+          "role": "big_attack",
+          "telegraph_sec": 1.4,
+          "damage": 30,
+          "cooldown_sec": 8.0,
+          "lane_count": 7,
+          "lane_half_width_m": 0.6,
+          "lane_length_m": 20.0,
+          "fan_deg": 90,
+          "weakened_by_part": "wing_membranes"
+        },
+        {
+          "id": "core_beam",
+          "name": "심장핵 관통광",
+          "role": "big_attack",
+          "telegraph_sec": 1.6,
+          "damage": 44,
+          "cooldown_sec": 11.0,
+          "beam_length_m": 24.0,
+          "lane_half_width_m": 0.7,
+          "sweep_deg": 40,
+          "weakened_by_part": "thorax_core"
+        },
+        {
+          "id": "sky_swoop",
+          "name": "하늘 급강하",
+          "role": "movement",
+          "telegraph_sec": 1.1,
+          "damage": 26,
+          "cooldown_sec": 9.0,
+          "charge_distance_m": 20.0,
+          "charge_speed_mps": 18.0,
+          "lane_half_width_m": 1.5,
+          "recover_sec": 1.3
+        },
+        {
+          "id": "feather_rain",
+          "name": "깃비",
+          "role": "phase_change",
+          "min_phase": 2,
+          "replaces": "steel_feather_volley",
+          "telegraph_sec": 1.4,
+          "damage": 30,
+          "cooldown_sec": 8.0,
+          "lane_count": 7,
+          "lane_half_width_m": 0.6,
+          "lane_length_m": 20.0,
+          "followup_fields": {
+            "count": 5,
+            "radius_m": 2.2,
+            "delay_sec": 1.0,
+            "damage": 18
+          },
+          "weakened_by_part": "wing_membranes"
+        },
+        {
+          "id": "overdrive_barrage",
+          "name": "과열 연사",
+          "role": "enrage",
+          "telegraph_sec": 1.6,
+          "damage": 46,
+          "cooldown_sec": 12.0,
+          "volley_count": 3,
+          "lane_count": 5,
+          "lane_half_width_m": 0.6,
+          "lane_length_m": 22.0
+        }
+      ],
+      "parts": [
+        {
+          "id": "wing_membranes",
+          "name": "양 날개막",
+          "position": "both_wings",
+          "model_node": "wings",
+          "part_hp": 3200,
+          "drop_item_id": "akra_wing_membrane",
+          "drop_count_min": 1,
+          "drop_count_max": 2,
+          "break_effect": {
+            "pattern_id": "steel_feather_volley",
+            "lane_count_multiplier": 0.55,
+            "damage_multiplier": 0.8,
+            "look": "wings_shredded"
+          },
+          "bonus_drop": {
+            "item_id": "rare_rune_fragment",
+            "count": 3
+          }
+        },
+        {
+          "id": "thorax_core",
+          "name": "흉부 코어",
+          "position": "chest",
+          "model_node": "core",
+          "part_hp": 3000,
+          "drop_item_id": "akra_core_shard",
+          "drop_count_min": 1,
+          "drop_count_max": 1,
+          "break_effect": {
+            "pattern_id": "core_beam",
+            "damage_multiplier": 0.6,
+            "telegraph_sec_add": 0.3,
+            "look": "core_exposed"
+          },
+          "bonus_drop": {
+            "item_id": "rare_rune_fragment",
+            "count": 3
+          }
+        }
+      ],
+      "kill_reward": {
+        "item_id": "akra_heart_core",
+        "count": 1
+      },
+      "corpse_drops": [
+        {
+          "item_id": "rare_rune_fragment",
+          "count": 8
+        },
+        {
+          "item_id": "ancient_alloy_shard",
+          "count": 4
+        }
+      ],
+      "flee_hp_ratio": 0.3,
+      "flee_speed_mult": 1.4,
+      "nest_id": "citadel_nest",
+      "intro_title": "강철 날개 아크라",
+      "id_plate": "ARK-04",
+      "skill_name": "강철 깃비"
+    }
+  ]
+}

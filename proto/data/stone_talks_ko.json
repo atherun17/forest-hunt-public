@@ -1,0 +1,80 @@
+{
+  "after_borg": {
+    "name": "철갑 엄니를 눕힌 새벽",
+    "when": "after_hunt:borg",
+    "cast": [
+      "yejun",
+      "valen",
+      "kyle",
+      "lina"
+    ],
+    "beats": [
+      {
+        "caption": "새벽빛이 결계석 위로 번진다."
+      },
+      {
+        "caption": "철갑 엄니 하나가 돌담에 기대어 있다."
+      },
+      {
+        "speaker": "valen",
+        "line": "엄니가 내 방패보다 두껍군. 잘 잡았다, 이방인."
+      },
+      {
+        "speaker": "yejun",
+        "line": "감사합니다! 저 하나도 안 피곤해요. 세상은 아직 덜 구했어요!"
+      },
+      {
+        "speaker": "valen",
+        "line": "헛소리 마라. 눈 밑이 시퍼렇다. 앉아서 숨부터 돌려."
+      },
+      {
+        "speaker": "kyle",
+        "line": "어라, 잠깐. 이 등껍질 안쪽 좀 봐. 뼈대 옆에 쇠가 박혔어."
+      },
+      {
+        "speaker": "kyle",
+        "line": "삼킨 게 아니야. 뼈가 쇠를 감싸고 자랐어. 처음부터 같이 큰 거지."
+      },
+      {
+        "speaker": "valen",
+        "line": "짐승 몸에 쇠라. 누가 달았다는 소리냐."
+      },
+      {
+        "speaker": "kyle",
+        "line": "달았는지 자랐는지는—몰라. 다만 이음새가 사람 솜씨 같아."
+      }
+    ],
+    "choice": [
+      {
+        "speaker": "yejun",
+        "line": "그 쇠, 먹어도 돼요? 힘 날 것 같아요!",
+        "bond": "lina",
+        "react": [
+          {
+            "speaker": "kyle",
+            "line": "먹지 마. 내가 말은 했다. 진짜로 말했다."
+          },
+          {
+            "speaker": "lina",
+            "line": "모험가님! 먹는 얘기면 이쪽이에요. 그 보따리 풀어 봐요!"
+          }
+        ]
+      },
+      {
+        "speaker": "yejun",
+        "line": "누가 달았는지 찾아요. 세상 구하는 일 맞죠?",
+        "bond": "valen",
+        "react": [
+          {
+            "speaker": "valen",
+            "line": "순서가 틀렸다. 먼저 먹고 자라. 찾는 건 그다음이다."
+          },
+          {
+            "speaker": "kyle",
+            "line": "찾을 거면 나도 낀다. 이음새는 내 몫이야."
+          }
+        ]
+      }
+    ]
+  }
+}

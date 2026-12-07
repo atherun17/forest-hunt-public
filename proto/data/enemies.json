@@ -1,0 +1,71 @@
+{
+  "_combat": {
+    "attack_slots": 3,
+    "charge_slots": 2,
+    "charge_speed_scale": 0.75,
+    "warning_floor_sec": 0.45,
+    "melee_warning_sec": 0.5,
+    "melee_start_m": 1.0,
+    "melee_reach_m": 1.2,
+    "melee_half_angle_deg": 70.0,
+    "melee_active_sec": 0.18,
+    "melee_recovery_sec": 0.65,
+    "orbit_min_m": 1.5,
+    "orbit_max_m": 2.5,
+    "sword_immunity_sec": 0.3,
+    "sword_shove_rate": 28.0,
+    "sword_splash_scale": 0.72,
+    "sword_stages": [
+      {"shove_m": 1.2, "stagger_sec": 0.25},
+      {"shove_m": 1.2, "stagger_sec": 0.25},
+      {"shove_m": 2.5, "stagger_sec": 0.45}
+    ]
+  },
+  "charging_stag": {
+    "id": "charging_stag",
+    "name": "돌진 뿔사슴",
+    "role": "charger",
+    "hp": 66,
+    "move_speed_mps": 2.4,
+    "contact_damage": 0,
+    "xp_drop": 2.18,
+    "spawn_start_sec": 0,
+    "collider_radius_m": 0.48,
+    "dash_speed_mps": 9.0,
+    "dash_telegraph_sec": 1.1,
+    "melee_damage": 8,
+    "warning_cue": "cry_deer"
+  },
+  "horn_boar": {
+    "id": "horn_boar",
+    "name": "포자 멧돼지",
+    "role": "spore_bruiser",
+    "hp": 110,
+    "move_speed_mps": 2.0,
+    "contact_damage": 0,
+    "xp_drop": 3.23,
+    "spawn_start_sec": 30,
+    "collider_radius_m": 0.6,
+    "spore_telegraph_sec": 1.2,
+    "spore_radius_m": 2.1,
+    "spore_damage": 12,
+    "spore_cooldown_sec": 5.0,
+    "melee_damage": 10,
+    "warning_cue": "cry_boar"
+  },
+  "briar_wolf": {
+    "id": "briar_wolf",
+    "name": "붉은 뿔 들개",
+    "role": "rusher",
+    "hp": 78,
+    "move_speed_mps": 3.3,
+    "dash_speed_mps": 7.0,
+    "dash_telegraph_sec": 0.8,
+    "contact_damage": 0,
+    "xp_drop": 4.25,
+    "spawn_start_sec": 90,
+    "collider_radius_m": 0.55,
+    "melee_damage": 12,
+    "warning_cue": "cry_wolf"
+  }
+}

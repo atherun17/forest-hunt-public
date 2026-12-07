@@ -1,0 +1,8 @@
+Name: Kenney Music Jingles
+Author: Kenney Vleugels (kenney.nl)
+Source page: https://kenney.nl/assets/music-jingles
+Download: music-jingles.zip via the page's public 'Continue without donating' link (kenney.nl/download-link, no login)
+License: CC0 1.0 Universal  https://creativecommons.org/publicdomain/zero/1.0/
+License text: x/License.txt (from the zip)
+Credit not required (appreciated: 'Kenney (www.kenney.nl)').
+Official page CC0 rechecked 2026-11-27 KST.

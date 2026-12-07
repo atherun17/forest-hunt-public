@@ -1,0 +1,1039 @@
+{
+  "meta": {
+    "locale": "ko",
+    "act": 1,
+    "version": "0.1.0"
+  },
+  "proper_nouns": {
+    "game_title": "유성력 412년",
+    "region_name": "실바노르 · 에델린 왕국",
+    "map_act1": "바람개비 목초지",
+    "boss_room": "바람개비 목초지 외곽",
+    "boss_borg": "철갑 엄니, 보르그",
+    "village_brent": "브렌트",
+    "kingdom_roen": "에델린 왕국"
+  },
+  "weapons": {
+    "slash": {
+      "name": "변경 검기의 호",
+      "short_desc": "용병단 검술에 지맥 파동을 실어 전방을 벱니다.",
+      "level_cards": {
+        "1": "피해 {dmg}, 쿨 {cd}초 베기",
+        "2": "피해 {dmg}, 범위 {range}m 확장",
+        "3": "검기 {count}회, 피해 {dmg}",
+        "4": "피해 {dmg}, 쿨 {cd}초 단축",
+        "5": "180도 베기, 피해 {dmg}"
+      }
+    },
+    "dagger": {
+      "name": "유성 편린 단검",
+      "short_desc": "붉은 별 파편을 깎아 만든 투척 단검을 날립니다.",
+      "level_cards": {
+        "1": "피해 {dmg} 단검 {count}개 발사",
+        "2": "단검 {count}개, 피해 {dmg}",
+        "3": "관통 {pierce}회, 쿨 {cd}초",
+        "4": "단검 {count}개, 피해 {dmg}",
+        "5": "단검 {count}개, 관통 {pierce}회"
+      }
+    },
+    "orb": {
+      "name": "선회 마도구",
+      "short_desc": "공방에서 개조한 고대 금속 구슬이 주위를 돕니다.",
+      "level_cards": {
+        "1": "구슬 {count}개 공전, 피해 {dmg}",
+        "2": "피해 {dmg}, 유지 {dur}초",
+        "3": "구슬 {count}개, 피해 {dmg}",
+        "4": "구슬 {count}개, 쿨 {cd}초",
+        "5": "구슬 {count}개, 피해 {dmg}"
+      }
+    },
+    "ancient_lightning": {
+      "name": "지맥 방전",
+      "short_desc": "대기 중 과부하된 지맥을 끌어내 벼락을 내립니다.",
+      "level_cards": {
+        "1": "낙뢰 {count}회, 피해 {dmg}",
+        "2": "낙뢰 {count}회, 피해 {dmg}",
+        "3": "피해 {dmg}, 범위 {aoe}m",
+        "4": "낙뢰 {count}회, 피해 {dmg}",
+        "5": "낙뢰 {count}회, 피해 {dmg}"
+      }
+    },
+    "thorn_whip": {
+      "name": "덩굴 철선 채찍",
+      "short_desc": "야생 덩굴에 얇은 철선을 엮어 좌우를 후려칩니다.",
+      "level_cards": {
+        "1": "피해 {dmg}, 출혈 초당 {dot}",
+        "2": "채찍 {count}갈래, 피해 {dmg}",
+        "3": "범위 {range}m, 출혈 {dot}",
+        "4": "채찍 {count}갈래, 피해 {dmg}",
+        "5": "피해 {dmg}, 출혈 초당 {dot}"
+      }
+    },
+    "sylph_flame": {
+      "name": "결계석 파편탄",
+      "short_desc": "고대 결계석의 파편을 날려 적을 쫓아 터뜨립니다.",
+      "level_cards": {
+        "1": "불꽃 {count}기 소환, 피해 {dmg}",
+        "2": "불꽃 {count}기, 피해 {dmg}",
+        "3": "피해 {dmg}, 폭발 {aoe}m",
+        "4": "불꽃 {count}기, 쿨 {cd}초",
+        "5": "불꽃 {count}기, 피해 {dmg}"
+      }
+    }
+  },
+  "passives": {
+    "keen_whetstone": {
+      "name": "용병의 숫돌",
+      "short_desc": "무기 날을 세워 모든 공격 위력을 높입니다.",
+      "level_cards": {
+        "1": "무기 피해 +{pct}%",
+        "2": "무기 피해 총 +{pct}%",
+        "3": "무기 피해 총 +{pct}%",
+        "4": "무기 피해 총 +{pct}%",
+        "5": "무기 피해 총 +{pct}%"
+      }
+    },
+    "wind_feather": {
+      "name": "목초지 순풍",
+      "short_desc": "바람을 타듯 무기 공격 주기를 앞당깁니다.",
+      "level_cards": {
+        "1": "쿨타임 -{pct}%",
+        "2": "쿨타임 총 -{pct}%",
+        "3": "쿨타임 총 -{pct}%",
+        "4": "쿨타임 총 -{pct}%",
+        "5": "쿨타임 총 -{pct}%"
+      }
+    },
+    "echo_crystal": {
+      "name": "공명 파편",
+      "short_desc": "지맥 파편이 공명해 투사체와 공격 수를 늘립니다.",
+      "level_cards": {
+        "1": "투사체·공격 +{count}",
+        "2": "투사체·공격 총 +{count}",
+        "3": "투사체·공격 총 +{count}"
+      }
+    },
+    "seal_of_expansion": {
+      "name": "마도 증폭기",
+      "short_desc": "개조 렌즈로 공격 범위와 크기를 키웁니다.",
+      "level_cards": {
+        "1": "공격 범위 +{pct}%",
+        "2": "공격 범위 총 +{pct}%",
+        "3": "공격 범위 총 +{pct}%",
+        "4": "공격 범위 총 +{pct}%",
+        "5": "공격 범위 총 +{pct}%"
+      }
+    },
+    "moonlit_stride": {
+      "name": "방랑자의 보법",
+      "short_desc": "몸을 가볍게 해 위기에서 빠르게 벗어납니다.",
+      "level_cards": {
+        "1": "이동 속도 +{pct}%",
+        "2": "이동 속도 총 +{pct}%",
+        "3": "이동 속도 총 +{pct}%",
+        "4": "이동 속도 총 +{pct}%",
+        "5": "이동 속도 총 +{pct}%"
+      }
+    },
+    "weakspot_insight": {
+      "name": "해체자의 눈",
+      "short_desc": "성수의 껍질 이음새를 노려 부위를 빨리 깹니다.",
+      "level_cards": {
+        "1": "부위 파괴력 +{pct}%",
+        "2": "부위 파괴력 총 +{pct}%",
+        "3": "부위 파괴력 총 +{pct}%",
+        "4": "부위 파괴력 총 +{pct}%",
+        "5": "부위 파괴력 총 +{pct}%"
+      }
+    },
+    "starlit_luck": {
+      "name": "유성의 가호",
+      "short_desc": "치명타 확률과 위력을 함께 끌어올립니다.",
+      "level_cards": {
+        "1": "치명 +{pct}%, 치피 +{cdmg}%",
+        "2": "치명 +{pct}%, 치피 +{cdmg}%",
+        "3": "치명 +{pct}%, 치피 +{cdmg}%",
+        "4": "치명 +{pct}%, 치피 +{cdmg}%",
+        "5": "치명 +{pct}%, 치피 +{cdmg}%"
+      }
+    },
+    "ancient_plate": {
+      "name": "낡은 제국 갑판",
+      "short_desc": "유적에서 건진 금속판으로 체력과 방어를 보강합니다.",
+      "level_cards": {
+        "1": "방어 +{armor}, 체력 +{hp}",
+        "2": "방어 +{armor}, 체력 +{hp}",
+        "3": "방어 +{armor}, 체력 +{hp}",
+        "4": "방어 +{armor}, 체력 +{hp}",
+        "5": "방어 +{armor}, 체력 +{hp}"
+      }
+    },
+    "dew_of_life": {
+      "name": "리나의 약초차",
+      "short_desc": "여관 특제 약초차 기운으로 체력이 서서히 찹니다.",
+      "level_cards": {
+        "1": "초당 체력 재생 +{val}",
+        "2": "체력 재생 총 +{val}/초",
+        "3": "체력 재생 총 +{val}/초",
+        "4": "체력 재생 총 +{val}/초",
+        "5": "체력 재생 총 +{val}/초"
+      }
+    },
+    "magnet_rune": {
+      "name": "지맥 자석",
+      "short_desc": "흩어진 별 파편과 전리품을 멀리서 끌어옵니다.",
+      "level_cards": {
+        "1": "획득 반경 +{pct}%",
+        "2": "획득 반경 총 +{pct}%",
+        "3": "획득 반경 총 +{pct}%",
+        "4": "획득 반경 총 +{pct}%",
+        "5": "획득 반경 총 +{pct}%"
+      }
+    },
+    "tablet_of_wisdom": {
+      "name": "조사단의 수첩",
+      "short_desc": "전투 기록을 정리해 경험치 획득을 늘립니다.",
+      "level_cards": {
+        "1": "경험치 획득 +{pct}%",
+        "2": "경험치 획득 총 +{pct}%",
+        "3": "경험치 획득 총 +{pct}%",
+        "4": "경험치 획득 총 +{pct}%",
+        "5": "경험치 획득 총 +{pct}%"
+      }
+    },
+    "piercing_tip": {
+      "name": "철갑 화살촉",
+      "short_desc": "변이 야수의 두꺼운 가죽을 뚫고 날아갑니다.",
+      "level_cards": {
+        "1": "관통 +{pierce}, 탄속 +{pct}%",
+        "2": "관통 +{pierce}, 탄속 +{pct}%",
+        "3": "관통 +{pierce}, 탄속 +{pct}%"
+      }
+    },
+    "resonance_bell": {
+      "name": "나루의 종소리",
+      "short_desc": "마도구와 장판, 궁 효과가 더 오래 유지됩니다.",
+      "level_cards": {
+        "1": "지속시간 +{pct}%",
+        "2": "지속시간 총 +{pct}%",
+        "3": "지속시간 총 +{pct}%",
+        "4": "지속시간 총 +{pct}%",
+        "5": "지속시간 총 +{pct}%"
+      }
+    },
+    "hunters_pouch": {
+      "name": "사냥꾼의 배낭",
+      "short_desc": "부위 파괴 전리품과 파편을 더 알뜰히 챙깁니다.",
+      "level_cards": {
+        "1": "부위재료 +{pct}%, 파편 +{frag}%",
+        "2": "부위재료 +{pct}%, 파편 +{frag}%",
+        "3": "부위재료 +{pct}%, 파편 +{frag}%"
+      }
+    }
+  },
+  "enemies": {
+    "charging_stag": {
+      "name": "돌진 뿔사슴",
+      "codex_desc": "무리 지어 곧장 달려드는 목초지의 변이 사슴입니다."
+    },
+    "horn_boar": {
+      "name": "포자 멧돼지",
+      "codex_desc": "등에 포자를 달고 다가와 포자 구름으로 발을 묶는 변이 멧돼지입니다."
+    },
+    "briar_wolf": {
+      "name": "붉은 뿔 들개",
+      "codex_desc": "적성기에 자극받아 재빠르게 덮치는 목초지 들개입니다."
+    },
+    "ruins_wisp": {
+      "name": "날개 변이체",
+      "codex_desc": "유적 상공을 날며 마력 탄환을 쏘는 변이 비행체입니다."
+    },
+    "cracked_stonekin": {
+      "name": "유적 경비 하운드",
+      "codex_desc": "묵직한 몸체로 성채 외곽을 지키는 거친 사냥개입니다."
+    },
+    "spore_puff": {
+      "name": "자폭 광석 딱정벌레",
+      "codex_desc": "가까이 다가오면 붉은 광석 열기를 터뜨리는 딱정벌레입니다."
+    },
+    "corrupted_rune_knight": {
+      "name": "정예 유적 경비 하운드",
+      "codex_desc": "단단한 광석 껍질을 두른 성채의 정예 변이 사냥개입니다."
+    }
+  },
+  "minibosses": {
+    "miniboss_briar_alpha": {
+      "name": "광폭한 붉은 뿔 들개 우두머리",
+      "codex_desc": "5분 습격 때 들개 무리를 이끄는 흉포한 우두머리입니다."
+    },
+    "miniboss_rune_commander": {
+      "name": "고대 광석 중장갑 사냥개",
+      "codex_desc": "10분 습격에 나타나는 두꺼운 광석 갑피의 거대 사냥개입니다."
+    }
+  },
+  "boss": {
+    "borg": {
+      "name": "철갑 엄니, 보르그",
+      "codex_desc": "등과 엄니에 붉은 광석이 박힌 거대 멧돼지형 성수입니다."
+    },
+    "parts": {
+      "moonlit_antlers": {
+        "name": "철갑 엄니",
+        "codex_desc": "파괴 시 전방 돌진 파동의 범위가 좁아집니다."
+      },
+      "ancient_moss_carapace": {
+        "name": "광석 등껍질",
+        "codex_desc": "파괴 시 붉은 광석 갑피가 깨져 받는 피해가 늘어납니다."
+      },
+      "briar_vine_tail": {
+        "name": "광석 박힌 등뼈",
+        "codex_desc": "파괴 시 땅을 울리는 속박 지대 개수가 절반으로 줄어듭니다."
+      }
+    }
+  },
+  "materials": {
+    "slime_gel": {
+      "name": "사슴 뿔 조각",
+      "desc": "초반 검과 기초 장비 제작에 쓰이는 단단한 뿔 조각입니다."
+    },
+    "boar_tusk": {
+      "name": "포자 멧돼지 어금니",
+      "desc": "무기 날을 다듬는 데 쓰이는 변이 멧돼지 어금니입니다."
+    },
+    "briar_fang": {
+      "name": "들개 송곳니",
+      "desc": "날카로워 단검과 화살촉 보강에 쓰입니다."
+    },
+    "wisp_ash": {
+      "name": "변이체 날개 가루",
+      "desc": "마도 팔찌 개조에 쓰이는 은은한 촉매 가루입니다."
+    },
+    "stonekin_chunk": {
+      "name": "유적 석재 파편",
+      "desc": "성채 외곽에서 떨어져 나온 단단한 돌조각입니다."
+    },
+    "warden_hound_core": {
+      "name": "우두머리 핵"
+    },
+    "spore_sac": {
+      "name": "발열 광석 껍질",
+      "desc": "열기를 품어 공방의 연료로 쓰입니다."
+    },
+    "corrupted_iron": {
+      "name": "고대 합금 편린",
+      "desc": "경비 하운드의 갑피에서 떼어낸 녹슬지 않는 금속입니다."
+    },
+    "rare_rune_fragment": {
+      "name": "적성기 결정 파편",
+      "desc": "400년 전 추락한 붉은 별의 고순도 지맥 광석입니다."
+    },
+    "shattered_moon_antler": {
+      "name": "철갑 엄니",
+      "desc": "보르그의 엄니를 부숴 얻은 붉은 광석 결정 엄니입니다."
+    },
+    "mossy_rune_carapace": {
+      "name": "성수 가죽",
+      "desc": "보르그의 등껍질에서 얻은 두껍고 질긴 성수 가죽입니다."
+    },
+    "wardens_vine_tail": {
+      "name": "보르그의 목살",
+      "desc": "여관 스튜 요리와 장비 보강에 쓰이는 성수 목살입니다."
+    },
+    "edeline_rune_core": {
+      "name": "보르그의 붉은 심핵",
+      "desc": "보르그를 쓰러뜨려 얻는 고농축 붉은 광석 핵입니다."
+    },
+    "mirage_glow_scale": {
+      "name": "미라주의 빛비늘"
+    },
+    "mirage_sinew": {
+      "name": "미라주의 힘줄"
+    },
+    "mirage_fin_sap": {
+      "name": "미라주의 지느러미 진액"
+    },
+    "mirage_dorsal_fin": {
+      "name": "미라주의 등지느러미"
+    },
+    "mirage_tail_fin": {
+      "name": "미라주의 꼬리지느러미"
+    },
+    "akra_heart_core": {
+      "name": "아크라의 심장 핵"
+    },
+    "akra_wing_membrane": {
+      "name": "아크라의 날개막"
+    },
+    "akra_core_shard": {
+      "name": "아크라의 핵 파편"
+    }
+  },
+  "facilities": {
+    "blacksmith": {
+      "name": "대장간",
+      "desc": "카일이 성수 소재로 무기와 방어구를 벼려줍니다."
+    },
+    "alchemy_lab": {
+      "name": "카일의 공방",
+      "desc": "마도 팔찌를 개조해 체력과 재굴림 횟수를 늘립니다."
+    },
+    "rune_altar": {
+      "name": "고대 결계석",
+      "desc": "세라가 돌보는 마을 중앙 결계석. 가호와 소재 교환을 엽니다."
+    },
+    "inn": {
+      "name": "여관",
+      "desc": "리나가 사냥 소재로 따뜻한 스튜 요리와 회복을 제공합니다."
+    },
+    "mercenary_guild": {
+      "name": "용병 길드",
+      "desc": "발렌이 원정 의뢰와 전투 훈련을 맡아 출격을 준비합니다."
+    }
+  },
+  "armors": {
+    "head": {
+      "name": "달빛 사냥꾼 투구",
+      "desc": "치명타와 부위 파괴력을 높이는 머리 방어구입니다."
+    },
+    "body": {
+      "name": "고대 룬 갑주",
+      "desc": "체력과 방어력, 재생력을 높이는 몸통 갑옷입니다."
+    },
+    "accessory": {
+      "name": "수호자의 부적",
+      "desc": "이동 속도·자석·경험치와 부활을 돕는 장신구입니다."
+    }
+  },
+  "ui": {
+    "companion_event": {
+      "signal": "{name}의 신호",
+      "kill_pack": "무리 처치 {n}/{total} · {time}초",
+      "gather_clues": "흔적 찾기 {n}/{total} · {time}초",
+      "hold_out": "버티기 · {time}초",
+      "protect_target": "{name} 지키기 · {time}초 · 체력 {hp}",
+      "leash_warning": "시련 구역 경계에 다가섰습니다",
+      "current_role": "현재 배치: {role}",
+      "joined": "{name} 참전",
+      "failed": "{name}의 시련 실패",
+      "side": "곁에 두기",
+      "hearth": "결계석에 남기기",
+      "roster": "동료 배치",
+      "unlocked": "영입 완료"
+    },
+    "borg_ending": {
+      "dawn": "새벽이 밝았다. 결계석 앞 첫 냄비에 모이자.",
+      "campfire": "첫 캠프파이어에 합류",
+      "title": "보르그 토벌",
+      "credits": "만든 사람",
+      "team": "유성력 412년 제작팀",
+      "contributors": "장식 원형 pzUH · 아이콘 Game-icons.net 기여자",
+      "continue": "브렌트에서 계속 사냥"
+    },
+    "recruit": {
+      "heading": "영입 의뢰",
+      "available": "의뢰 받기",
+      "ready": "발렌에게 보고",
+      "active": "의뢰 진행 중",
+      "follow": "영입 완료 · 곁에 두기",
+      "leave": "함께 사냥 중 · 대기시키기",
+      "valen_return": "발렌과의 훈련을 마쳤다. 길드 게시판에서 보고하자.",
+      "valen": {
+        "title": "돌담길의 첫 훈련",
+        "objective": "발렌과 들개 우두머리 잡기",
+        "done1": "허, 발은 제법이군. 방금 그 자리가 네 자리다.",
+        "done2": "다음은 엄니 달린 놈이다. 방패는 내가 든다."
+      },
+      "lina": {
+        "title": "결계석에 올리는 첫 냄비",
+        "locked": "보르그 첫 토벌 뒤에 받을 수 있다.",
+        "objective": "보르그 목살로 결계석 요리하기",
+        "return": "보르그 목살을 들고 새벽에 결계석으로.",
+        "cook": "리나와 첫 냄비 끓이기",
+        "done1": "발렌 아저씨가 냄비 바닥까지 긁으셨네요. 간이 맞았단 소리예요.",
+        "done2": "다음엔 저도 데려가 줘요. 모험가님 도시락은 제가 쌀게요."
+      }
+    },
+    "artifacts": {
+      "wallet": "아티팩트 [I]  ·  금화 {gold}",
+      "wallet_touch": "아티팩트  ·  금화 {gold}",
+      "weapon": "무기  ·  {name}",
+      "weapons": {"sword": "검", "unarmed": "맨손"},
+      "gold": "판 금화 {gold}"
+    },
+    "r4": {
+      "forge_ready": "제작 가능",
+      "forge_other": "다른 장비",
+      "source_hunt": "{name} 처치",
+      "source_break": "{boss} {part} 파괴",
+      "source_unknown": "획득처 미확인",
+      "models_original": "모델 전환 · 기존 모델 사용 중",
+      "models_cc0": "모델 전환 · 무료 3D 모델 사용 중",
+      "close": "닫기",
+      "short_gold": "골드 {n} 부족",
+      "short_item": "{name} {n}개 부족",
+      "ready_meal": "준비됨 · 다음 사냥에 적용",
+      "gear": "장비",
+      "market": "거래",
+      "cook_tab": "요리",
+      "altar": "결계석",
+      "more": "자세히",
+      "open_codex": "도감 열기",
+      "item_summary": "보유 {n}개",
+      "selection": "선택",
+      "pouch": "재료",
+      "cost_held": "{held} / {need}",
+      "market_unit_price": "시장 개당 {gold} G",
+      "saved_meal": "{name} 준비 완료",
+      "close_keys": "닫기",
+      "close_pad": "닫기",
+      "materials_tab": "재료",
+      "music": "음악",
+      "sfx": "효과음",
+      "cancel": "취소",
+      "pick_pad": "방향 패드로 고르기   ·   A 선택   ·   Y 다시 뽑기",
+      "pick_keys": "← → 고르기   ·   Enter 선택   ·   R 다시 뽑기",
+      "move_pad": "왼쪽 스틱 · 이동",
+      "move_keys": "WASD / 방향키 · 이동",
+      "move_touch": "화면 왼쪽을 끌어 이동 · 오른쪽 버튼으로 공격",
+      "pick_touch": "카드를 눌러서 선택",
+      "costs": "보유 / 필요",
+      "talk": "{npc} · {place}",
+      "inventory": "보유 자원",
+      "not_broken": "미파괴"
+    },
+    "hunt_defense": {"wardstone": "결계석이 습격을 막았습니다", "watchtower": "감시탑이 습격을 막았습니다", "companion": "화면 밖에서 동료가 적을 쓰러뜨렸습니다", "hero": "화면 밖에서 내 공격이 적을 쓰러뜨렸습니다"},
+    "level_up": {
+      "hunt_fit": "지금 장착과 어울림",
+      "hunt_inventory": "장착 창에서 사용",
+      "hunt_rank": "획득 즉시 랭크 {rank}",
+      "hunt_gold": "획득 즉시 금화 +10",
+      "hunt_card": "기술 카드",
+      "hunt_tag": "태그",
+      "hunt_artifact": "아티팩트",
+      "hunt_reroll": "다시 뽑기 · 하루 1회",
+      "hunt_auto": "기술 점수 자동 찍기",
+      "title": "레벨 업!",
+      "subtitle": "강화 하나를 고르세요",
+      "reroll_free": "무료 재굴림 ({count}회 남음)",
+      "reroll_gold": "재굴림 ({cost} G)",
+      "new_tag": "신규",
+      "level_tag": "Lv.{lv}"
+    },
+    "pause": {
+      "damage_numbers_enabled": "피해 숫자",
+      "screen_shake_enabled": "화면 흔들림",
+      "reduced_hitstop": "타격 멈춤 약하게",
+      "title": "잠시 멈춤",
+      "resume": "계속하기",
+      "settings": "설정",
+      "feedback": "의견 남기기"
+    },
+    "result": {
+      "clear_title": "원정 목표 달성",
+      "death_title": "쓰러졌습니다",
+      "camp_fell": "결계석이 꺼졌습니다",
+      "survival_time": "생존 시간",
+      "kill_count": "처치 수",
+      "level_reached": "도달 레벨",
+      "gold_earned": "획득 골드",
+      "materials_earned": "획득 재료",
+      "parts_broken": "파괴한 보스 부위",
+      "region_unlocked": "새 구역이 열렸습니다 · {region}",
+      "village": {
+        "title": "마을에서 할 일",
+        "available": "{place} · {item} 가능",
+        "craft": "{place} · {item} 제작 가능",
+        "upgrade": "{place} · {item} 강화 가능",
+        "with_cost": "{action} ({cost})",
+          "complete": "모든 도안을 해금했습니다.",
+        "next": "다음 목표 · {item}에 {missing} 더 필요",
+        "blueprint_owned": "해금 완료",
+        "blueprint_locked": "미해금",
+        "blueprint_unlock": "도안 해금",
+        "blueprint_available": "{place} · {item} 해금",
+        "gold": "금화 {n}개",
+        "material": "{name} {n}개"
+      }
+    },
+    "village": {
+      "title": "브렌트",
+      "back_btn": "뒤로",
+      "tab_forge": "대장간",
+      "tab_facilities": "마을 시설",
+      "tab_pity": "천장 교환",
+      "tab_codex": "도감",
+      "craft_btn": "제작",
+      "upgrade_btn": "강화",
+      "exchange_btn": "교환 ({cost} 파편)",
+      "max_level": "최고 단계",
+      "insufficient": "재료 부족",
+      "insufficient_gold": "골드 부족",
+      "insufficient_materials": "재료 부족",
+      "locked_facility": "{facility} Lv.{lv} 필요",
+      "locked_pity": "{facility} Lv.{lv} 필요",
+      "owned_gold": "보유 골드: {gold} G",
+      "section_weapons": "무기 각성·강화",
+      "section_armors": "방어구 제작",
+      "current_effect": "현재 효과",
+      "next_effect": "다음 단계",
+      "equipped_summary": "출격 적용 능력치",
+      "pity_desc": "적성기 결정 파편을 성수 소재로 교환합니다.",
+      "tier": "강화 {lv}/{max}",
+      "grade": "등급 {lv}/{max}",
+      "gold_price": "{cost} G",
+      "discount_price": "{base} G → {cost} G",
+      "no_effect": "미적용",
+      "inventory": "재료 가방",
+      "needs": "필요 재료",
+      "group_enemies": "일반 적",
+      "group_minis": "중간보스",
+      "group_boss": "보스·부위",
+      "visit_facilities": "{facility} 방문",
+      "held": "보유 {n}개",
+      "kills": "기록 {n}회",
+      "drops": "드롭 재료",
+      "summary": "무기 {weapons}  ·  방어구 {armors}  ·  시설 {facilities}",
+      "save_error": "저장하지 못했습니다. 다시 시도해 주세요.",
+      "crafted": "저장했습니다.",
+      "cost": "제작 비용",
+      "drop_none": "없음",
+      "empty_materials": "챙겨 온 재료가 없습니다.",
+      "result_gold": "획득 골드   {gold} G",
+      "reroll_key": "R  ·  {action}",
+      "facility_level": "시설 {lv}/{max}단계"
+    },
+    "tutorial": {
+      "step1_title": "1. 소재 보존과 마을",
+      "step1_body": "모은 소재는 창고에 남아 다음 날에도 이어집니다.",
+      "step2_title": "2. 대장간과 마을 시설",
+      "step2_body": "대장간에서 장비를 벼리고, 마을 시설로 힘을 다집니다.",
+      "step3_title": "3. 보르그 부위 파괴",
+      "step3_body": "보르그의 부위를 깨서 얻은 소재로 더 단단한 장비를 만듭니다.",
+      "next_btn": "다음",
+      "done_btn": "나설 준비!"
+    },
+    "effects": {
+      "damage_multiplier_add": "무기 피해 +{n}%",
+      "global_damage_multiplier_add": "전체 피해 +{n}%",
+      "cooldown_reduction_add": "재사용 시간 −{n}%",
+      "part_damage_multiplier_add": "부위 피해 +{n}%",
+      "awakened_extra_projectile": "추가 타격 +{n}",
+      "revives_per_run": "부활 +{n}회",
+      "max_hp_flat": "최대 체력 +{n}",
+      "crit_damage_multiplier_add": "치명타 피해 +{n}%",
+      "unlock_weapon_tier_5": "무기 5단 해금",
+      "hp_regen_per_sec": "체력 회복 +{n}/초",
+      "craft_gold_discount": "제작비 −{n}%",
+      "xp_gain_multiplier_add": "경험치 +{n}%",
+      "heal_efficiency_multiplier_add": "회복 효율 +{n}%",
+      "free_rerolls_per_run": "무료 재굴림 +{n}",
+      "crit_chance_add": "치명타 확률 +{n}%",
+      "unlock_weapon_tier_4": "무기 4단 해금",
+      "unlock_pity_exchange": "파편 교환 해금",
+      "pickup_radius_multiplier_add": "흡수 범위 +{n}%",
+      "armor_flat": "방어력 +{n}",
+      "move_speed_multiplier_add": "이동 속도 +{n}%",
+      "extra_projectiles": "발사·타격 +{n}",
+      "area_multiplier_add": "공격 범위 +{n}%",
+      "extra_pierce": "관통 +{n}",
+      "projectile_speed_multiplier_add": "탄속 +{n}%",
+      "duration_multiplier_add": "지속 시간 +{n}%",
+      "bonus_part_drop_chance_add": "추가 소재 확률 +{n}%",
+      "fragment_gain_multiplier_add": "파편 +{n}%"
+    },
+    "hud": {
+      "hunt_loot": "토벌 보상",
+      "break_loot": "부위 파괴   ·   {loot}",
+      "rush_warn": "몰이 습격!",
+      "rush_from": "{side}에서 몰이 습격!",
+      "creep_appeared": "외곽에 사냥감이 나타났어요",
+      "creep_tier_open": "{tier}단계 사냥터가 열렸어요!",
+      "recall": "귀환",
+      "recall_key": "[R] 귀환",
+      "recall_casting": "귀환 중 {sec}",
+      "recall_in_camp": "결계석 근처",
+      "recall_done": "결계석으로 귀환했습니다",
+      "recall_interrupted": "피격으로 귀환이 끊겼습니다",
+      "hearth_respawning": "쓰러졌습니다 · {sec}초 뒤 결계석에서 부활",
+      "hearth_revived": "결계석에서 부활했습니다 · 결계석 체력 {hp} 소모",
+      "xp_surge": "대량 경험치!",
+      "kills": "처치",
+      "hp": "체력",
+      "xp": "경험치",
+      "level": "레벨 {lv}",
+      "move": "이동",
+      "miniboss": "중간보스",
+      "phase": "{n}단계",
+      "broken": "{name} · 파괴",
+      "choose": "레벨 {lv}   ·   강화 하나를 고르세요",
+      "pick_key": "카드를 클릭하거나 숫자 1 · 2 · 3으로 선택",
+      "instant": "즉시 사용",
+      "weapons": "무기",
+      "passives": "패시브",
+      "supplies": "보급",
+      "awaken": "궁",
+      "ultimate_locked": "궁 · 레벨 {lv}에 해금",
+      "special": "필살기",
+      "special_cooldown": "재사용 대기 {sec}초",
+      "special_detail": "피해 {damage} · 범위 {radius}m",
+      "utility_meal": "도시락",
+      "utility_tonic": "도핑약",
+      "slot_ready": "준비",
+      "rage": "분노",
+      "awaken_ready": "궁 준비",
+      "auto_blade_off": "자동 끔",
+      "auto_blade_on": "자동 켬",
+      "attack": "공격",
+      "dash": "대시",
+      "slot_locked": "레벨업",
+      "unlock_dash_touch": "대시 해금! 대시 버튼으로 회피",
+      "unlock_dash_keys": "대시 해금! Space·우클릭으로 회피",
+      "unlock_awaken_touch": "궁을 열었습니다. 분노가 차면 궁 버튼을 누르세요",
+      "unlock_awaken_keys": "궁을 열었습니다. 분노가 차면 F / Y로 사용",
+      "slot_names": {
+        "dash": "대시",
+        "slash": "직검",
+        "dagger": "단검",
+        "orb": "보주",
+        "ancient_lightning": "낙뢰",
+        "thorn_whip": "가시",
+        "sylph_flame": "불꽃"
+      }
+    },
+    "start": {
+      "title": "전투 준비",
+      "subtitle": "난이도를 고르고 바로 출격하세요",
+      "begin": "전투 시작",
+      "guild_recommended": "첫 원정 추천",
+      "recommended": "첫 실행 추천 · 지원금 2배",
+      "stat_dmg": "적 공격력 ×{v}",
+      "stat_growth": "적 성장 ×{v}",
+      "stat_gold": "획득 골드 ×{v}",
+      "tiers": {
+        "easy": {
+          "name": "쉬움",
+          "desc": "여유로운 수비 · 지원금 2배"
+        },
+        "normal": {
+          "name": "보통",
+          "desc": "표준 수비 · 기본 보상"
+        }
+      }
+    },
+    "regions": {
+      "near": "가까운 숲",
+      "mid": "짙은 숲",
+      "deep": "깊은 숲",
+      "entry": "{name} · 위험 {risk}",
+      "next_story": "다음 이야기",
+      "locked_destination": "{name} · {status}",
+      "locked_direction": "{name} 방면 · {status}",
+      "hunt_destination": "{region} / {target}"
+    },
+    "checkpoint": {
+      "title": "저장된 판",
+      "resume": "이어 하기",
+      "new_run": "새로 하기",
+      "replace": "새 판을 시작하면 이 저장 지점이 지워집니다.",
+      "error": "저장 지점을 열거나 변경하지 못했습니다. 다시 시도해 주세요.",
+      "saved": "이어 하기 지점을 저장했습니다."
+    },
+    "dialogue": {
+      "hero": "모험가",
+      "chronicle": "연대기",
+      "empty": "다시 볼 대화가 없습니다.",
+      "next": "다음",
+      "skip": "건너뛰기",
+      "finish": "마치기",
+      "back": "뒤로",
+      "hunt_title": "{target} 토벌 기록",
+      "sera_hunt_record": "모험가님, {target} 토벌은 제가 적어 뒀어요. 잠깐 숨 돌리고 가세요.",
+      "return_title": "{npc} · 재방문",
+      "replay_title": "연대기 · {title}"
+    },
+    "day_clock": {
+      "clock": "{day}일째 · {phase}  {time}",
+      "day": "낮",
+      "night": "밤",
+      "dawn": "새벽",
+      "night_preview": "밤 습격까지 {time} · {gate}",
+      "night_banner": "밤 습격",
+      "wait_daylight": "다음 낮 습격 대기",
+      "raid_commander": "밤 습격 우두머리",
+      "hunt_done": "{target} 토벌 완료",
+      "hunt_again": "다음 아침에 새 흔적이 열립니다.",
+      "game_over": "결계석 파괴",
+      "clear": "봉인실 레이드 완료",
+      "survived": "{day}일째까지 생존  ·  {time}  ·  금화 +{gold}",
+      "hunted": "토벌한 사냥감",
+      "discoveries": "처음 얻은 것",
+      "none": "없음",
+      "restart": "1일째 아침에서 다시 시작",
+      "quest_board": "의뢰 게시판",
+      "quest_help": "받은 의뢰는 다음에 흔적이 열릴 때 반영됩니다.",
+      "quest_default": "다음 사냥감 · {target}",
+      "training_quest": "발렌의 훈련 의뢰 · {target}",
+      "accepted": "수락",
+      "cancel_quest": "의뢰 취소",
+      "difficulty": "새 판 난이도",
+      "next_difficulty": "새 판 난이도 · {difficulty}",
+      "zoom": "카메라 줌",
+      "dawn_talk": "새벽 대화",
+      "first_hunt_talk": "{target} 토벌 기록이 결계석에 남았습니다.",
+      "hearth_services": "결계석 시설",
+      "tonic_used": "도핑약을 유틸 2에 준비했습니다.",
+      "meal_used": "도시락을 유틸 1에 준비했습니다."
+    },
+    "trails": {
+      "count": "사냥감 흔적 {found}/{total}",
+      "clear_pack": "무리를 처치하세요",
+      "raid_gate": "습격을 {count}번 더 막으면 다음 흔적이 드러납니다",
+      "nest_objective": "둥지 발견 · 미니맵의 표식을 따라가세요",
+      "nest_found": "{target}의 둥지를 찾았습니다",
+      "kinds": {
+        "footprint": "발자국",
+        "broken_tree": "부러진 나무",
+        "bloodstain": "핏자국"
+      }
+    },
+    "camp": {
+      "label": "결계석",
+      "backlog": "쌓인 적 {count}",
+      "under_attack": "결계석이 공격받고 있어요!",
+      "warn_short": "결계석 피격!",
+      "nexus_short": "결계석",
+      "sanctuary": "성소",
+      "sanctuary_desc": "재생·피해-25%"
+    },
+    "wave": {
+      "clock": "습격 {wave} · 다음 {time}",
+      "prep_clock": "준비 시간 {time}",
+      "stage_left": "습격 {wave}/{waves} · 다음 {time}",
+      "stage_clear": "습격 {wave} 방어 완료!",
+      "goal_intro": "결계석을 지키며 {target}를 사냥하세요",
+      "goal_short": "결계석 수호 · {target} 사냥",
+      "goal_boss": "보르그 처치",
+      "preview": "다음 습격 {time} · {foe} {count} · {gate}",
+      "preview_boss": "큰 습격 {time} 전 · {gate}",
+      "salary": "보급 도착 +{gold}G",
+      "enemies_stronger": "적이 강해졌습니다!",
+      "next": "다음 습격 {time}",
+      "next_final": "최종전까지 {time}",
+      "final": "마지막 습격 · 보르그",
+      "start": "습격 {wave}",
+      "big_start": "큰 습격 {wave}",
+      "final_title": "마지막 습격",
+      "sub_1": "결계석을 지키거나 외곽에서 사냥하세요",
+      "sub_wave": "{gate}에서 {foe} {count}마리 접근",
+      "sub_5_raid": "둥지의 네임드가 결계석을 습격해요!",
+      "sub_5_elite": "정예 무리가 몰려옵니다!",
+      "sub_2": "2단계 사냥터가 열렸어요",
+      "sub_3": "모든 길목을 주시하세요",
+      "sub_3_raid": "둥지의 네임드가 결계석을 습격해요!",
+      "sub_final": "{boss} 등장!",
+      "break": "습격 방어 완료!",
+      "break_sub": "정비 시간 · 다음 습격까지 {sec}초",
+      "break_sub_final": "정비 시간 · 최종전까지 {sec}초",
+      "call": "첫 습격 부르기",
+      "call_next_label": "다음 습격 부르기",
+      "call_idle": "다음 습격 부르기",
+      "big_locked": "큰 습격 대기",
+      "call_locked": "습격 진행 중",
+      "forage": "습격 막고 사냥 보상 회복",
+      "call_key": "Enter",
+      "foe_short": {
+        "charging_stag": "뿔사슴",
+        "horn_boar": "멧돼지",
+        "briar_wolf": "늑대"
+      },
+      "gates": {
+        "northeast": "북동쪽 길목",
+        "west": "서쪽 문",
+        "east": "동쪽 문",
+        "north": "북쪽 문",
+        "south": "남쪽 문"
+      }
+    },
+    "supplies": {
+      "recover": {
+        "name": "생명의 이슬",
+        "short_desc": "떨어진 체력을 즉시 회복합니다.",
+        "detail": "체력 {amount} 회복"
+      },
+      "pulse": {
+        "name": "별빛 파동",
+        "short_desc": "주변 적에게 별빛을 터뜨립니다.",
+        "detail": "반경 {radius}m 안에 피해 {amount}"
+      },
+      "ward": {
+        "name": "수호의 잎",
+        "short_desc": "잠시 적의 공격을 막아 줍니다.",
+        "detail": "{amount}초 동안 피해 방지"
+      }
+    }
+  },
+  "hero": {
+    "default_name": "예준"
+  },
+  "port": {
+    "town": {
+      "walk": "WASD로 이동",
+      "interact": "G 또는 클릭",
+      "talk": "{name} · G 또는 클릭",
+      "leave": "거리로 나가기",
+      "arrival": "용병 길드 앞입니다.",
+      "day": "낮",
+      "night": "밤",
+      "awaken": "세라의 결계석 앞에서 깨어났습니다.",
+      "record": "지난 전투",
+      "first_walk": "WASD로 브렌트를 걸어 보세요.",
+      "first_talk": "가까운 주민에게 G를 누르거나 직접 클릭해 보세요.",
+      "walk_touch": "화면 왼쪽을 끌어 이동",
+      "tap_badge": "터치",
+      "first_walk_touch": "왼쪽 아래 막대를 밀어 브렌트를 걸어 보세요.",
+      "touch_talk": "말 걸기",
+      "talk_touch": "{name} · 말 걸기",
+      "interact_touch": "주민 곁에서 말 걸기",
+      "first_talk_touch": "가까운 주민에게 다가가 오른쪽 아래 말 걸기를 눌러 보세요.",
+      "npc": {
+        "market": "시장 상인",
+        "forge": "카일",
+        "guild": "발렌",
+        "inn": "리나",
+        "hearth": "세라"
+      },
+      "line": {
+        "market": "오, 새 얼굴이네! 잘 왔어. 물건부터 보고 값 얘기하자고.",
+        "market.again": "오, 자네 또 왔네! 오늘 들어온 물건 좀 보고 가.",
+        "forge": "어라, 잠깐— 그 손목에 찬 거, 유적 돌멩이 아니야? 가만 좀 대 봐.",
+        "forge.again": "왔네. 불에 올릴 만한 거 가져왔어?",
+        "guild": "숨은 돌렸나, 이방인. 여기가 내 길드다. 일은 게시판에 붙는다.",
+        "guild.again": "돌아왔군. 게시판부터 봐라.",
+        "inn": "왔네요, 모험가님! 손은 좀 녹았어요? 이리 앉아요!",
+        "inn.again": "어서 와요! 앉아요. 따뜻한 거 가져올게요.",
+        "hearth": "석실에서 오신 모험가님이군요… 이쪽, 빛 곁으로 오세요.",
+        "hearth.again": "다시 오셨군요. 결계석 곁에서 잠시 쉬어 가세요."
+      }
+    },
+    "places": {
+
+      "market": {
+        "name": "시장",
+        "role": "물품을 사고팔거나 현재 판에 쓸 물약을 사용합니다."
+      },
+      "forge": {
+        "name": "대장간·공방",
+        "role": "전투용품 · 도안"
+      },
+      "guild": {
+        "name": "용병 길드",
+        "role": "의뢰를 받고 새 판의 난이도를 정합니다."
+      },
+      "inn": {
+        "name": "여관",
+        "role": "먹은 요리의 효과는 새벽까지 이어집니다."
+      },
+      "hearth": {
+        "name": "고대 결계석",
+        "role": "세라가 돌보는 부활 지점입니다. 결계석을 강화하고 룬 파편을 보스 소재로 교환할 수 있습니다."
+      }
+    },
+    "hunt_targets": {
+      "borg": {"short": "보르그"},
+      "mirage": {"name": "안개 지느러미 미라주", "short": "미라주"},
+      "ark_04": {"name": "강철 날개 아크라", "short": "아크라"}
+    },
+    "stages": {
+      "meadow": {
+        "name": "바람개비 목초지",
+        "desc": "출격 가능 · 보르그 토벌 원정"
+      },
+      "reedwood": {
+        "name": "물안개 갈대숲",
+        "desc": "결계석에서 이어지는 바깥 구역"
+      },
+      "citadel": {
+        "name": "무너진 성채의 옛 터",
+        "desc": "결계석에서 이어지는 바깥 구역"
+      },
+      "seal_room": {
+        "name": "봉인실"
+      }
+    },
+    "growth": {
+      "sword": {
+        "name": "직검 영구 강화",
+        "desc": "카일이 직검을 단련합니다. 공격력이 영구히 증가합니다."
+      },
+      "bracelet": {
+        "name": "고대 마도 팔찌 개조",
+        "desc": "카일이 팔찌의 회로를 손봅니다. 기술 재사용 시간이 영구히 줄어듭니다."
+      }
+    },
+    "items": {
+      "trail_tonic": {
+        "name": "원정 강장제",
+        "desc": "다음 원정 한 번 동안 최대 체력 +15. 출격할 때 한 병을 소비합니다."
+      }
+    },
+    "meals": {
+      "hunter_stew": {
+        "name": "리나의 사냥꾼 스튜",
+        "desc": "사냥 소재를 우려낸 스튜. 다음 원정 한 번 동안 최대 체력 +25, 방어력 +1."
+      }
+    },
+    "buy": "구매 · {cost} 골드",
+    "sell": "판매 · {cost} 골드",
+    "ready": "다음 원정에 준비",
+    "ready_done": "출격 준비됨",
+    "cook": "요리 준비",
+    "meal_queued": "요리가 준비되어 있습니다",
+    "meal_none": "준비된 요리 없음",
+    "tonic_none": "준비된 소모품 없음",
+    "queued": "준비: {name}",
+    "trade_saved": "거래를 저장했습니다",
+    "prepared": "다음 원정 준비를 저장했습니다",
+    "not_owned": "보유 수량 부족",
+    "invalid": "이 작업은 허용되지 않습니다",
+    "locked_stage": "아직 출격할 수 없는 지역입니다",
+    "facilities": "시설 정비",
+    "pity": "파편 교환",
+    "codex": "사냥 도감",
+    "permanent": "직검과 팔찌 · 영구 성장",
+    "respawn": "부활 지점: 고대 결계석",
+    "tutorial": {
+      "step1_title": "브렌트 · 결계석 광장",
+      "step1_body": "광장 북쪽에는 여관이 있습니다. 거리를 따라 시장과 카일의 대장간을 둘러보고, 길드에서 발렌을 만나세요.",
+      "step2_title": "카일의 대장간·공방",
+      "step2_body": "카일이 검을 벼리고 팔찌를 손봐 주는 곳입니다. 사냥에서 모은 소재로 새 장비도 만들 수 있습니다.",
+      "step3_title": "용병 길드 · 나설 길",
+      "step3_body": "발렌이 의뢰를 걸어 두는 길드입니다. 갈 곳을 고르면 바로 나설 수 있고, 챙겨 둔 요리와 물약도 함께 가져갑니다."
+    }
+  },
+  "encounter": {
+    "den_wolf": "서리갈기 우두머리",
+    "den_boar": "바위엄니 우두머리",
+    "den_defeated": "우두머리 처치",
+    "stun": "경직",
+    "phase_2": "2단계 · 광폭화",
+    "prey_returning": "둥지로 달아나는 중",
+    "prey_healing": "둥지에서 회복 중 · 추격하세요",
+    "prey_untargetable": "공격 불가",
+    "part_broken": "{name} 파괴",
+    "patterns": {
+      "moonlit_charge": "철갑 돌진",
+      "lunar_shockwave": "엄니 충격파",
+      "thorny_snare": "광석 파편 지대",
+      "ancient_rune_burst": "붉은 광석 폭발",
+      "briar_lunge": "송곳니 돌진",
+      "briar_howl": "울부짖음"
+    },
+    "part_broken_suffix": "파괴",
+    "overtime": "보르그를 쓰러뜨리세요",
+    "asleep_mark": "Zz",
+    "named_wake": "깨어났다!",
+    "named_raid": "네임드가 결계석으로 온다!",
+    "named_down": "네임드 처치!",
+    "named_bonus": "습격 전 처치 · 경험치 +50%"
+  }
+}

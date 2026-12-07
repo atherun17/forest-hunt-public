@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "_assumptions": [
+    "진화 조건: from_skill이 최고 단계(max_level 5)이고, with_passive를 passive_min_level 이상으로 갖췄고, 공방에서 unlock을 치러 해금했을 때만 진화 카드가 뜬다. 진화하면 from_skill이 evolved 수치로 바뀐다(자리는 그대로).",
+    "passive_min_level은 2다. echo_crystal은 최대 3단계라 2로도 갖추기 쉽다.",
+    "사냥감 기술 3개(borg_tusk_charge, mirage_mist_field, akra_steel_feather_barrage)는 weapons.json에 수치가 아직 없어서 base_level5_ref를 이 문서에서 가정했다. 구현 때 weapons.json에 5단계 수치가 들어가면 그 값에 맞춰 evolved를 다시 맞춘다.",
+    "기본 기술 3개: orb, thorn_whip, ancient_lightning. 기존 초안 4개(겹고리 검기, 엄니 갈림길, 갈대 밑 물안개, 되치는 깃비)의 뜻을 지켰고 2개(갈대 꼬리 채찍, 코어 벼락)를 더했다.",
+    "부위 소재 id 대응: 옛 shattered_moon_antler는 borg_iron_tusk로, 옛 mossy_rune_carapace는 borg_back_shell로 바꾼다(materials.json·bracelet_unlocks.json의 옛 id 정리는 따로). 부위 6개는 진화 6개에 한 개씩 쓰인다.",
+    "해금 수량은 6개 모두 2개다(장비표도 부위 소재를 1~2개씩 쓰고 1막 직진 15~20판을 지키기 위함), 금화는 300~650으로 잡았다(구역이 올라갈수록 비싸다).",
+    "진화 결과의 사거리는 모두 10m 이하다.",
+    "prey skill evolved numbers are provisional until M5-D01/M2-C02(#50) fix the three prey skills' base numbers",
+    "D16(M2-D04): 해금 금화는 0이다. 옛 금화/40만큼을 그 부위 소재가 나온 구역의 잡몹 소재 두 가지에 반씩 나눠 unlock.materials에 더했다(새 키). 부위 소재 수량은 그대로다."
+  ],
+  "passive_min_level": 2,
+  "_effect_keys": {
+    "base_level5_ref": "비교용. 최고 단계 기본 수치(weapons.json, 사냥감 기술은 가정값)",
+    "evolved": "진화 뒤 수치. weapons.json levels 항목과 같은 이름(damage, cooldown_sec, projectile_count, range_m, aoe_radius_m, pierce, duration_sec, dot_damage_per_sec)을 쓴다",
+    "orbit_rps": "공전 속도(초당 바퀴). 음수는 반대 방향",
+    "outer_ring": "바깥 고리. projectile_count 개수, range_m 공전 반경, damage 한 번 피해, orbit_rps 속도",
+    "split": "at_distance_m만큼 가면 angle_deg 양옆으로 count개 갈라져 damage, range_m, pierce로 나감",
+    "spread": "안개가 초당 radius_growth_mps로 번져 max_radius_m까지 커짐",
+    "slow_linger_sec": "안개를 벗어난 뒤에도 이동 감소가 남는 시간",
+    "slow_ratio": "이동 속도 감소 비율",
+    "bleed_duration_sec": "출혈 지속(기본 3초)",
+    "bleed_slow_ratio": "출혈 중인 적 이동 감소",
+    "added_directions": "기본 방향 외에 더해지는 타격 방향",
+    "on_hit_shards": "적중 자리에서 angle_deg 양옆으로 count개 조각이 튕겨 damage, range_m에 닿음",
+    "residual_field": "떨어진 자리에 duration_sec 동안 초당 dps 전기장",
+    "crit_chain": "치명타일 때 range_m 안 적 arcs마리에게 damage_ratio 배 피해로 튐",
+    "unlock": "공방 해금 비용. part_material 부위 파괴 소재 id, count 개수, materials 구역 소재 [{id,count}], gold는 0(D16, 금화는 판 안 돈)"
+  },
+  "evolutions": [
+    {
+      "id": "evo_orb_double_ring",
+      "from_skill": "orb",
+      "with_passive": "seal_of_expansion",
+      "name_ko": "겹고리 검기",
+      "desc_ko": "몸 가까이 도는 검기에 바깥 고리가 하나 더 생겨, 달라붙은 무리와 뒤따르는 무리를 함께 벤다.",
+      "base_level5_ref": {
+        "damage": 32,
+        "cooldown_sec": 2.6,
+        "projectile_count": 5,
+        "range_m": 3.2,
+        "duration_sec": 3.2
+      },
+      "evolved": {
+        "damage": 38,
+        "cooldown_sec": 2.4,
+        "projectile_count": 5,
+        "range_m": 3.2,
+        "duration_sec": 3.6,
+        "orbit_rps": 0.55,
+        "outer_ring": {
+          "projectile_count": 4,
+          "range_m": 5.6,
+          "damage": 30,
+          "orbit_rps": -0.4,
+          "orb_radius_m": 0.65
+        }
+      },
+      "unlock": {
+        "part_material": "borg_back_shell",
+        "count": 2,
+        "gold": 0,
+        "materials": [
+          {
+            "id": "briar_fang",
+            "count": 4
+          },
+          {
+            "id": "boar_tusk",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "evo_tusk_fork",
+      "from_skill": "borg_tusk_charge",
+      "with_passive": "piercing_tip",
+      "name_ko": "엄니 갈림길",
+      "desc_ko": "엄니가 앞줄을 꿰뚫고 4m를 가면 양옆으로 쐐기가 갈라져 뒤따라오는 적까지 훑는다.",
+      "base_level5_ref": {
+        "damage": 70,
+        "cooldown_sec": 1.4,
+        "projectile_count": 1,
+        "range_m": 9,
+        "pierce": 5
+      },
+      "evolved": {
+        "damage": 90,
+        "cooldown_sec": 1.3,
+        "projectile_count": 1,
+        "range_m": 9,
+        "pierce": -1,
+        "split": {
+          "at_distance_m": 4,
+          "angle_deg": 35,
+          "count": 2,
+          "damage": 45,
+          "range_m": 5,
+          "pierce": 3
+        }
+      },
+      "unlock": {
+        "part_material": "borg_iron_tusk",
+        "count": 2,
+        "gold": 0,
+        "materials": [
+          {
+            "id": "briar_fang",
+            "count": 4
+          },
+          {
+            "id": "boar_tusk",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "evo_mist_reed",
+      "from_skill": "mirage_mist_field",
+      "with_passive": "resonance_bell",
+      "name_ko": "갈대 밑 물안개",
+      "desc_ko": "물안개가 가장자리에서 바깥으로 번지고, 안개를 벗어난 적도 2초 더 느리다.",
+      "base_level5_ref": {
+        "damage_per_sec": 22,
+        "cooldown_sec": 3.0,
+        "radius_m": 2.6,
+        "duration_sec": 4,
+        "slow_ratio": 0.35,
+        "range_m": 8
+      },
+      "evolved": {
+        "damage_per_sec": 30,
+        "cooldown_sec": 3.0,
+        "radius_m": 3.4,
+        "duration_sec": 6,
+        "slow_ratio": 0.5,
+        "range_m": 8,
+        "spread": {
+          "radius_growth_mps": 0.4,
+          "max_radius_m": 4.6
+        },
+        "slow_linger_sec": 2
+      },
+      "unlock": {
+        "part_material": "mirage_dorsal_fin",
+        "count": 2,
+        "gold": 0,
+        "materials": [
+          {
+            "id": "reed_lizard_scale",
+            "count": 6
+          },
+          {
+            "id": "mistfrog_gland",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "evo_whip_reed_tail",
+      "from_skill": "thorn_whip",
+      "with_passive": "wind_feather",
+      "name_ko": "갈대 꼬리 채찍",
+      "desc_ko": "가시 채찍이 비스듬한 앞쪽까지 한 번 더 감겨 베이고, 피 흘리는 적은 느려진다.",
+      "base_level5_ref": {
+        "damage": 48,
+        "dot_damage_per_sec": 15,
+        "cooldown_sec": 1.0,
+        "projectile_count": 3,
+        "range_m": 6,
+        "aoe_radius_m": 1.5
+      },
+      "evolved": {
+        "damage": 60,
+        "dot_damage_per_sec": 22,
+        "bleed_duration_sec": 5,
+        "cooldown_sec": 0.85,
+        "projectile_count": 4,
+        "range_m": 7,
+        "aoe_radius_m": 1.7,
+        "bleed_slow_ratio": 0.25,
+        "added_directions": [
+          "diagonal_front"
+        ]
+      },
+      "unlock": {
+        "part_material": "mirage_tail_fin",
+        "count": 2,
+        "gold": 0,
+        "materials": [
+          {
+            "id": "reed_lizard_scale",
+            "count": 6
+          },
+          {
+            "id": "mistfrog_gland",
+            "count": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "evo_feather_rebound",
+      "from_skill": "akra_steel_feather_barrage",
+      "with_passive": "echo_crystal",
+      "name_ko": "되치는 깃비",
+      "desc_ko": "강철 깃이 맞은 자리에서 조각을 튕겨 앞줄 뒤에 숨은 적도 맞힌다.",
+      "base_level5_ref": {
+        "damage": 20,
+        "cooldown_sec": 1.6,
+        "projectile_count": 9,
+        "arc_deg": 70,
+        "range_m": 9.5,
+        "pierce": 0
+      },
+      "evolved": {
+        "damage": 24,
+        "cooldown_sec": 1.6,
+        "projectile_count": 11,
+        "arc_deg": 70,
+        "range_m": 9.5,
+        "pierce": 0,
+        "on_hit_shards": {
+          "count": 2,
+          "angle_deg": 40,
+          "damage": 10,
+          "range_m": 3
+        }
+      },
+      "unlock": {
+        "part_material": "akra_wing_membrane",
+        "count": 2,
+        "gold": 0,
+        "materials": [
+          {
+            "id": "mutant_wing",
+            "count": 8
+          },
+          {
+            "id": "ore_beetle_shard",
+            "count": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "evo_lightning_core",
+      "from_skill": "ancient_lightning",
+      "with_passive": "starlit_luck",
+      "name_ko": "코어 벼락",
+      "desc_ko": "벼락이 더 넓게 떨어져 1.5초 동안 전기장을 남기고, 치명타 벼락은 옆 적에게 튄다.",
+      "base_level5_ref": {
+        "damage": 88,
+        "cooldown_sec": 1.6,
+        "projectile_count": 4,
+        "range_m": 10,
+        "aoe_radius_m": 2.7
+      },
+      "evolved": {
+        "damage": 110,
+        "cooldown_sec": 1.5,
+        "projectile_count": 5,
+        "range_m": 10,
+        "aoe_radius_m": 3.0,
+        "residual_field": {
+          "duration_sec": 1.5,
+          "dps": 20
+        },
+        "crit_chain": {
+          "arcs": 2,
+          "range_m": 3,
+          "damage_ratio": 0.4
+        }
+      },
+      "unlock": {
+        "part_material": "akra_core_shard",
+        "count": 2,
+        "gold": 0,
+        "materials": [
+          {
+            "id": "mutant_wing",
+            "count": 8
+          },
+          {
+            "id": "ore_beetle_shard",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ]
+}

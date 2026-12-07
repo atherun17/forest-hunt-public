@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "_assumptions": [
+    "구역마다 채집 3종, 모두 9개. 채집 자리는 판이 시작될 때 지도에 놓이고 한 판 안에서 다시 나지 않는다(respawn none). 구역별 자리를 모두 도는 시간은 gather_sec 합으로 1~2분 안쪽이라 10~15분 원정에 부담이 없다.",
+    "nodes_per_run * yield_per_node = 한 판 풀 수확(full_run_yield). gear.json _assumptions의 구역 판당 기대량 / 0.8과 같게 맞췄다(들풀 16, 꿀벌집 8, 풍차 밀 10, 수련 14, 민물 조개 9, 녹슨 톱니 12, 별빛 돌 7). 갈대 심(12)과 이끼 약초(12)는 gear가 안 쓰는 요리 전용이라 새로 정한 값이다. 판당 기대값은 풀 수확 * 0.8(gear.json과 같은 클리어 1.0 / 실패 0.5 / 클리어율 60%)이다.",
+    "채집물은 판 밖에 남는 구역 소재(1단)다. 판 안에서만 쓰는 cross_recipes.json의 gather_wild_nectar, gather_glow_stone은 다른 재료이며 id가 겹치지 않는다. 같은 채집 자리에서 둘을 함께 줄지는 구현 때 정한다.",
+    "gather_sec는 시작값이다. 꿀벌집과 별빛 돌처럼 귀한 것은 오래 걸린다."
+  ],
+  "gatherables": [
+    {
+      "id": "meadow_herb",
+      "name_ko": "들풀",
+      "name_en": "Meadow Herb",
+      "region": "meadow",
+      "nodes_per_run": 8,
+      "yield_per_node": 2,
+      "gather_sec": 2.0,
+      "full_run_yield": 16,
+      "respawn": "none",
+      "uses": {
+        "cooking": [
+          "herb_porridge",
+          "hunter_stew"
+        ],
+        "gear": [
+          "sword_borg_1",
+          "body_meadow",
+          "acc_meadow"
+        ]
+      },
+      "new_id": false
+    },
+    {
+      "id": "honeycomb",
+      "name_ko": "꿀벌집",
+      "name_en": "Honeycomb",
+      "region": "meadow",
+      "nodes_per_run": 4,
+      "yield_per_node": 2,
+      "gather_sec": 4.0,
+      "full_run_yield": 8,
+      "respawn": "none",
+      "uses": {
+        "cooking": [
+          "honey_bread"
+        ],
+        "gear": [
+          "head_meadow",
+          "acc_meadow"
+        ]
+      },
+      "new_id": false
+    },
+    {
+      "id": "windmill_wheat",
+      "name_ko": "풍차 밀",
+      "name_en": "Windmill Wheat",
+      "region": "meadow",
+      "nodes_per_run": 5,
+      "yield_per_node": 2,
+      "gather_sec": 3.0,
+      "full_run_yield": 10,
+      "respawn": "none",
+      "uses": {
+        "cooking": [
+          "herb_porridge",
+          "honey_bread"
+        ],
+        "gear": [
+          "body_meadow"
+        ]
+      },
+      "new_id": false
+    },
+    {
+      "id": "water_lily",
+      "name_ko": "수련",
+      "name_en": "Water Lily",
+      "region": "reedwood",
+      "nodes_per_run": 7,
+      "yield_per_node": 2,
+      "gather_sec": 2.5,
+      "full_run_yield": 14,
+      "respawn": "none",
+      "uses": {
+        "cooking": [
+          "clam_soup",
+          "lily_jelly"
+        ],
+        "gear": [
+          "sword_mirage_1",
+          "acc_reed"
+        ]
+      },
+      "new_id": false
+    },
+    {
+      "id": "river_clam",
+      "name_ko": "민물 조개",
+      "name_en": "River Clam",
+      "region": "reedwood",
+      "nodes_per_run": 3,
+      "yield_per_node": 3,
+      "gather_sec": 3.5,
+      "full_run_yield": 9,
+      "respawn": "none",
+      "uses": {
+        "cooking": [
+          "clam_soup"
+        ],
+        "gear": [
+          "body_reed"
+        ]
+      },
+      "new_id": false
+    },
+    {
+      "id": "reed_pith",
+      "name_ko": "갈대 심",
+      "name_en": "Reed Pith",
+      "region": "reedwood",
+      "nodes_per_run": 6,
+      "yield_per_node": 2,
+      "gather_sec": 2.5,
+      "full_run_yield": 12,
+      "respawn": "none",
+      "uses": {
+        "cooking": [
+          "reed_pith_stew"
+        ],
+        "gear": []
+      },
+      "new_id": true
+    },
+    {
+      "id": "rusty_cog",
+      "name_ko": "녹슨 톱니",
+      "name_en": "Rusty Cog",
+      "region": "citadel",
+      "nodes_per_run": 6,
+      "yield_per_node": 2,
+      "gather_sec": 3.0,
+      "full_run_yield": 12,
+      "respawn": "none",
+      "uses": {
+        "cooking": [
+          "cog_skewer"
+        ],
+        "gear": [
+          "sword_akra_1",
+          "acc_citadel"
+        ]
+      },
+      "new_id": false
+    },
+    {
+      "id": "moss_herb",
+      "name_ko": "이끼 약초",
+      "name_en": "Moss Herb",
+      "region": "citadel",
+      "nodes_per_run": 6,
+      "yield_per_node": 2,
+      "gather_sec": 2.5,
+      "full_run_yield": 12,
+      "respawn": "none",
+      "uses": {
+        "cooking": [
+          "moss_herb_tea"
+        ],
+        "gear": []
+      },
+      "new_id": true
+    },
+    {
+      "id": "starlight_stone",
+      "name_ko": "별빛 돌",
+      "name_en": "Starlight Stone",
+      "region": "citadel",
+      "nodes_per_run": 7,
+      "yield_per_node": 1,
+      "gather_sec": 4.0,
+      "full_run_yield": 7,
+      "respawn": "none",
+      "uses": {
+        "cooking": [
+          "moss_herb_tea",
+          "wing_roast"
+        ],
+        "gear": [
+          "acc_citadel"
+        ]
+      },
+      "new_id": false
+    }
+  ]
+}

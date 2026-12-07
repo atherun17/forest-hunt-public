@@ -1,0 +1,1040 @@
+{
+  "meta": {
+    "locale": "en",
+    "act": 1,
+    "version": "0.1.0"
+  },
+  "proper_nouns": {
+    "game_title": "Meteor Calendar 412",
+    "region_name": "Silvanor · Kingdom of Edelin",
+    "map_act1": "Windmill Meadow",
+    "boss_room": "Pinwheel Meadow Outskirts",
+    "boss_borg": "Borg, the Iron Tusk",
+    "village_brent": "Brent",
+    "kingdom_roen": "Kingdom of Edelin"
+  },
+  "weapons": {
+    "slash": {
+      "name": "Frontier Blade Arc",
+      "short_desc": "Sweeps forward with frontier blade art infused with leyline waves.",
+      "level_cards": {
+        "1": "Dmg {dmg}, CD {cd}s",
+        "2": "Dmg {dmg}, Range {range}m",
+        "3": "{count} slashes, Dmg {dmg}",
+        "4": "Dmg {dmg}, CD {cd}s",
+        "5": "180° arc, Dmg {dmg}"
+      }
+    },
+    "dagger": {
+      "name": "Starshard Dagger",
+      "short_desc": "Throws fast daggers carved from fallen red-star shards.",
+      "level_cards": {
+        "1": "{count} dagger, Dmg {dmg}",
+        "2": "{count} daggers, Dmg {dmg}",
+        "3": "Pierce {pierce}, CD {cd}s",
+        "4": "{count} daggers, Dmg {dmg}",
+        "5": "{count} daggers, Pierce {pierce}"
+      }
+    },
+    "orb": {
+      "name": "Orbiting Magi-Orb",
+      "short_desc": "Modified ancient metal orbs orbit around you.",
+      "level_cards": {
+        "1": "{count} orbs, Dmg {dmg}",
+        "2": "Dmg {dmg}, Dur {dur}s",
+        "3": "{count} orbs, Dmg {dmg}",
+        "4": "{count} orbs, CD {cd}s",
+        "5": "{count} orbs, Dmg {dmg}"
+      }
+    },
+    "ancient_lightning": {
+      "name": "Leyline Discharge",
+      "short_desc": "Calls down lightning from an overloaded leyline.",
+      "level_cards": {
+        "1": "{count} strike, Dmg {dmg}",
+        "2": "{count} strikes, Dmg {dmg}",
+        "3": "Dmg {dmg}, AoE {aoe}m",
+        "4": "{count} strikes, Dmg {dmg}",
+        "5": "{count} strikes, Dmg {dmg}"
+      }
+    },
+    "thorn_whip": {
+      "name": "Briar Wire Whip",
+      "short_desc": "Lashes sideways with wild briar woven with thin iron wire.",
+      "level_cards": {
+        "1": "Dmg {dmg}, Bleed {dot}/s",
+        "2": "{count} lashes, Dmg {dmg}",
+        "3": "Range {range}m, Bleed {dot}",
+        "4": "{count} lashes, Dmg {dmg}",
+        "5": "Dmg {dmg}, Bleed {dot}/s"
+      }
+    },
+    "sylph_flame": {
+      "name": "Wardstone Shard",
+      "short_desc": "Launches homing shards of the ancient wardstone that burst on hit.",
+      "level_cards": {
+        "1": "{count} spirit, Dmg {dmg}",
+        "2": "{count} spirits, Dmg {dmg}",
+        "3": "Dmg {dmg}, AoE {aoe}m",
+        "4": "{count} spirits, CD {cd}s",
+        "5": "{count} spirits, Dmg {dmg}"
+      }
+    }
+  },
+  "passives": {
+    "keen_whetstone": {
+      "name": "Mercenary Whetstone",
+      "short_desc": "Hones your weapons to increase all attack damage.",
+      "level_cards": {
+        "1": "Weapon Dmg +{pct}%",
+        "2": "Weapon Dmg +{pct}%",
+        "3": "Weapon Dmg +{pct}%",
+        "4": "Weapon Dmg +{pct}%",
+        "5": "Weapon Dmg +{pct}%"
+      }
+    },
+    "wind_feather": {
+      "name": "Meadow Tailwind",
+      "short_desc": "Quickens weapon attack intervals like a meadow breeze.",
+      "level_cards": {
+        "1": "Cooldown -{pct}%",
+        "2": "Cooldown -{pct}%",
+        "3": "Cooldown -{pct}%",
+        "4": "Cooldown -{pct}%",
+        "5": "Cooldown -{pct}%"
+      }
+    },
+    "echo_crystal": {
+      "name": "Resonance Shard",
+      "short_desc": "Resonating shards add extra projectiles and attacks.",
+      "level_cards": {
+        "1": "Projectiles +{count}",
+        "2": "Projectiles +{count}",
+        "3": "Projectiles +{count}"
+      }
+    },
+    "seal_of_expansion": {
+      "name": "Arcane Amplifier",
+      "short_desc": "Modified lenses expand weapon area and attack size.",
+      "level_cards": {
+        "1": "Attack Area +{pct}%",
+        "2": "Attack Area +{pct}%",
+        "3": "Attack Area +{pct}%",
+        "4": "Attack Area +{pct}%",
+        "5": "Attack Area +{pct}%"
+      }
+    },
+    "moonlit_stride": {
+      "name": "Wanderer's Stride",
+      "short_desc": "Lightens your step to evade danger more easily.",
+      "level_cards": {
+        "1": "Move Speed +{pct}%",
+        "2": "Move Speed +{pct}%",
+        "3": "Move Speed +{pct}%",
+        "4": "Move Speed +{pct}%",
+        "5": "Move Speed +{pct}%"
+      }
+    },
+    "weakspot_insight": {
+      "name": "Breaker's Eye",
+      "short_desc": "Targets seams in a Colossus's shell to break parts faster.",
+      "level_cards": {
+        "1": "Part Dmg +{pct}%",
+        "2": "Part Dmg +{pct}%",
+        "3": "Part Dmg +{pct}%",
+        "4": "Part Dmg +{pct}%",
+        "5": "Part Dmg +{pct}%"
+      }
+    },
+    "starlit_luck": {
+      "name": "Starfall Fortune",
+      "short_desc": "Raises both critical chance and critical damage.",
+      "level_cards": {
+        "1": "Crit +{pct}%, Dmg +{cdmg}%",
+        "2": "Crit +{pct}%, Dmg +{cdmg}%",
+        "3": "Crit +{pct}%, Dmg +{cdmg}%",
+        "4": "Crit +{pct}%, Dmg +{cdmg}%",
+        "5": "Crit +{pct}%, Dmg +{cdmg}%"
+      }
+    },
+    "ancient_plate": {
+      "name": "Old Empire Plating",
+      "short_desc": "Salvaged relic plates boost max HP and defense.",
+      "level_cards": {
+        "1": "Armor +{armor}, HP +{hp}",
+        "2": "Armor +{armor}, HP +{hp}",
+        "3": "Armor +{armor}, HP +{hp}",
+        "4": "Armor +{armor}, HP +{hp}",
+        "5": "Armor +{armor}, HP +{hp}"
+      }
+    },
+    "dew_of_life": {
+      "name": "Lina's Herb Tea",
+      "short_desc": "Lina's herbal brew steadily restores HP over time.",
+      "level_cards": {
+        "1": "HP Regen +{val}/s",
+        "2": "HP Regen +{val}/s",
+        "3": "HP Regen +{val}/s",
+        "4": "HP Regen +{val}/s",
+        "5": "HP Regen +{val}/s"
+      }
+    },
+    "magnet_rune": {
+      "name": "Leyline Magnet",
+      "short_desc": "Pulls scattered star shards and loot from afar.",
+      "level_cards": {
+        "1": "Pickup Range +{pct}%",
+        "2": "Pickup Range +{pct}%",
+        "3": "Pickup Range +{pct}%",
+        "4": "Pickup Range +{pct}%",
+        "5": "Pickup Range +{pct}%"
+      }
+    },
+    "tablet_of_wisdom": {
+      "name": "Survey Notebook",
+      "short_desc": "Field notes that increase XP gained from gems.",
+      "level_cards": {
+        "1": "XP Gain +{pct}%",
+        "2": "XP Gain +{pct}%",
+        "3": "XP Gain +{pct}%",
+        "4": "XP Gain +{pct}%",
+        "5": "XP Gain +{pct}%"
+      }
+    },
+    "piercing_tip": {
+      "name": "Armor-Piercing Tip",
+      "short_desc": "Pierces through the thick hides of mutated beasts.",
+      "level_cards": {
+        "1": "Pierce +{pierce}, Spd +{pct}%",
+        "2": "Pierce +{pierce}, Spd +{pct}%",
+        "3": "Pierce +{pierce}, Spd +{pct}%"
+      }
+    },
+    "resonance_bell": {
+      "name": "River Landing Bell Echo",
+      "short_desc": "Extends orb, ground effect, and Ultimate duration.",
+      "level_cards": {
+        "1": "Duration +{pct}%",
+        "2": "Duration +{pct}%",
+        "3": "Duration +{pct}%",
+        "4": "Duration +{pct}%",
+        "5": "Duration +{pct}%"
+      }
+    },
+    "hunters_pouch": {
+      "name": "Hunter's Satchel",
+      "short_desc": "Gathers extra part drops and Red-Star fragments.",
+      "level_cards": {
+        "1": "Part Drop +{pct}%, Frag +{frag}%",
+        "2": "Part Drop +{pct}%, Frag +{frag}%",
+        "3": "Part Drop +{pct}%, Frag +{frag}%"
+      }
+    }
+  },
+  "enemies": {
+    "charging_stag": {
+      "name": "Charging Antler-Stag",
+      "codex_desc": "A mutated meadow stag that charges in herds."
+    },
+    "horn_boar": {
+      "name": "Spore Boar",
+      "codex_desc": "A sturdy mutated boar that warns before releasing a slowing spore cloud."
+    },
+    "briar_wolf": {
+      "name": "Red-Horned Hound",
+      "codex_desc": "A swift meadow hound agitated by the Red-Star surge."
+    },
+    "ruins_wisp": {
+      "name": "Winged Mutant",
+      "codex_desc": "A mutated winged creature firing arcane bolts from afar."
+    },
+    "cracked_stonekin": {
+      "name": "Ruins Guard Hound",
+      "codex_desc": "A sturdy guard hound patrolling the ruined outskirts."
+    },
+    "spore_puff": {
+      "name": "Volatile Ore Beetle",
+      "codex_desc": "A beetle that detonates volatile red-ore heat up close."
+    },
+    "corrupted_rune_knight": {
+      "name": "Elite Guard Hound",
+      "codex_desc": "An elite guard hound plated in dense red-star ore."
+    }
+  },
+  "minibosses": {
+    "miniboss_briar_alpha": {
+      "name": "Frenzied Hound Alpha",
+      "codex_desc": "Frenzied alpha hound leading the 5-minute pack surge."
+    },
+    "miniboss_rune_commander": {
+      "name": "Heavy Ore Guard-Hound",
+      "codex_desc": "Massive ore-plated guard hound arriving at 10 minutes."
+    }
+  },
+  "boss": {
+    "borg": {
+      "name": "Borg, the Iron Tusk",
+      "codex_desc": "A colossal boar-like Star-Beast with red ore embedded in its back and tusks."
+    },
+    "parts": {
+      "moonlit_antlers": {
+        "name": "Iron Tusk",
+        "codex_desc": "Breaking this narrows its frontal shockwave."
+      },
+      "ancient_moss_carapace": {
+        "name": "Ore-Plated Carapace",
+        "codex_desc": "Breaking this shatters its ore shell, increasing damage taken."
+      },
+      "briar_vine_tail": {
+        "name": "Ore-Studded Spine",
+        "codex_desc": "Breaking this halves its thorny snare zones."
+      }
+    }
+  },
+  "materials": {
+    "slime_gel": {
+      "name": "Stag Antler Shard",
+      "desc": "Sturdy antler shard used for early blades and gear."
+    },
+    "boar_tusk": {
+      "name": "Spore Boar Tusk",
+      "desc": "Mutated boar tusk used to hone weapon edges."
+    },
+    "briar_fang": {
+      "name": "Hound Fang",
+      "desc": "Sharp hound fang used to reinforce daggers and tips."
+    },
+    "wisp_ash": {
+      "name": "Mutant Wing Dust",
+      "desc": "Faint catalyst dust used to tune the magi-bracelet."
+    },
+    "stonekin_chunk": {
+      "name": "Ruins Stone Shard",
+      "desc": "Sturdy stone shard from the ruined outskirts."
+    },
+    "warden_hound_core": {
+      "name": "Warden core"
+    },
+    "spore_sac": {
+      "name": "Thermal Ore Husk",
+      "desc": "Warm ore husk used as fuel for the workshop."
+    },
+    "corrupted_iron": {
+      "name": "Old-Empire Alloy",
+      "desc": "Rust-free metal pried from a guard hound's plating."
+    },
+    "rare_rune_fragment": {
+      "name": "Red-Star Fragment",
+      "desc": "Pure leyline ore from the red star that fell 400 years ago."
+    },
+    "shattered_moon_antler": {
+      "name": "Iron Tusk",
+      "desc": "Hardened iron-ore tusk broken from Borg."
+    },
+    "mossy_rune_carapace": {
+      "name": "Colossus Hide",
+      "desc": "Thick, tough hide stripped from Borg's back."
+    },
+    "wardens_vine_tail": {
+      "name": "Borg's Neck Meat",
+      "desc": "Tough Colossus neck meat prized for hearty stews and gear."
+    },
+    "edeline_rune_core": {
+      "name": "Borg's Crimson Core",
+      "desc": "Dense crimson ore core recovered upon defeating Borg."
+    },
+    "mirage_glow_scale": {
+      "name": "Mirage's glowing scale"
+    },
+    "mirage_sinew": {
+      "name": "Mirage's sinew"
+    },
+    "mirage_fin_sap": {
+      "name": "Mirage's fin sap"
+    },
+    "mirage_dorsal_fin": {
+      "name": "Mirage's dorsal fin"
+    },
+    "mirage_tail_fin": {
+      "name": "Mirage's tail fin"
+    },
+    "akra_heart_core": {
+      "name": "Akra's heart core"
+    },
+    "akra_wing_membrane": {
+      "name": "Akra's wing membrane"
+    },
+    "akra_core_shard": {
+      "name": "Akra's core shard"
+    }
+  },
+  "facilities": {
+    "blacksmith": {
+      "name": "Blacksmith",
+      "desc": "Kyle forges weapons and armor from Colossus parts."
+    },
+    "alchemy_lab": {
+      "name": "Kyle's Workshop",
+      "desc": "Tunes your magi-bracelet to boost HP and free rerolls."
+    },
+    "rune_altar": {
+      "name": "Ancient Wardstone",
+      "desc": "Sera tends the central wardstone, granting blessings and part exchange."
+    },
+    "inn": {
+      "name": "Brent Inn",
+      "desc": "Lina cooks hearty stews from your hunt for buffs and recovery."
+    },
+    "mercenary_guild": {
+      "name": "Mercenary Guild",
+      "desc": "Valen oversees expeditions, training, and combat readiness."
+    }
+  },
+  "armors": {
+    "head": {
+      "name": "Moonhunter Helm",
+      "desc": "Headgear that boosts critical hits and part damage."
+    },
+    "body": {
+      "name": "Ancient Rune Cuirass",
+      "desc": "Armor that raises max HP, defense, and regen."
+    },
+    "accessory": {
+      "name": "Warden Charm",
+      "desc": "Charm granting speed, pickup range, XP, and a revive."
+    }
+  },
+  "ui": {
+    "companion_event": {
+      "signal": "{name}'s signal",
+      "kill_pack": "Defeat the pack {n}/{total} · {time}s",
+      "gather_clues": "Find clues {n}/{total} · {time}s",
+      "hold_out": "Hold out · {time}s",
+      "protect_target": "Protect {name} · {time}s · HP {hp}",
+      "leash_warning": "Approaching the trial boundary",
+      "current_role": "Current role: {role}",
+      "joined": "{name} joins",
+      "failed": "{name}'s trial failed",
+      "side": "Stay with me",
+      "hearth": "Guard the Wardstone",
+      "roster": "Companion roles",
+      "unlocked": "Recruited"
+    },
+    "borg_ending": {
+      "dawn": "Dawn has come. Gather at the wardstone for the first pot.",
+      "campfire": "Join the first campfire",
+      "title": "Borg Defeated",
+      "credits": "Credits",
+      "team": "Meteor Year 412 team",
+      "contributors": "Ornament by pzUH · Icons by Game-icons.net contributors",
+      "continue": "Keep hunting in Brent"
+    },
+    "recruit": {
+      "heading": "Recruitment",
+      "available": "Accept request",
+      "ready": "Report to Valen",
+      "active": "Request in progress",
+      "follow": "Recruited · Take along",
+      "leave": "In party · Ask to wait",
+      "valen_return": "Training complete. Report to Valen at the guild board.",
+      "valen": {
+        "title": "First Drill by the Stone Wall",
+        "objective": "Defeat the hound leader with Valen",
+        "done1": "Hah. Good footwork. That is where you belong.",
+        "done2": "The tusked one is next. I will bring the shield."
+      },
+      "lina": {
+        "title": "The First Pot at the Wardstone",
+        "locked": "Available after the first Borg hunt.",
+        "objective": "Cook at the Wardstone with Borg neck meat",
+        "return": "Bring Borg neck meat to the Wardstone at dawn.",
+        "cook": "Cook the first pot with Lina",
+        "campfire": "Steam rises from the pot. People gather, and the Wardstone light steadies.",
+        "done1": "Valen scraped the pot clean. I think we got the seasoning right.",
+        "done2": "Take me along next time. I will pack your lunch."
+      }
+    },
+    "artifacts": {
+      "wallet": "Artifacts [I]  ·  {gold} G",
+      "wallet_touch": "Artifacts  ·  {gold} G",
+      "weapon": "Weapon  ·  {name}",
+      "weapons": {"sword": "Sword", "unarmed": "Unarmed"},
+      "gold": "Run gold {gold}"
+    },
+    "r4": {
+      "forge_ready": "Available",
+      "forge_other": "Other gear",
+      "source_hunt": "Defeat {name}",
+      "source_break": "{boss} — break {part}",
+      "source_unknown": "Source unknown",
+      "models_original": "Switch models · Original active",
+      "models_cc0": "Switch models · CC0 active",
+      "close": "Close",
+      "short_gold": "Need {n} more gold",
+      "short_item": "Need {n} more {name}",
+      "ready_meal": "Prepared for the next hunt",
+      "gear": "Gear",
+      "market": "Trade",
+      "cook_tab": "Kitchen",
+      "altar": "Wardstone",
+      "more": "Details",
+      "open_codex": "Open compendium",
+      "item_summary": "Owned ×{n}",
+      "selection": "Select",
+      "pouch": "Pouch",
+      "cost_held": "{held} / {need}",
+      "market_unit_price": "Market {gold} G each",
+      "saved_meal": "{name} prepared",
+      "close_keys": "Close",
+      "close_pad": "Close",
+      "materials_tab": "Materials",
+      "music": "Music",
+      "sfx": "Sound effects",
+      "cancel": "Cancel",
+      "pick_pad": "D-pad to browse   ·   A to choose   ·   Y to reroll",
+      "pick_keys": "← → to browse   ·   Enter to choose   ·   R to reroll",
+      "move_pad": "Left stick · Move",
+      "move_keys": "WASD / Arrows · Move",
+      "move_touch": "Drag left to move · Right button to attack",
+      "pick_touch": "Tap a card to choose",
+      "costs": "Held / needed",
+      "talk": "{npc} · {place}",
+      "inventory": "Available resources",
+      "not_broken": "Intact"
+    },
+    "hunt_defense": {"wardstone": "The wardstone repelled a raider", "watchtower": "A watchtower repelled a raider", "companion": "Your companion defeated an enemy off-screen", "hero": "Yejun’s attack defeated an enemy off-screen"},
+    "level_up": {
+      "hunt_fit": "Fits your loadout",
+      "hunt_inventory": "Equip from your loadout",
+      "hunt_rank": "Upgrades to Rank {rank}",
+      "hunt_gold": "Awards 10 gold",
+      "hunt_card": "Skill card",
+      "hunt_tag": "Tag",
+      "hunt_artifact": "Artifact",
+      "hunt_reroll": "Reroll · once per day",
+      "hunt_auto": "Automatically spend skill points",
+      "title": "Level Up!",
+      "subtitle": "Choose one upgrade",
+      "reroll_free": "Free Reroll ({count} left)",
+      "reroll_gold": "Reroll ({cost} G)",
+      "new_tag": "NEW",
+      "level_tag": "Lv.{lv}"
+    },
+    "pause": {
+      "damage_numbers_enabled": "Damage numbers",
+      "screen_shake_enabled": "Screen shake",
+      "reduced_hitstop": "Reduced hitstop",
+      "title": "Paused",
+      "resume": "Resume",
+      "settings": "Settings",
+      "feedback": "Send Feedback"
+    },
+    "result": {
+      "clear_title": "Expedition Goal Reached",
+      "death_title": "You Fell",
+      "camp_fell": "The Wardstone Went Out",
+      "survival_time": "Time Survived",
+      "kill_count": "Enemies Slain",
+      "level_reached": "Level Reached",
+      "gold_earned": "Gold Earned",
+      "materials_earned": "Materials Earned",
+      "parts_broken": "Boss Parts Broken",
+      "region_unlocked": "New region unlocked: {region}",
+      "village": {
+        "title": "In the Village",
+        "available": "{place} · {item} available",
+        "craft": "{place} · Craft {item}",
+        "upgrade": "{place} · Upgrade {item}",
+        "with_cost": "{action} ({cost})",
+          "complete": "All blueprints unlocked.",
+        "next": "Next goal · {item} ({missing} still needed)",
+        "blueprint_owned": "Unlocked",
+        "blueprint_locked": "Locked",
+        "blueprint_unlock": "Unlock blueprint",
+        "blueprint_available": "{place}: unlock {item}",
+        "gold": "{n} gold",
+        "material": "{name} ×{n}"
+      }
+    },
+    "village": {
+      "title": "Brent",
+      "back_btn": "Back",
+      "tab_forge": "Blacksmith",
+      "tab_facilities": "Facilities",
+      "tab_pity": "Pity Exchange",
+      "tab_codex": "Codex",
+      "craft_btn": "Craft",
+      "upgrade_btn": "Upgrade",
+      "exchange_btn": "Exchange ({cost} Frags)",
+      "max_level": "MAX",
+      "insufficient": "Not Enough",
+      "insufficient_gold": "Not Enough Gold",
+      "insufficient_materials": "Not Enough Materials",
+      "locked_facility": "Requires {facility} Lv.{lv}",
+      "locked_pity": "Requires {facility} Lv.{lv}",
+      "owned_gold": "Gold: {gold} G",
+      "section_weapons": "Weapon Upgrades",
+      "section_armors": "Armor Crafting",
+      "current_effect": "Current Effect",
+      "next_effect": "Next Tier",
+      "equipped_summary": "Active Run Bonuses",
+      "pity_desc": "Exchange Red-Star Fragments for Colossus parts.",
+      "tier": "Tier {lv}/{max}",
+      "grade": "Grade {lv}/{max}",
+      "gold_price": "{cost} G",
+      "discount_price": "{base} G → {cost} G",
+      "no_effect": "None yet",
+      "inventory": "Material pouch",
+      "needs": "Materials needed",
+      "group_enemies": "Enemies",
+      "group_minis": "Minibosses",
+      "group_boss": "Boss & parts",
+      "visit_facilities": "Visit {facility}",
+      "held": "Owned ×{n}",
+      "kills": "Recorded ×{n}",
+      "drops": "Material drops",
+      "summary": "Weapons {weapons}  ·  Armor {armors}  ·  Sites {facilities}",
+      "save_error": "Could not save. Please try again.",
+      "crafted": "Saved.",
+      "cost": "Cost",
+      "drop_none": "None",
+      "empty_materials": "No materials collected.",
+      "result_gold": "Gold retained   {gold} G",
+      "reroll_key": "R  ·  {action}",
+      "facility_level": "Level {lv}/{max}"
+    },
+    "tutorial": {
+      "step1_title": "1. Village & Salvage",
+      "step1_body": "Collected ingredients go straight into storage.",
+      "step2_title": "2. Forge & Facilities",
+      "step2_body": "Upgrade weapons at the Forge and boost base stats at Facilities.",
+      "step3_title": "3. Break Parts & Embark",
+      "step3_body": "Break Borg's parts for top-tier gear materials. Ready!",
+      "next_btn": "Next",
+      "done_btn": "Ready!"
+    },
+    "effects": {
+      "damage_multiplier_add": "Damage +{n}%",
+      "global_damage_multiplier_add": "All damage +{n}%",
+      "cooldown_reduction_add": "Cooldown −{n}%",
+      "part_damage_multiplier_add": "Part damage +{n}%",
+      "awakened_extra_projectile": "Extra hits +{n}",
+      "revives_per_run": "Revives +{n}",
+      "max_hp_flat": "Max HP +{n}",
+      "crit_damage_multiplier_add": "Crit damage +{n}%",
+      "unlock_weapon_tier_5": "Unlock weapon tier 5",
+      "hp_regen_per_sec": "HP regen +{n}/s",
+      "craft_gold_discount": "Craft cost −{n}%",
+      "xp_gain_multiplier_add": "XP +{n}%",
+      "heal_efficiency_multiplier_add": "Healing +{n}%",
+      "free_rerolls_per_run": "Free rerolls +{n}",
+      "crit_chance_add": "Crit chance +{n}%",
+      "unlock_weapon_tier_4": "Unlock weapon tier 4",
+      "unlock_pity_exchange": "Unlock fragment exchange",
+      "pickup_radius_multiplier_add": "Pickup radius +{n}%",
+      "armor_flat": "Armor +{n}",
+      "move_speed_multiplier_add": "Move speed +{n}%",
+      "extra_projectiles": "Extra hits +{n}",
+      "area_multiplier_add": "Area +{n}%",
+      "extra_pierce": "Pierce +{n}",
+      "projectile_speed_multiplier_add": "Shot speed +{n}%",
+      "duration_multiplier_add": "Duration +{n}%",
+      "bonus_part_drop_chance_add": "Bonus drop +{n}%",
+      "fragment_gain_multiplier_add": "Fragments +{n}%"
+    },
+    "hud": {
+      "hunt_loot": "Hunt reward",
+      "break_loot": "Part broken   ·   {loot}",
+      "rush_warn": "Stampede!",
+      "rush_from": "Stampede from the {side}!",
+      "creep_appeared": "Wild prey appeared on the outskirts",
+      "creep_tier_open": "Tier {tier} hunting ground opened!",
+      "recall": "Recall",
+      "recall_key": "[R] Recall",
+      "recall_casting": "Recall {sec}",
+      "recall_in_camp": "Near the Wardstone",
+      "recall_done": "Recalled to the Wardstone",
+      "recall_interrupted": "Recall interrupted",
+      "hearth_respawning": "Downed · Revive at the Wardstone in {sec}s",
+      "hearth_revived": "Revived at the Wardstone · Spent {hp} Wardstone HP",
+      "xp_surge": "XP surge!",
+      "kills": "Kills",
+      "hp": "HP",
+      "xp": "XP",
+      "level": "Lv. {lv}",
+      "move": "Move",
+      "miniboss": "Miniboss",
+      "phase": "Phase {n}",
+      "broken": "{name} · Broken",
+      "choose": "Level {lv}   ·   Choose an upgrade",
+      "pick_key": "Click a card or press 1, 2 or 3",
+      "instant": "Instant",
+      "weapons": "Weapon",
+      "passives": "Passive",
+      "supplies": "Supply",
+      "awaken": "Ultimate",
+      "ultimate_locked": "Ultimate · Unlocks at Lv. {lv}",
+      "special": "Special",
+      "special_cooldown": "Cooldown {sec}s",
+      "special_detail": "Damage {damage} · Reach {radius}m",
+      "utility_meal": "Meal",
+      "utility_tonic": "Tonic",
+      "slot_ready": "Ready",
+      "rage": "Rage",
+      "awaken_ready": "Ultimate ready",
+      "auto_blade_off": "Auto off",
+      "auto_blade_on": "Auto on",
+      "attack": "Attack",
+      "dash": "Dash",
+      "slot_locked": "Lv Up",
+      "unlock_dash_touch": "Dash unlocked! Tap Dash to evade",
+      "unlock_dash_keys": "Dash unlocked! Space / Right-Click",
+      "unlock_awaken_touch": "Ultimate unlocked. Tap it when rage is full",
+      "unlock_awaken_keys": "Ultimate unlocked. Use F / Y when rage is full",
+      "slot_names": {
+        "dash": "Dash",
+        "slash": "Sword",
+        "dagger": "Dagger",
+        "orb": "Orb",
+        "ancient_lightning": "Bolt",
+        "thorn_whip": "Whip",
+        "sylph_flame": "Flame"
+      }
+    },
+    "start": {
+      "title": "Ready for Battle",
+      "subtitle": "Choose a difficulty to start right away",
+      "begin": "Start Battle",
+      "guild_recommended": "Recommended",
+      "recommended": "First-Run Pick · 2× Gold",
+      "stat_dmg": "Foe Atk ×{v}",
+      "stat_growth": "Foe Growth ×{v}",
+      "stat_gold": "Gold Gain ×{v}",
+      "tiers": {
+        "easy": {
+          "name": "Easy",
+          "desc": "Gentler defense · 2× Gold"
+        },
+        "normal": {
+          "name": "Normal",
+          "desc": "Standard balance · Base reward"
+        }
+      }
+    },
+    "regions": {
+      "near": "Near Forest",
+      "mid": "Dense Forest",
+      "deep": "Deep Forest",
+      "entry": "{name} · Danger {risk}",
+      "next_story": "Next Story",
+      "locked_destination": "{name} · {status}",
+      "locked_direction": "Toward {name} · {status}",
+      "hunt_destination": "{region} / {target}"
+    },
+    "checkpoint": {
+      "title": "Saved run",
+      "resume": "Continue",
+      "new_run": "New run",
+      "replace": "Starting a new run replaces this checkpoint.",
+      "error": "Could not open or change the checkpoint. Try again.",
+      "saved": "Continue point saved."
+    },
+    "dialogue": {
+      "hero": "Yejun",
+      "chronicle": "Chronicle",
+      "empty": "No conversations to replay yet.",
+      "next": "Next",
+      "skip": "Skip",
+      "finish": "Finish",
+      "back": "Back",
+      "hunt_title": "{target} hunt record",
+      "sera_hunt_record": "I've made a note of {target}'s defeat, adventurer. Stay and catch your breath.",
+      "return_title": "{npc} · Return visit",
+      "replay_title": "Chronicle · {title}"
+    },
+    "day_clock": {
+      "clock": "Day {day} · {phase}  {time}",
+      "day": "Daylight",
+      "night": "Night",
+      "dawn": "Dawn",
+      "night_preview": "Night raid in {time} · {gate}",
+      "night_banner": "Night raid",
+      "wait_daylight": "Next daylight raid",
+      "raid_commander": "Night raid commander",
+      "hunt_done": "{target} defeated",
+      "hunt_again": "New clues appear next morning.",
+      "game_over": "Wardstone destroyed",
+      "clear": "Sealed Chamber cleared",
+      "survived": "Survived to day {day}  ·  {time}  ·  +{gold} gold",
+      "hunted": "Quarry defeated",
+      "discoveries": "First discoveries",
+      "none": "None",
+      "restart": "Start again on day 1",
+      "quest_board": "Quest board",
+      "quest_help": "Accepted quests apply when the next set of clues opens.",
+      "quest_default": "Next quarry · {target}",
+      "training_quest": "Valen's training quest · {target}",
+      "accepted": "Accepted",
+      "cancel_quest": "Cancel quest",
+      "difficulty": "Next run difficulty",
+      "next_difficulty": "Next run difficulty · {difficulty}",
+      "zoom": "Camera zoom",
+      "dawn_talk": "Dawn conversation",
+      "first_hunt_talk": "The wardstone records your defeat of {target}.",
+      "hearth_services": "Wardstone services",
+      "tonic_used": "Tonic is ready in utility slot 2.",
+      "meal_used": "Meal is ready in utility slot 1."
+    },
+    "trails": {
+      "count": "Hunt clues {found}/{total}",
+      "clear_pack": "Defeat the packs",
+      "raid_gate": "Repel raids to reveal the next clue ({count} left)",
+      "nest_objective": "Nest found · Follow the minimap marker",
+      "nest_found": "{target}’s nest is revealed",
+      "kinds": {
+        "footprint": "Tracks",
+        "broken_tree": "Broken tree",
+        "bloodstain": "Bloodstain"
+      }
+    },
+    "camp": {
+      "label": "Wardstone",
+      "backlog": "Raiders at Wardstone: {count}",
+      "under_attack": "The Wardstone is under attack!",
+      "warn_short": "Wardstone Hit!",
+      "nexus_short": "Wardstone",
+      "sanctuary": "Sanctuary",
+      "sanctuary_desc": "Regen · -25% DMG"
+    },
+    "wave": {
+      "clock": "Raid {wave} · Next {time}",
+      "prep_clock": "Prep Time {time}",
+      "stage_left": "Raid {wave}/{waves} · Next {time}",
+      "stage_clear": "Raid {wave} Repelled!",
+      "goal_intro": "Defend the Wardstone and hunt {target}",
+      "goal_short": "Protect the Wardstone · Hunt {target}",
+      "goal_boss": "Defeat Borg",
+      "preview": "Next raid {time} · {foe} {count} · {gate}",
+      "preview_boss": "Major raid in {time} · {gate}",
+      "salary": "Supply arrived +{gold}G",
+      "enemies_stronger": "Foes grew stronger!",
+      "next": "Next raid {time}",
+      "next_final": "Final in {time}",
+      "final": "Final Raid · Borg",
+      "start": "Raid {wave}",
+      "big_start": "Major raid {wave}",
+      "final_title": "Final Raid",
+      "sub_1": "Defend the Wardstone or hunt the outskirts",
+      "sub_wave": "{count} {foe} approaching from {gate}",
+      "sub_5_raid": "The lair boss is raiding the Wardstone!",
+      "sub_5_elite": "Elite pack incoming!",
+      "sub_2": "Tier 2 hunting ground opened",
+      "sub_3": "Watch all gates",
+      "sub_3_raid": "The lair boss is raiding the Wardstone!",
+      "sub_final": "{boss} appears!",
+      "break": "Regroup!",
+      "break_sub": "Regroup · Next raid in {sec}s",
+      "break_sub_final": "Regroup · Final battle in {sec}s",
+      "call": "Call First Raid",
+      "call_next_label": "Call Next Raid",
+      "call_idle": "Call Next Raid",
+      "big_locked": "Major raid pending",
+      "call_locked": "Raid Active",
+      "forage": "Wins restore rewards",
+      "call_key": "Enter",
+      "foe_short": {
+        "charging_stag": "Stag",
+        "horn_boar": "Boar",
+        "briar_wolf": "Wolf"
+      },
+      "gates": {
+        "northeast": "Northeast Gate",
+        "west": "West Gate",
+        "east": "East Gate",
+        "north": "North Gate",
+        "south": "South Gate"
+      }
+    },
+    "supplies": {
+      "recover": {
+        "name": "Life Dew",
+        "short_desc": "Restore missing health immediately.",
+        "detail": "Recover {amount} HP"
+      },
+      "pulse": {
+        "name": "Starlight Pulse",
+        "short_desc": "Burst starlight around you.",
+        "detail": "Deal {amount} damage within {radius} m"
+      },
+      "ward": {
+        "name": "Warding Leaf",
+        "short_desc": "Block incoming attacks briefly.",
+        "detail": "Prevent damage for {amount} s"
+      }
+    }
+  },
+  "hero": {
+    "default_name": "Yejun"
+  },
+  "port": {
+    "town": {
+      "walk": "WASD to walk",
+      "interact": "G or click to talk",
+      "talk": "{name} · G or click",
+      "leave": "Back to the street",
+      "arrival": "Outside the Mercenary Guild.",
+      "day": "Day",
+      "night": "Night",
+      "awaken": "You awoke beside Sera’s wardstone.",
+      "record": "Last hunt",
+      "first_walk": "Walk through Brent with WASD.",
+      "first_talk": "Approach a local and press G, or click them.",
+      "walk_touch": "Drag left to walk",
+      "tap_badge": "Tap",
+      "first_walk_touch": "Push the stick at the bottom left to walk through Brent.",
+      "touch_talk": "Talk",
+      "talk_touch": "{name} · tap Talk",
+      "interact_touch": "Walk up to a local to talk",
+      "first_talk_touch": "Walk up to a local and tap Talk at the bottom right.",
+      "npc": {
+        "market": "Market Merchant",
+        "forge": "Kyle",
+        "guild": "Valen",
+        "inn": "Lina",
+        "hearth": "Sera"
+      },
+      "line": {
+        "market": "Oh, a new face! Welcome. Look at the goods first, then we'll talk price.",
+        "market.again": "Back again, eh? Take a look at what came in today!",
+        "forge": "Wait—what's that on your wrist? That's no ordinary ruin stone. Hold still a second.",
+        "forge.again": "You're back. Got anything for the forge?",
+        "guild": "Caught your breath, stranger? This is my guild. Work goes up on the board.",
+        "guild.again": "You're back. Check the board.",
+        "inn": "There you are! Hands warmed up yet? Come, sit down!",
+        "inn.again": "Welcome back! Come sit. I'll get you something warm.",
+        "hearth": "You're the one from the stone chamber... Come, stand by the light.",
+        "hearth.again": "Welcome back. Rest a while by the wardstone."
+      }
+    },
+    "places": {
+
+      "market": {
+        "name": "Market",
+        "role": "Buy and sell supplies or use a tonic during the current run."
+      },
+      "forge": {
+        "name": "Forge & workshop",
+        "role": "Combat stock & blueprints"
+      },
+      "guild": {
+        "name": "Mercenary guild",
+        "role": "Accept a hunt quest and set the difficulty for your next run."
+      },
+      "inn": {
+        "name": "Inn",
+        "role": "A meal lasts until dawn."
+      },
+      "hearth": {
+        "name": "Ancient wardstone",
+        "role": "Sera tends this respawn point. Improve the wardstone and exchange rune fragments for boss materials."
+      }
+    },
+    "hunt_targets": {
+      "borg": {"short": "Borg"},
+      "mirage": {"name": "Mirage, the Mistfin", "short": "Mirage"},
+      "ark_04": {"name": "Akra, the Steelwing", "short": "Akra"}
+    },
+    "stages": {
+      "meadow": {
+        "name": "Windmill Meadow",
+        "desc": "Open · Hunt Borg"
+      },
+      "reedwood": {
+        "name": "Mistwater Reedwood",
+        "desc": "An outer region reached from the wardstone"
+      },
+      "citadel": {
+        "name": "Ruined Citadel",
+        "desc": "An outer region reached from the wardstone"
+      },
+      "seal_room": {
+        "name": "Sealed Chamber"
+      }
+    },
+    "growth": {
+      "sword": {
+        "name": "Permanent sword growth",
+        "desc": "Kyle tempers your sword, permanently increasing damage."
+      },
+      "bracelet": {
+        "name": "Ancient bracelet growth",
+        "desc": "Kyle refines the bracelet circuits, permanently reducing skill cooldowns."
+      }
+    },
+    "items": {
+      "trail_tonic": {
+        "name": "Trail tonic",
+        "desc": "One expedition: +15 max health. One bottle is consumed on departure."
+      }
+    },
+    "meals": {
+      "hunter_stew": {
+        "name": "Lina's hunter stew",
+        "desc": "A stew of hunting ingredients. One expedition: +25 max health and +1 armor."
+      }
+    },
+    "buy": "Buy · {cost} gold",
+    "sell": "Sell · {cost} gold",
+    "ready": "Ready for next run",
+    "ready_done": "Ready for departure",
+    "cook": "Prepare meal",
+    "meal_queued": "A meal is already prepared",
+    "meal_none": "No meal prepared",
+    "tonic_none": "No tonic readied",
+    "queued": "Ready: {name}",
+    "trade_saved": "Trade saved",
+    "prepared": "Preparation saved",
+    "not_owned": "Not enough in stock",
+    "invalid": "Action unavailable",
+    "locked_stage": "This stage is locked",
+    "facilities": "Maintain facilities",
+    "pity": "Fragment exchange",
+    "codex": "Hunting compendium",
+    "permanent": "Sword & bracelet · Permanent growth",
+    "respawn": "Respawn point: Ancient wardstone",
+    "tutorial": {
+      "step1_title": "Brent · Wardstone Plaza",
+      "step1_body": "The inn overlooks the plaza. Walk down the street to trade at the market, visit Kyle’s forge, or meet Valen at the guild.",
+      "step2_title": "Kyle's forge & workshop",
+      "step2_body": "You are at the forge & workshop. Improve your sword and bracelet permanently; existing gear and facilities are still available.",
+      "step3_title": "Depart from the guild",
+      "step3_body": "You are at the guild. Choose Windmill Meadow and depart at the lower right. Prepared meals and tonics are used when you depart."
+    }
+  },
+  "encounter": {
+    "den_wolf": "Frostmane Alpha",
+    "den_boar": "Cragtusk Matriarch",
+    "den_defeated": "Den chief defeated",
+    "stun": "Staggered",
+    "phase_2": "Phase 2 - Enraged",
+    "prey_returning": "Retreating to its nest",
+    "prey_healing": "Recovering at its nest · Give chase",
+    "prey_untargetable": "Untargetable",
+    "part_broken": "{name} broken",
+    "patterns": {
+      "moonlit_charge": "Iron Rush",
+      "lunar_shockwave": "Tusk Shockwave",
+      "thorny_snare": "Ore Shard Field",
+      "ancient_rune_burst": "Crimson Ore Burst",
+      "briar_lunge": "Fang Lunge",
+      "briar_howl": "Howl"
+    },
+    "part_broken_suffix": "Broken",
+    "overtime": "Defeat Borg",
+    "asleep_mark": "Zz",
+    "named_wake": "It wakes!",
+    "named_raid": "The named beast marches on the Wardstone!",
+    "named_down": "Named beast down!",
+    "named_bonus": "Before the raid · XP +50%"
+  }
+}

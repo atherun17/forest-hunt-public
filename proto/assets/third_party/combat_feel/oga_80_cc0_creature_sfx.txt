@@ -1,0 +1,9 @@
+Name: 80 CC0 creature SFX
+Author: rubberduck (OpenGameArt user)
+Source page: https://opengameart.org/content/80-cc0-creature-sfx
+Download URLs:
+https://opengameart.org/sites/default/files/80-CC0-creature-SFX_0.zip
+License: CC0 1.0
+License URLs: https://creativecommons.org/publicdomain/zero/1.0
+Attribution (if CC-BY): '80 CC0 creature SFX' by rubberduck, https://opengameart.org/content/80-cc0-creature-sfx
+Note: CC0 requires no credit; CC-BY requires credit above.

@@ -1,0 +1,8 @@
+Name: Energy Drain
+Author: qubodup
+Source: https://opengameart.org/content/energy-drain
+License: CC0 1.0 Universal
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Official page directly checked: 2026-11-27
+Archive: qubodup-PowerDrain.7z
+2024-06-23: author changed terms to CC0; old archive restrictions are superseded per current source page.

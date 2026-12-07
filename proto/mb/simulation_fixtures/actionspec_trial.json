@@ -1,0 +1,278 @@
+{
+	"version": "D06-2026-11-27.2",
+	"source": "docs/combat/D06_SKILLS_WEAPONS.md §C 승인 19",
+	"trial_catalog": {
+		"weapons": {
+			"sword": {
+				"actions": {
+					"basic": {
+						"capabilities": [
+							"contact",
+							"direction"
+						],
+						"range": 2.7
+					},
+					"direction": {
+						"capabilities": [
+							"contact",
+							"direction"
+						],
+						"range": 4,
+						"windup": 0.14,
+						"recovery": 0.24
+					},
+					"dash": {
+						"capabilities": [
+							"contact",
+							"direction",
+							"movement"
+						],
+						"range": 4,
+						"windup": 0.14,
+						"recovery": 0.24
+					}
+				},
+				"basic": {
+					"action": "basic",
+					"delivery": {
+						"kind": "contact",
+						"radius": 1.55,
+						"angle": 105
+					},
+					"mv": 1,
+					"slots": 2
+				}
+			},
+			"unarmed": {
+				"actions": {
+					"basic": {
+						"capabilities": [
+							"contact",
+							"direction"
+						],
+						"range": 1.7
+					}
+				},
+				"basic": {
+					"action": "basic",
+					"delivery": {
+						"kind": "contact",
+						"radius": 0.85,
+						"angle": 105
+					},
+					"mv": 1,
+					"slots": 2
+				}
+			}
+		},
+		"fallback": {
+			"direction": {
+				"capabilities": [
+					"direction"
+				],
+				"windup": 0.14,
+				"recovery": 0.24,
+				"range": 4
+			},
+			"self": {
+				"capabilities": [],
+				"windup": 0.14,
+				"recovery": 0.24,
+				"range": 0
+			},
+			"dash": {
+				"capabilities": [
+					"direction",
+					"movement"
+				],
+				"windup": 0.14,
+				"recovery": 0.24,
+				"range": 4
+			}
+		},
+		"cards": {
+			"rush_cut": {
+				"action": "dash",
+				"delivery": {
+					"kind": "contact",
+					"radius": 3.4,
+					"angle": 100
+				},
+				"mv_ref": "rush_cut",
+				"slots": 2,
+				"cooldown": 40
+			},
+			"whirlwind": {
+				"action": "self",
+				"delivery": {
+					"kind": "self_area",
+					"radius": 4.5
+				},
+				"mv_ref": "whirlwind",
+				"slots": 2,
+				"cooldown": 50
+			},
+			"overhead_slam": {
+				"action": "direction",
+				"delivery": {
+					"kind": "contact",
+					"radius": 4.0,
+					"angle": 68
+				},
+				"mv_ref": "overhead_slam",
+				"slots": 2,
+				"cooldown": 65
+			},
+			"blade_storm": {
+				"action": "self",
+				"delivery": {
+					"kind": "self_area",
+					"radius": 5.5
+				},
+				"mv_ref": "blade_storm",
+				"slots": 2,
+				"cooldown": 90
+			},
+			"moon_arc": {
+				"action": "direction",
+				"delivery": {
+					"kind": "wave",
+					"range": 4,
+					"speed": 9,
+					"radius": 0.32
+				},
+				"mv_ref": "moon_arc",
+				"slots": 2,
+				"cooldown": 55
+			},
+			"cleaving_fang": {
+				"action": "direction",
+				"delivery": {
+					"kind": "contact",
+					"radius": 3.8,
+					"angle": 42
+				},
+				"mv_ref": "cleaving_fang",
+				"slots": 2,
+				"cooldown": 75
+			}
+		},
+		"tags": {
+			"wave": {
+				"kind": "extra",
+				"parameter": "range",
+				"delivery": {
+					"kind": "wave",
+					"range": 4,
+					"speed": 10,
+					"radius": 0.38
+				},
+				"requires": [
+					"direction"
+				]
+			},
+			"multihit": {
+				"kind": "multi_hit",
+				"value": 2
+			},
+			"burst": {
+				"kind": "burst",
+				"value": 1,
+				"interval": 0.1
+			},
+			"pierce": {
+				"kind": "pierce",
+				"value": 1
+			},
+			"split": {
+				"kind": "split",
+				"value": 1
+			},
+			"orbit": {
+				"kind": "orbit",
+				"value": 1.0
+			},
+			"cone": {
+				"kind": "shape",
+				"shape": "cone",
+				"value": 2.5
+			},
+			"ring": {
+				"kind": "shape",
+				"shape": "ring",
+				"value": 2.5
+			}
+		}
+	},
+	"rank": {
+		"max": 5,
+		"scalar_step": 0.2,
+		"count_step": 1
+	},
+	"slots": {
+		"card": 2,
+		"basic": 2,
+		"skill": 4,
+		"artifact": 4
+	},
+	"axes": "add_within_multiply_across",
+	"motion": {
+		"max_rate": 2.5
+	},
+	"limits": {
+		"depth": 8,
+		"children": 4096,
+		"active": 512,
+		"operations": 2000
+	},
+	"control": {
+		"boss_window": 6,
+		"second": 0.5,
+		"third": 0
+	},
+	"mv": {
+		"basic": {
+			"value": 1,
+			"source": "D06 §C 값 1"
+		},
+		"moon_arc": {
+			"value": 21.153846153846153,
+			"legacy_damage": 275,
+			"source": "proto/data/specials.json:moon_arc.damage"
+		},
+		"rush_cut": {
+			"value": 17.692307692307693,
+			"legacy_damage": 230,
+			"source": "proto/data/specials.json:rush_cut.damage"
+		},
+		"whirlwind": {
+			"value": 15.76923076923077,
+			"legacy_damage": 205,
+			"source": "proto/data/specials.json:whirlwind.damage"
+		},
+		"overhead_slam": {
+			"value": 36.92307692307692,
+			"legacy_damage": 480,
+			"source": "proto/data/specials.json:overhead_slam.damage"
+		},
+		"blade_storm": {
+			"value": 30.0,
+			"legacy_damage": 390,
+			"source": "proto/data/specials.json:blade_storm.damage"
+		},
+		"cleaving_fang": {
+			"value": 44.61538461538461,
+			"legacy_damage": 580,
+			"source": "proto/data/specials.json:cleaving_fang.damage"
+		}
+	},
+	"mv_reference": {
+		"weapon": "sword",
+		"attack_base": 13,
+		"primary_stat": 0,
+		"dice": 0,
+		"bonus": 0,
+		"formula": "legacy damage / attack_base",
+		"tuning": "MB-D07"
+	}
+}

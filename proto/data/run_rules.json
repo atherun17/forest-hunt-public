@@ -1,0 +1,429 @@
+{
+  "_doc": "M1 판의 수치표. 하루 시계, 북동 습격, 흔적, 난이도와 이어 하기 시작값. M1-Q01에서 조정한다.",
+  "_start_values": [
+    "big_raid.count_mult",
+    "big_raid.elites_damage_mult",
+    "big_raid.elites_hp_mult",
+    "big_raid.preview_ping_sec",
+    "checkpoint.on_resume_clear_enemies",
+    "checkpoint.resume_prep_sec",
+    "checkpoint.slots",
+    "checkpoint.trigger",
+    "difficulty.default",
+    "difficulty.first_run_recommended",
+    "difficulty.protection.effective_late_mult_preview.easy.run1",
+    "difficulty.protection.effective_late_mult_preview.easy.run2",
+    "difficulty.protection.effective_late_mult_preview.easy.run3",
+    "difficulty.protection.effective_late_mult_preview.easy.run4",
+    "difficulty.protection.effective_late_mult_preview.normal.run1",
+    "difficulty.protection.effective_late_mult_preview.normal.run2",
+    "difficulty.protection.effective_late_mult_preview.normal.run3",
+    "difficulty.protection.effective_late_mult_preview.normal.run4",
+    "difficulty.protection.ramp_end_sec",
+    "difficulty.protection.ramp_start_sec",
+    "difficulty.protection.strength_by_run",
+    "difficulty.tiers.easy.enemy_damage_mult",
+    "difficulty.tiers.easy.enemy_growth_mult",
+    "difficulty.tiers.easy.gold_mult",
+    "difficulty.tiers.easy.protection_late_damage_mult",
+    "difficulty.tiers.normal.enemy_damage_mult",
+    "difficulty.tiers.normal.enemy_growth_mult",
+    "difficulty.tiers.normal.gold_mult",
+    "difficulty.tiers.normal.protection_late_damage_mult",
+    "difficulty.time_scaling.hp_mult_per_wave",
+    "difficulty.time_scaling.reinforce_hp_mult",
+    "difficulty.time_scaling.reinforce_wave_list",
+    "hearth.absent_radius_m",
+    "hearth.big_raid_strike_mult",
+    "hearth.heals_between_raids",
+    "hearth.max_hp",
+    "hearth.normal_raid_absent_chip_ratio",
+    "hearth.normal_raid_strike_mult",
+    "hero_death.hearth_cost_ratio",
+    "hero_death.respawn_invulnerable_sec",
+    "hero_death.respawn_sec",
+    "hero_death.run_failed_on_hearth_zero",
+    "prey.appears",
+    "prey.body_hp_per_raid",
+    "prey.body_hp_max_mult",
+    "prey.flee_hp_ratio",
+    "prey.flee_max_count",
+    "prey.flee_regen_ratio_per_sec",
+    "prey.flee_resume_hp_ratio",
+    "prey.flee_speed_mult",
+    "prey.id",
+    "prey.intro_sec_max",
+    "prey.intro_sec_min",
+    "recall.arrival_offset_m",
+    "recall.cast_sec",
+    "recall.cooldown_sec",
+    "recall.interrupted_by_damage",
+    "run.target_max_sec",
+    "run.target_min_sec",
+    "timeline.after_last_wave",
+    "timeline.big_raid_every_n_waves",
+    "timeline.daylight_raids_per_cycle",
+    "timeline.burst_sec_big",
+    "timeline.burst_sec_normal",
+    "timeline.first_big_raid_wave",
+    "timeline.total_waves",
+    "trails.count_default",
+    "trails.first_raid_wins",
+    "trails.next_raid_wins",
+    "trails.count_max",
+    "trails.count_min",
+    "trails.kinds",
+    "trails.pack_hp_mult",
+    "trails.pack_size_max",
+    "trails.pack_size_min",
+    "trails.reach_radius_m",
+    "trails.reveal_nest_on_all_followed",
+    "waves[*]",
+    "day_clock",
+    "hunt_rewards",
+    "combat.special_unlock_levels",
+    "combat.ultimate_unlock_level",
+    "combat.ultimate_duration_sec",
+    "combat.boss_bracelet_damage_multiplier"
+  ],
+  "run": {
+    "_note": "결계석이 터질 때까지 이어지는 한 판. 목표 시간은 M1-Q01에서 검수한다.",
+    "target_min_sec": 1500,
+    "target_max_sec": 2100
+  },
+  "timeline": {
+    "_note": "플레이어가 차례대로 부른다. 낮 습격 열 번 뒤에 밤 습격 편성이 온다. 낮 편성 17개 이후에는 마지막 네 칸을 되풀이한다.",
+    "daylight_raids_per_cycle": 10,
+    "big_raid_every_n_waves": 4,
+    "first_big_raid_wave": 5,
+    "total_waves": 17,
+    "after_last_wave": "repeat_last_cycle",
+    "burst_sec_normal": 6,
+    "burst_sec_big": 10,
+    "_legacy": "waves.gd PREP_SEC=30, WAVE_INTERVAL=45, PREVIEW_SEC=10, BURST_SEC=6, WAVES=10. 큰 습격 개념은 없었다(5웨이브 보스, 10웨이브 보르그만 특별)"
+  },
+  "hearth": {
+    "_note": "부른 습격자는 결계석을 직접 공격한다. 피해 배율은 그 적이 들어온 습격을 따른다.",
+    "max_hp": 900,
+    "absent_radius_m": 18,
+    "big_raid_strike_mult": 0.04,
+    "normal_raid_absent_chip_ratio": 0.0,
+    "normal_raid_strike_mult": 0.12,
+    "heals_between_raids": false,
+    "_legacy": "camp.gd MAX_HP=900 (같음). 자리 비움 개념과 비율 피해는 없었다(적이 직접 때림)"
+  },
+  "hero_death": {
+    "_note": "쓰러지면 respawn_sec 뒤 결계석에서 되살아난다. 그때 결계석 최대 체력의 hearth_cost_ratio(10%=90)를 쓴다. 결계석 체력이 0이 되면 원정 실패다.",
+    "respawn_sec": 5,
+    "hearth_cost_ratio": 0.1,
+    "respawn_invulnerable_sec": 2.0,
+    "run_failed_on_hearth_zero": true,
+    "_legacy": "쓰러짐 규칙 없음(결계석 0이 패배). 무적은 run.json player_defaults.invulnerability_sec=0.5"
+  },
+  "recall": {
+    "_note": "귀환 버튼. 큰 습격을 부를 수 있거나 진행 중일 때 쓸 수 있고 결계석으로 돌아가는 시전이다. 맞으면 끊긴다.",
+    "cast_sec": 1.5,
+    "interrupted_by_damage": true,
+    "cooldown_sec": 0.0,
+    "arrival_offset_m": 3.0,
+    "_legacy": "없음. 영웅 시작 위치는 game.gd에서 FieldMap.NEXUS_RADIUS+1.2(m)"
+  },
+  "trails": {
+    "_note": "이번 사냥에서 이긴 습격 수가 기준이다. 앞 흔적 무리를 잡아야 다음 흔적을 연다.",
+    "first_raid_wins": 1,
+    "next_raid_wins": 2,
+    "count_min": 3,
+    "count_max": 5,
+    "count_default": 4,
+    "kinds": [
+      "footprint",
+      "broken_tree",
+      "bloodstain"
+    ],
+    "pack_size_min": 4,
+    "pack_size_max": 6,
+    "pack_hp_mult": 1.0,
+    "reach_radius_m": 4.0,
+    "reveal_nest_on_all_followed": true,
+    "_legacy": "없음. 지금 큰 사냥감은 spawns.json borg_at_360s로 시간 때 나온다"
+  },
+  "prey": {
+    "_note": "사냥감(1구역 보르그). 처음 만날 때 intro 연출. 피격 뒤에도 보르그가 살아 있고 체력이 flee_hp_ratio 아래로 떨어지면 둥지로 달아난다. 둥지에서 초당 flee_regen_ratio_per_sec(최대 체력 기준)로 회복하며, 영웅이 둥지에 오거나 flee_resume_hp_ratio에 닿으면 다시 싸운다. 도주는 flee_max_count회까지만 한다(무한 도주 방지).",
+    "id": "borg",
+    "body_hp_per_raid": 0.05,
+    "body_hp_max_mult": 1.43,
+    "intro_sec_min": 3,
+    "intro_sec_max": 5,
+    "flee_hp_ratio": 0.3,
+    "flee_regen_ratio_per_sec": 0.01,
+    "flee_resume_hp_ratio": 0.6,
+    "flee_max_count": 2,
+    "flee_speed_mult": 1.4,
+    "appears": "trail_nest",
+    "_legacy": "encounters.json boss.spawn_sec=360, total_hp=9600(그대로 둠), waves.gd 10웨이브 보르그 습격(북문). 새 규칙에서는 습격이 아니라 둥지에 있는 사냥감이다"
+  },
+  "difficulty": {
+    "_note": "쉬움은 수입 2배, 보통은 적이 시간에 따라 세진다. 첫 원정 보호는 '늦은 구간 적 피해 배율'을 낮추고, 원정 차례에 따라 강도(strength)를 서서히 줄인다. 실효 배율 = lerp(1.0, protection_late_damage_mult, strength). 보호 구간은 ramp_start_sec~ramp_end_sec에 1.0에서 늦은 배율로 내려가고 그 뒤는 유지한다. 원정 차례 = 정산된 원정 수 + 1.",
+    "default": "normal",
+    "first_run_recommended": "easy",
+    "tiers": {
+      "easy": {
+        "gold_mult": 2.0,
+        "enemy_damage_mult": 0.75,
+        "enemy_growth_mult": 0.85,
+        "protection_late_damage_mult": 0.27
+      },
+      "normal": {
+        "gold_mult": 1.0,
+        "enemy_damage_mult": 1.0,
+        "enemy_growth_mult": 1.0,
+        "protection_late_damage_mult": 0.38
+      }
+    },
+    "time_scaling": {
+      "hp_mult_per_wave": 0.02,
+      "reinforce_hp_mult": 1.03,
+      "reinforce_wave_list": [
+        5,
+        9,
+        13,
+        17
+      ]
+    },
+    "protection": {
+      "ramp_start_sec": 120,
+      "ramp_end_sec": 255,
+      "strength_by_run": [
+        {
+          "run": 1,
+          "strength": 1.0
+        },
+        {
+          "run": 2,
+          "strength": 0.6
+        },
+        {
+          "run": 3,
+          "strength": 0.3
+        },
+        {
+          "run": 4,
+          "strength": 0.0
+        }
+      ],
+      "effective_late_mult_preview": {
+        "easy": {
+          "run1": 0.27,
+          "run2": 0.562,
+          "run3": 0.781,
+          "run4": 1.0
+        },
+        "normal": {
+          "run1": 0.38,
+          "run2": 0.628,
+          "run3": 0.814,
+          "run4": 1.0
+        }
+      }
+    },
+    "_legacy": "일반 적 체력은 웨이브마다 2%씩 늘고 보강 때 1.03배가 된다. 정예의 체력 증가율은 big_raid에서 따로 정한다."
+  },
+  "waves": [
+    {
+      "wave": 1,
+      "start_sec": 30,
+      "kind": "normal",
+      "legacy_spec_index": 0,
+      "base_count": 12,
+      "lead_kind": "charging_stag"
+    },
+    {
+      "wave": 2,
+      "start_sec": 75,
+      "kind": "normal",
+      "legacy_spec_index": 1,
+      "base_count": 14,
+      "lead_kind": "charging_stag"
+    },
+    {
+      "wave": 3,
+      "start_sec": 120,
+      "kind": "normal",
+      "legacy_spec_index": 2,
+      "base_count": 16,
+      "lead_kind": "horn_boar"
+    },
+    {
+      "wave": 4,
+      "start_sec": 165,
+      "kind": "normal",
+      "legacy_spec_index": 3,
+      "base_count": 20,
+      "lead_kind": "briar_wolf"
+    },
+    {
+      "wave": 5,
+      "start_sec": 210,
+      "kind": "big",
+      "legacy_spec_index": 4,
+      "base_count": 22,
+      "lead_kind": "briar_wolf",
+      "wave_boss": "lair_miniboss_or_elite_pack"
+    },
+    {
+      "wave": 6,
+      "start_sec": 255,
+      "kind": "normal",
+      "legacy_spec_index": 5,
+      "base_count": 26,
+      "lead_kind": "horn_boar"
+    },
+    {
+      "wave": 7,
+      "start_sec": 300,
+      "kind": "normal",
+      "legacy_spec_index": 6,
+      "base_count": 30,
+      "lead_kind": "briar_wolf"
+    },
+    {
+      "wave": 8,
+      "start_sec": 345,
+      "kind": "normal",
+      "legacy_spec_index": 7,
+      "base_count": 35,
+      "lead_kind": "horn_boar"
+    },
+    {
+      "wave": 9,
+      "start_sec": 390,
+      "kind": "big",
+      "legacy_spec_index": 8,
+      "base_count": 40,
+      "lead_kind": "briar_wolf",
+      "wave_boss": "elite_horn_boar_x1_plus_elite_briar_wolf_x2"
+    },
+    {
+      "wave": 10,
+      "start_sec": 435,
+      "kind": "normal",
+      "legacy_spec_index": 8,
+      "base_count": 40,
+      "lead_kind": "briar_wolf"
+    },
+    {
+      "wave": 11,
+      "start_sec": 480,
+      "kind": "normal",
+      "legacy_spec_index": 8,
+      "base_count": 40,
+      "lead_kind": "briar_wolf"
+    },
+    {
+      "wave": 12,
+      "start_sec": 525,
+      "kind": "normal",
+      "legacy_spec_index": 8,
+      "base_count": 40,
+      "lead_kind": "briar_wolf"
+    },
+    {
+      "wave": 13,
+      "start_sec": 570,
+      "kind": "big",
+      "legacy_spec_index": 8,
+      "base_count": 40,
+      "lead_kind": "briar_wolf",
+      "wave_boss": "elite_pack_x2"
+    },
+    {
+      "wave": 14,
+      "start_sec": 615,
+      "kind": "normal",
+      "legacy_spec_index": 8,
+      "base_count": 40,
+      "lead_kind": "briar_wolf"
+    },
+    {
+      "wave": 15,
+      "start_sec": 660,
+      "kind": "normal",
+      "legacy_spec_index": 8,
+      "base_count": 40,
+      "lead_kind": "briar_wolf"
+    },
+    {
+      "wave": 16,
+      "start_sec": 705,
+      "kind": "normal",
+      "legacy_spec_index": 8,
+      "base_count": 40,
+      "lead_kind": "briar_wolf"
+    },
+    {
+      "wave": 17,
+      "start_sec": 750,
+      "kind": "big",
+      "legacy_spec_index": 8,
+      "base_count": 44,
+      "lead_kind": "briar_wolf",
+      "wave_boss": "final_elite_pack_x3"
+    }
+  ],
+  "combat": {
+    "special_unlock_levels": [2, 4],
+    "ultimate_unlock_level": 6,
+    "ultimate_duration_sec": 10.0,
+    "boss_bracelet_damage_multiplier": 0.5
+  },
+  "common_combat": {
+    "blade_start_mult": 1.65,
+    "blade_mult_at_full_build": 11.2,
+    "skill_mult_at_full_build": 7.0,
+    "growth_start_level": 6,
+    "full_build_level": 30,
+    "defense_base_mult": 2.75
+  },
+  "big_raid": {
+    "_note": "큰 습격은 base_count에 count_mult를 곱한다. 웨이브 보스는 waves[].wave_boss. 5번째: 둥지 작은 우두머리(miniboss_briar_alpha, 살아 있으면 습격, 이미 잡았으면 정예 무리). 9번째: 정예 멧돼지 1 + 정예 가시늑대 2. 13번째: 위 정예 무리 2배. 17번째: 마지막 큰 습격, 정예 무리 3배. 보르그는 웨이브 보스가 아니라 사냥감(prey)이라 습격표에 없다.",
+    "count_mult": 1.3,
+    "preview_ping_sec": 10,
+    "elites_hp_mult": 3.6,
+    "elite_hp_per_wave": 0.07,
+    "elite_reinforce_hp_mult": 1.15,
+    "elites_damage_mult": 1.5,
+    "_legacy": "waves.gd 5웨이브(210초) 작은 우두머리 습격, spawns.json 정예 멧돼지 240초·정예 가시늑대 x2 300초·보르그 360초, 10웨이브 보르그 435초"
+  },
+  "checkpoint": {
+    "_note": "새벽이 시작되거나 큰 습격의 적을 모두 처치하면 이어 하기 지점 하나를 덮어 쓴다.",
+    "trigger": "dawn_or_big_raid_end",
+    "slots": 1,
+    "resume_prep_sec": 0,
+    "on_resume_clear_enemies": true,
+    "_legacy": "없음(마을 자동 저장만 있음)"
+  },
+  "hunt_rewards": {
+    "forage_kills_per_step": 8,
+    "forage_shares": [1.0, 0.5, 0.25, 0.0],
+    "raid_clear_xp_share": 1.25,
+    "raid_share": 0.5,
+    "gold_per_creep": 2
+  },
+  "day_clock": {
+    "day_sec": 720,
+    "night_at_sec": 480,
+    "dawn_at_sec": 660,
+    "camera_height": 12.2,
+    "camera_close_height": 7.3,
+    "camera_hunt_far_height": 12.7,
+    "camera_wide_height": 14.6,
+    "night_count_mult_per_day": 1.3,
+    "night_elites_per_day": 1,
+    "night_boss_hp_mult_per_day": 1.4,
+    "daylight_growth_share": 0.5,
+    "ordinary_hp_mult_per_day": 1.1,
+    "ordinary_total_daily_hp_cap": 1.3,
+    "night_base_count": 48,
+    "night_elite_packs": 3
+  }
+}

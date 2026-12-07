@@ -1,0 +1,74 @@
+{
+  "rush_cut": {
+    "name_ko": "돌진 베기",
+    "name_en": "Rush Cut",
+    "cooldown_sec": 40,
+    "damage": 230,
+    "radius": 3.4,
+    "arc_deg": 100,
+    "knockback": 9,
+    "lunge_m": 3.1,
+    "travel_speed": 0.0,
+    "part": 1.4
+  },
+  "whirlwind": {
+    "name_ko": "회오리 베기",
+    "name_en": "Whirlwind",
+    "cooldown_sec": 50,
+    "damage": 205,
+    "radius": 4.5,
+    "arc_deg": 360,
+    "knockback": 6,
+    "lunge_m": 0.0,
+    "travel_speed": 0.0,
+    "part": 1.0
+  },
+  "overhead_slam": {
+    "name_ko": "내려찍기",
+    "name_en": "Overhead Slam",
+    "cooldown_sec": 65,
+    "damage": 480,
+    "radius": 4.0,
+    "arc_deg": 68,
+    "knockback": 12,
+    "lunge_m": 0.0,
+    "travel_speed": 0.0,
+    "part": 1.8
+  },
+  "blade_storm": {
+    "name_ko": "검기 폭풍",
+    "name_en": "Blade Storm",
+    "cooldown_sec": 90,
+    "damage": 390,
+    "radius": 5.5,
+    "arc_deg": 360,
+    "knockback": 10,
+    "lunge_m": 0.0,
+    "travel_speed": 0.0,
+    "part": 1.2
+  },
+  "moon_arc": {
+    "name_ko": "반달 검기",
+    "name_en": "Moon Arc",
+    "cooldown_sec": 55,
+    "damage": 275,
+    "radius": 4.0,
+    "arc_deg": 145,
+    "knockback": 7,
+    "lunge_m": 0.0,
+    "travel_speed": 9.0,
+    "part": 1.15
+  },
+  "cleaving_fang": {
+    "name_ko": "엄니 가르기",
+    "name_en": "Cleaving Fang",
+    "cooldown_sec": 75,
+    "damage": 580,
+    "radius": 3.8,
+    "arc_deg": 42,
+    "knockback": 7,
+    "lunge_m": 0.0,
+    "travel_speed": 0.0,
+    "part": 2.0
+  }
+}

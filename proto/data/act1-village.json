@@ -1,0 +1,991 @@
+{
+  "meta": {
+    "version": "0.1.0",
+    "act": 1,
+    "monetization_rule": "cosmetic_only_zero_p2w",
+    "death_retention_rate": 0.5,
+    "updated_at": "2026-11-19"
+  },
+  "materials": [
+    {
+      "id": "slime_gel",
+      "rarity": "common",
+      "source_enemy_id": "charging_stag",
+      "drop_chance": 0.15,
+      "avg_per_full_run": 65
+    },
+    {
+      "id": "boar_tusk",
+      "rarity": "common",
+      "source_enemy_id": "horned_boar",
+      "drop_chance": 0.2,
+      "avg_per_full_run": 28
+    },
+    {
+      "id": "briar_fang",
+      "rarity": "common",
+      "source_enemy_id": "briar_wolf",
+      "drop_chance": 0.2,
+      "avg_per_full_run": 42
+    },
+    {
+      "id": "wisp_ash",
+      "rarity": "common",
+      "source_enemy_id": "ruins_wisp",
+      "drop_chance": 0.22,
+      "avg_per_full_run": 36
+    },
+    {
+      "id": "stonekin_chunk",
+      "rarity": "common",
+      "source_enemy_id": "cracked_stonekin",
+      "drop_chance": 0.28,
+      "avg_per_full_run": 32
+    },
+    {
+      "id": "spore_sac",
+      "rarity": "common",
+      "source_enemy_id": "spore_puff",
+      "drop_chance": 0.25,
+      "avg_per_full_run": 24
+    },
+    {
+      "id": "corrupted_iron",
+      "rarity": "common",
+      "source_enemy_id": "corrupted_rune_knight",
+      "drop_chance": 0.6,
+      "avg_per_full_run": 14
+    },
+    {
+      "id": "rare_rune_fragment",
+      "rarity": "rare",
+      "source_enemy_id": "corrupted_rune_knight_and_miniboss",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 21
+    },
+    {
+      "id": "shattered_moon_antler",
+      "rarity": "boss_part",
+      "source_enemy_id": "borg_moonlit_antlers",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 1.5
+    },
+    {
+      "id": "mossy_rune_carapace",
+      "rarity": "boss_part",
+      "source_enemy_id": "borg_ancient_moss_carapace",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 1.5
+    },
+    {
+      "id": "wardens_vine_tail",
+      "rarity": "boss_part",
+      "source_enemy_id": "borg_briar_vine_tail",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 1.5
+    },
+    {
+      "id": "edeline_rune_core",
+      "rarity": "boss_core",
+      "source_enemy_id": "borg",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 1.0
+    },
+    {
+      "id": "mirage_glow_scale",
+      "rarity": "boss_part",
+      "source_enemy_id": "miraju",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 4
+    },
+    {
+      "id": "mirage_sinew",
+      "rarity": "boss_part",
+      "source_enemy_id": "miraju",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 3
+    },
+    {
+      "id": "mirage_fin_sap",
+      "rarity": "boss_part",
+      "source_enemy_id": "miraju",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 3
+    },
+    {
+      "id": "mirage_dorsal_fin",
+      "rarity": "boss_part",
+      "source_enemy_id": "miraju_dorsal_fin",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 1
+    },
+    {
+      "id": "mirage_tail_fin",
+      "rarity": "boss_part",
+      "source_enemy_id": "miraju_tail",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 1
+    },
+    {
+      "id": "akra_heart_core",
+      "rarity": "boss_core",
+      "source_enemy_id": "akra",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 1
+    },
+    {
+      "id": "akra_wing_membrane",
+      "rarity": "boss_part",
+      "source_enemy_id": "akra_wing_membranes",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 1
+    },
+    {
+      "id": "akra_core_shard",
+      "rarity": "boss_part",
+      "source_enemy_id": "akra_thorax_core",
+      "drop_chance": 1.0,
+      "avg_per_full_run": 1
+    }
+  ],
+  "economy": {
+    "gold_per_run": {
+      "death_300s_gross": 220,
+      "death_300s_retained": 110,
+      "death_600s_gross": 560,
+      "death_600s_retained": 280,
+      "clear_600s_total": 1200
+    },
+    "shop_reroll": {
+      "base_free_rerolls": 1,
+      "max_facility_bonus_rerolls": 3,
+      "gold_reroll_costs": [
+        30,
+        60,
+        120,
+        200
+      ],
+      "currency_type": "run_gold"
+    },
+    "pity_exchange": {
+      "currency_item_id": "rare_rune_fragment",
+      "boss_part_cost": 20,
+      "boss_core_cost": 35,
+      "exchangeable_part_ids": [
+        "shattered_moon_antler",
+        "mossy_rune_carapace",
+        "wardens_vine_tail"
+      ]
+    },
+    "progression_targets": {
+      "expected_first_boss_clear_run_min": 3,
+      "expected_first_boss_clear_run_max": 5,
+      "expected_act1_complete_run_min": 8,
+      "expected_act1_complete_run_max": 12
+    }
+  },
+  "weapon_upgrades": [
+    {
+      "weapon_id": "moonlight_slash",
+      "name_ko": "월광 검기",
+      "tiers": [
+        {
+          "tier": 1,
+          "gold_cost": 90,
+          "materials": {
+            "slime_gel": 15,
+            "briar_fang": 10
+          },
+          "effect": {
+            "damage_multiplier_add": 0.08
+          }
+        },
+        {
+          "tier": 2,
+          "gold_cost": 180,
+          "materials": {
+            "slime_gel": 25,
+            "briar_fang": 18
+          },
+          "effect": {
+            "damage_multiplier_add": 0.16,
+            "cooldown_reduction_add": 0.05
+          }
+        },
+        {
+          "tier": 3,
+          "gold_cost": 320,
+          "materials": {
+            "slime_gel": 35,
+            "briar_fang": 25,
+            "rare_rune_fragment": 6
+          },
+          "effect": {
+            "damage_multiplier_add": 0.25,
+            "cooldown_reduction_add": 0.08,
+            "part_damage_multiplier_add": 0.1
+          }
+        },
+        {
+          "tier": 4,
+          "gold_cost": 500,
+          "materials": {
+            "briar_fang": 30,
+            "rare_rune_fragment": 10,
+            "shattered_moon_antler": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.35,
+            "cooldown_reduction_add": 0.12,
+            "part_damage_multiplier_add": 0.2
+          }
+        },
+        {
+          "tier": 5,
+          "gold_cost": 750,
+          "materials": {
+            "rare_rune_fragment": 14,
+            "shattered_moon_antler": 2,
+            "mossy_rune_carapace": 1,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.5,
+            "cooldown_reduction_add": 0.15,
+            "part_damage_multiplier_add": 0.3,
+            "awakened_extra_projectile": 1
+          }
+        }
+      ]
+    },
+    {
+      "weapon_id": "starlight_dagger",
+      "name_ko": "별빛 단검",
+      "tiers": [
+        {
+          "tier": 1,
+          "gold_cost": 90,
+          "materials": {
+            "boar_tusk": 15,
+            "wisp_ash": 10
+          },
+          "effect": {
+            "damage_multiplier_add": 0.08
+          }
+        },
+        {
+          "tier": 2,
+          "gold_cost": 180,
+          "materials": {
+            "boar_tusk": 25,
+            "wisp_ash": 18
+          },
+          "effect": {
+            "damage_multiplier_add": 0.16,
+            "cooldown_reduction_add": 0.05
+          }
+        },
+        {
+          "tier": 3,
+          "gold_cost": 320,
+          "materials": {
+            "boar_tusk": 35,
+            "wisp_ash": 25,
+            "rare_rune_fragment": 6
+          },
+          "effect": {
+            "damage_multiplier_add": 0.25,
+            "cooldown_reduction_add": 0.08,
+            "part_damage_multiplier_add": 0.1
+          }
+        },
+        {
+          "tier": 4,
+          "gold_cost": 500,
+          "materials": {
+            "wisp_ash": 30,
+            "rare_rune_fragment": 10,
+            "shattered_moon_antler": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.35,
+            "cooldown_reduction_add": 0.12,
+            "part_damage_multiplier_add": 0.2
+          }
+        },
+        {
+          "tier": 5,
+          "gold_cost": 750,
+          "materials": {
+            "rare_rune_fragment": 14,
+            "shattered_moon_antler": 2,
+            "wardens_vine_tail": 1,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.5,
+            "cooldown_reduction_add": 0.15,
+            "part_damage_multiplier_add": 0.3,
+            "awakened_extra_projectile": 1
+          }
+        }
+      ]
+    },
+    {
+      "weapon_id": "guardian_rune_orb",
+      "name_ko": "수호의 룬 구슬",
+      "tiers": [
+        {
+          "tier": 1,
+          "gold_cost": 90,
+          "materials": {
+            "stonekin_chunk": 15,
+            "wisp_ash": 10
+          },
+          "effect": {
+            "damage_multiplier_add": 0.08
+          }
+        },
+        {
+          "tier": 2,
+          "gold_cost": 180,
+          "materials": {
+            "stonekin_chunk": 25,
+            "wisp_ash": 18
+          },
+          "effect": {
+            "damage_multiplier_add": 0.16,
+            "cooldown_reduction_add": 0.05
+          }
+        },
+        {
+          "tier": 3,
+          "gold_cost": 320,
+          "materials": {
+            "stonekin_chunk": 35,
+            "wisp_ash": 25,
+            "rare_rune_fragment": 6
+          },
+          "effect": {
+            "damage_multiplier_add": 0.25,
+            "cooldown_reduction_add": 0.08,
+            "part_damage_multiplier_add": 0.1
+          }
+        },
+        {
+          "tier": 4,
+          "gold_cost": 500,
+          "materials": {
+            "wisp_ash": 30,
+            "rare_rune_fragment": 10,
+            "mossy_rune_carapace": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.35,
+            "cooldown_reduction_add": 0.12,
+            "part_damage_multiplier_add": 0.2
+          }
+        },
+        {
+          "tier": 5,
+          "gold_cost": 750,
+          "materials": {
+            "rare_rune_fragment": 14,
+            "mossy_rune_carapace": 2,
+            "wardens_vine_tail": 1,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.5,
+            "cooldown_reduction_add": 0.15,
+            "part_damage_multiplier_add": 0.3,
+            "awakened_extra_projectile": 1
+          }
+        }
+      ]
+    },
+    {
+      "weapon_id": "ancient_lightning",
+      "name_ko": "고대 낙뢰",
+      "tiers": [
+        {
+          "tier": 1,
+          "gold_cost": 90,
+          "materials": {
+            "wisp_ash": 15,
+            "corrupted_iron": 10
+          },
+          "effect": {
+            "damage_multiplier_add": 0.08
+          }
+        },
+        {
+          "tier": 2,
+          "gold_cost": 180,
+          "materials": {
+            "wisp_ash": 25,
+            "corrupted_iron": 18
+          },
+          "effect": {
+            "damage_multiplier_add": 0.16,
+            "cooldown_reduction_add": 0.05
+          }
+        },
+        {
+          "tier": 3,
+          "gold_cost": 320,
+          "materials": {
+            "wisp_ash": 35,
+            "corrupted_iron": 25,
+            "rare_rune_fragment": 6
+          },
+          "effect": {
+            "damage_multiplier_add": 0.25,
+            "cooldown_reduction_add": 0.08,
+            "part_damage_multiplier_add": 0.1
+          }
+        },
+        {
+          "tier": 4,
+          "gold_cost": 500,
+          "materials": {
+            "corrupted_iron": 30,
+            "rare_rune_fragment": 10,
+            "shattered_moon_antler": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.35,
+            "cooldown_reduction_add": 0.12,
+            "part_damage_multiplier_add": 0.2
+          }
+        },
+        {
+          "tier": 5,
+          "gold_cost": 750,
+          "materials": {
+            "rare_rune_fragment": 14,
+            "shattered_moon_antler": 2,
+            "mossy_rune_carapace": 1,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.5,
+            "cooldown_reduction_add": 0.15,
+            "part_damage_multiplier_add": 0.3,
+            "awakened_extra_projectile": 1
+          }
+        }
+      ]
+    },
+    {
+      "weapon_id": "thorn_whip",
+      "name_ko": "가시 덩굴 채찍",
+      "tiers": [
+        {
+          "tier": 1,
+          "gold_cost": 90,
+          "materials": {
+            "briar_fang": 15,
+            "spore_sac": 10
+          },
+          "effect": {
+            "damage_multiplier_add": 0.08
+          }
+        },
+        {
+          "tier": 2,
+          "gold_cost": 180,
+          "materials": {
+            "briar_fang": 25,
+            "spore_sac": 18
+          },
+          "effect": {
+            "damage_multiplier_add": 0.16,
+            "cooldown_reduction_add": 0.05
+          }
+        },
+        {
+          "tier": 3,
+          "gold_cost": 320,
+          "materials": {
+            "briar_fang": 35,
+            "spore_sac": 25,
+            "rare_rune_fragment": 6
+          },
+          "effect": {
+            "damage_multiplier_add": 0.25,
+            "cooldown_reduction_add": 0.08,
+            "part_damage_multiplier_add": 0.1
+          }
+        },
+        {
+          "tier": 4,
+          "gold_cost": 500,
+          "materials": {
+            "spore_sac": 30,
+            "rare_rune_fragment": 10,
+            "wardens_vine_tail": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.35,
+            "cooldown_reduction_add": 0.12,
+            "part_damage_multiplier_add": 0.2
+          }
+        },
+        {
+          "tier": 5,
+          "gold_cost": 750,
+          "materials": {
+            "rare_rune_fragment": 14,
+            "wardens_vine_tail": 2,
+            "shattered_moon_antler": 1,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.5,
+            "cooldown_reduction_add": 0.15,
+            "part_damage_multiplier_add": 0.3,
+            "awakened_extra_projectile": 1
+          }
+        }
+      ]
+    },
+    {
+      "weapon_id": "sylph_flame",
+      "name_ko": "정령의 불꽃",
+      "tiers": [
+        {
+          "tier": 1,
+          "gold_cost": 90,
+          "materials": {
+            "spore_sac": 15,
+            "slime_gel": 10
+          },
+          "effect": {
+            "damage_multiplier_add": 0.08
+          }
+        },
+        {
+          "tier": 2,
+          "gold_cost": 180,
+          "materials": {
+            "spore_sac": 25,
+            "slime_gel": 18
+          },
+          "effect": {
+            "damage_multiplier_add": 0.16,
+            "cooldown_reduction_add": 0.05
+          }
+        },
+        {
+          "tier": 3,
+          "gold_cost": 320,
+          "materials": {
+            "spore_sac": 35,
+            "slime_gel": 25,
+            "rare_rune_fragment": 6
+          },
+          "effect": {
+            "damage_multiplier_add": 0.25,
+            "cooldown_reduction_add": 0.08,
+            "part_damage_multiplier_add": 0.1
+          }
+        },
+        {
+          "tier": 4,
+          "gold_cost": 500,
+          "materials": {
+            "slime_gel": 30,
+            "rare_rune_fragment": 10,
+            "mossy_rune_carapace": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.35,
+            "cooldown_reduction_add": 0.12,
+            "part_damage_multiplier_add": 0.2
+          }
+        },
+        {
+          "tier": 5,
+          "gold_cost": 750,
+          "materials": {
+            "rare_rune_fragment": 14,
+            "mossy_rune_carapace": 2,
+            "wardens_vine_tail": 1,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "damage_multiplier_add": 0.5,
+            "cooldown_reduction_add": 0.15,
+            "part_damage_multiplier_add": 0.3,
+            "awakened_extra_projectile": 1
+          }
+        }
+      ]
+    }
+  ],
+  "armor_crafting": [
+    {
+      "slot": "head",
+      "name_ko": "달빛 사냥꾼 투구",
+      "grades": [
+        {
+          "grade": 1,
+          "rarity": "common",
+          "gold_cost": 100,
+          "materials": {
+            "boar_tusk": 15,
+            "slime_gel": 20
+          },
+          "effect": {
+            "crit_chance_add": 0.04,
+            "part_damage_multiplier_add": 0.08
+          }
+        },
+        {
+          "grade": 2,
+          "rarity": "rare",
+          "gold_cost": 260,
+          "materials": {
+            "briar_fang": 25,
+            "corrupted_iron": 8,
+            "rare_rune_fragment": 7
+          },
+          "effect": {
+            "crit_chance_add": 0.08,
+            "part_damage_multiplier_add": 0.18
+          }
+        },
+        {
+          "grade": 3,
+          "rarity": "boss_heroic",
+          "gold_cost": 520,
+          "materials": {
+            "rare_rune_fragment": 12,
+            "shattered_moon_antler": 2,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "crit_chance_add": 0.14,
+            "crit_damage_multiplier_add": 0.3,
+            "part_damage_multiplier_add": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "slot": "body",
+      "name_ko": "고대 룬 갑주",
+      "grades": [
+        {
+          "grade": 1,
+          "rarity": "common",
+          "gold_cost": 100,
+          "materials": {
+            "slime_gel": 25,
+            "stonekin_chunk": 12
+          },
+          "effect": {
+            "max_hp_flat": 20,
+            "armor_flat": 1
+          }
+        },
+        {
+          "grade": 2,
+          "rarity": "rare",
+          "gold_cost": 260,
+          "materials": {
+            "stonekin_chunk": 25,
+            "spore_sac": 15,
+            "rare_rune_fragment": 7
+          },
+          "effect": {
+            "max_hp_flat": 45,
+            "armor_flat": 3,
+            "hp_regen_per_sec": 0.5
+          }
+        },
+        {
+          "grade": 3,
+          "rarity": "boss_heroic",
+          "gold_cost": 520,
+          "materials": {
+            "rare_rune_fragment": 12,
+            "mossy_rune_carapace": 2,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "max_hp_flat": 80,
+            "armor_flat": 5,
+            "hp_regen_per_sec": 1.2
+          }
+        }
+      ]
+    },
+    {
+      "slot": "accessory",
+      "name_ko": "에델린 수호의 부적",
+      "grades": [
+        {
+          "grade": 1,
+          "rarity": "common",
+          "gold_cost": 100,
+          "materials": {
+            "wisp_ash": 18,
+            "boar_tusk": 12
+          },
+          "effect": {
+            "move_speed_multiplier_add": 0.06,
+            "pickup_radius_multiplier_add": 0.15,
+            "duration_multiplier_add": 0.1
+          }
+        },
+        {
+          "grade": 2,
+          "rarity": "rare",
+          "gold_cost": 260,
+          "materials": {
+            "wisp_ash": 25,
+            "spore_sac": 15,
+            "rare_rune_fragment": 7
+          },
+          "effect": {
+            "move_speed_multiplier_add": 0.12,
+            "pickup_radius_multiplier_add": 0.3,
+            "duration_multiplier_add": 0.15,
+            "xp_gain_multiplier_add": 0.1
+          }
+        },
+        {
+          "grade": 3,
+          "rarity": "boss_heroic",
+          "gold_cost": 520,
+          "materials": {
+            "rare_rune_fragment": 12,
+            "wardens_vine_tail": 2,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "move_speed_multiplier_add": 0.18,
+            "pickup_radius_multiplier_add": 0.45,
+            "duration_multiplier_add": 0.2,
+            "xp_gain_multiplier_add": 0.2,
+            "revives_per_run": 1
+          }
+        }
+      ]
+    }
+  ],
+  "village_facilities": [
+    {
+      "id": "blacksmith",
+      "name_ko": "대장간",
+      "levels": [
+        {
+          "level": 1,
+          "gold_cost": 150,
+          "materials": {
+            "slime_gel": 20,
+            "boar_tusk": 10
+          },
+          "effect": {
+            "global_damage_multiplier_add": 0.05,
+            "craft_gold_discount": 0.05
+          }
+        },
+        {
+          "level": 2,
+          "gold_cost": 300,
+          "materials": {
+            "briar_fang": 25,
+            "corrupted_iron": 6
+          },
+          "effect": {
+            "global_damage_multiplier_add": 0.1,
+            "craft_gold_discount": 0.1
+          }
+        },
+        {
+          "level": 3,
+          "gold_cost": 500,
+          "materials": {
+            "stonekin_chunk": 25,
+            "rare_rune_fragment": 10
+          },
+          "effect": {
+            "global_damage_multiplier_add": 0.15,
+            "craft_gold_discount": 0.15,
+            "unlock_weapon_tier_4": 1
+          }
+        },
+        {
+          "level": 4,
+          "gold_cost": 750,
+          "materials": {
+            "corrupted_iron": 15,
+            "rare_rune_fragment": 16
+          },
+          "effect": {
+            "global_damage_multiplier_add": 0.22,
+            "craft_gold_discount": 0.2
+          }
+        },
+        {
+          "level": 5,
+          "gold_cost": 1100,
+          "materials": {
+            "rare_rune_fragment": 22,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "global_damage_multiplier_add": 0.3,
+            "craft_gold_discount": 0.25,
+            "unlock_weapon_tier_5": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "alchemy_lab",
+      "name_ko": "연금술 공방",
+      "levels": [
+        {
+          "level": 1,
+          "gold_cost": 150,
+          "materials": {
+            "slime_gel": 15,
+            "briar_fang": 12
+          },
+          "effect": {
+            "max_hp_flat": 15,
+            "heal_efficiency_multiplier_add": 0.1
+          }
+        },
+        {
+          "level": 2,
+          "gold_cost": 300,
+          "materials": {
+            "spore_sac": 15,
+            "wisp_ash": 20
+          },
+          "effect": {
+            "max_hp_flat": 30,
+            "heal_efficiency_multiplier_add": 0.2,
+            "free_rerolls_per_run": 1
+          }
+        },
+        {
+          "level": 3,
+          "gold_cost": 500,
+          "materials": {
+            "spore_sac": 25,
+            "rare_rune_fragment": 10
+          },
+          "effect": {
+            "max_hp_flat": 50,
+            "heal_efficiency_multiplier_add": 0.3,
+            "free_rerolls_per_run": 1
+          }
+        },
+        {
+          "level": 4,
+          "gold_cost": 750,
+          "materials": {
+            "spore_sac": 30,
+            "rare_rune_fragment": 16
+          },
+          "effect": {
+            "max_hp_flat": 75,
+            "heal_efficiency_multiplier_add": 0.4,
+            "free_rerolls_per_run": 2
+          }
+        },
+        {
+          "level": 5,
+          "gold_cost": 1100,
+          "materials": {
+            "rare_rune_fragment": 22,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "max_hp_flat": 100,
+            "heal_efficiency_multiplier_add": 0.5,
+            "free_rerolls_per_run": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "rune_altar",
+      "name_ko": "룬 제단",
+      "levels": [
+        {
+          "level": 1,
+          "gold_cost": 150,
+          "materials": {
+            "slime_gel": 15,
+            "briar_fang": 10
+          },
+          "effect": {
+            "pickup_radius_multiplier_add": 0.1,
+            "xp_gain_multiplier_add": 0.06,
+            "part_damage_multiplier_add": 0.08
+          }
+        },
+        {
+          "level": 2,
+          "gold_cost": 300,
+          "materials": {
+            "wisp_ash": 25,
+            "rare_rune_fragment": 8
+          },
+          "effect": {
+            "pickup_radius_multiplier_add": 0.2,
+            "xp_gain_multiplier_add": 0.12,
+            "part_damage_multiplier_add": 0.16,
+            "unlock_pity_exchange": 1
+          }
+        },
+        {
+          "level": 3,
+          "gold_cost": 500,
+          "materials": {
+            "corrupted_iron": 12,
+            "rare_rune_fragment": 12
+          },
+          "effect": {
+            "pickup_radius_multiplier_add": 0.3,
+            "xp_gain_multiplier_add": 0.18,
+            "part_damage_multiplier_add": 0.24
+          }
+        },
+        {
+          "level": 4,
+          "gold_cost": 750,
+          "materials": {
+            "corrupted_iron": 18,
+            "rare_rune_fragment": 18
+          },
+          "effect": {
+            "pickup_radius_multiplier_add": 0.4,
+            "xp_gain_multiplier_add": 0.24,
+            "part_damage_multiplier_add": 0.32
+          }
+        },
+        {
+          "level": 5,
+          "gold_cost": 1100,
+          "materials": {
+            "rare_rune_fragment": 24,
+            "edeline_rune_core": 1
+          },
+          "effect": {
+            "pickup_radius_multiplier_add": 0.5,
+            "xp_gain_multiplier_add": 0.3,
+            "part_damage_multiplier_add": 0.4
+          }
+        }
+      ]
+    }
+  ]
+}

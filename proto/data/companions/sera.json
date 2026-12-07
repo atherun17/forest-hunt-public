@@ -1,0 +1,400 @@
+{
+  "_doc": "동료 데이터: 세라. 구조 설명은 _template.json. 로더는 M3-C01. 수치는 시작값.",
+  "schema_version": 1,
+  "id": "sera",
+  "name_ko": "세라",
+  "name_en": "Sera",
+  "facility": "hearth_square",
+  "new_ids": [
+    "mirage_fin_sap",
+    "akra_heart_core"
+  ],
+  "unlock": {
+    "quest_id": "recruit_sera_shrine_rescue",
+    "region": "citadel",
+    "type": "rescue_escort",
+    "summary_ko": "성채 길목 사당에서 쫓기는 순례자들을 구한다.",
+    "requires": [
+      "region_open:citadel"
+    ],
+    "completion": {
+      "kind": "rescue_escort",
+      "target": "pilgrim",
+      "count": 3,
+      "time_sec": 0,
+      "fail": "retry_free"
+    },
+    "reward": {
+      "gold": 300,
+      "items": []
+    }
+  },
+  "modes": {
+    "side": {
+      "role_ko": "가까이 있는 영웅을 치유하고 상태 이상을 푼다.",
+      "behavior": {
+        "follow": {
+          "hero_distance_m": 4.0,
+          "leash_m": 12.0,
+          "catchup_speed_mult": 1.25
+        },
+        "attack": {
+          "engage_range_m": 7.0,
+          "target_rule": "hero_target",
+          "prefers": "support_back"
+        },
+        "evade": {
+          "on_telegraph": true,
+          "reaction_sec": 0.3
+        }
+      },
+      "numbers": {
+        "aggro_range_m": 8.0,
+        "evade_cooldown_sec": 2.5,
+        "evade_dist_m": 2.5,
+        "evade_iframes_sec": 0.25,
+        "gather_time_mult": 1.0,
+        "hero_regen_per_sec": 1.0,
+        "hero_regen_radius_m": 8.0,
+        "est_dps_vs_hero_ratio": 0.09
+      }
+    },
+    "hearth": {
+      "role_ko": "결계석 둘레에 결계를 둘러 결계석이 받는 피해를 줄인다.",
+      "stands_at": "barrier_ring",
+      "numbers": {
+        "keeper_hp": 150,
+        "keeper_hit_share": 0.25,
+        "keeper_respawn_sec": 30,
+        "own_dps": 0,
+        "gate_block_ratio": 0,
+        "gate_hold_attackers": 0,
+        "gate_open_sec_on_down": 0,
+        "repair_hp_per_sec": 0,
+        "repair_cap_ratio_per_run": 0,
+        "hero_regen_in_hearth_per_sec": 0,
+        "tower_damage_mult": 1.0,
+        "tower_interval_mult": 1.0,
+        "tower_hp_mult": 1.0,
+        "hearth_damage_taken_mult": 0.8,
+        "barrier_shield_hp": 90
+      }
+    }
+  },
+  "base_stats": {
+    "hp": 130,
+    "move_speed_mps": 4.8,
+    "collider_radius_m": 0.38,
+    "armor_flat": 0,
+    "downed": {
+      "revive_by_hero_hold_sec": 2.0,
+      "revive_range_m": 2.0,
+      "auto_return_sec": 20,
+      "revive_hp_ratio": 0.5,
+      "invulnerable_sec": 2.0,
+      "max_downs_per_run": 3
+    }
+  },
+  "skills": [
+    {
+      "slot": "basic",
+      "id": "sera_light_ray",
+      "name_ko": "빛줄기",
+      "kind": "attack",
+      "numbers": {
+        "damage": 6,
+        "tick_sec": 0,
+        "aoe_radius_m": 0,
+        "heal_hero_hp": 0,
+        "heal_hearth_hp": 0,
+        "shield_hp": 0,
+        "taunt_max_targets": 0,
+        "damage_taken_mult": 1.0,
+        "summon_count": 0,
+        "summon_hp": 0,
+        "buff_mult": 1.0,
+        "cleanse": false
+      },
+      "cooldown_sec": 1.4,
+      "range_m": 7.0,
+      "duration_sec": 0,
+      "target_rule": "hero_target",
+      "usable_in_hearth": false,
+      "unlock": {
+        "bond_level": 1,
+        "gold": 0,
+        "materials": []
+      }
+    },
+    {
+      "slot": "unique",
+      "id": "sera_purify",
+      "name_ko": "정화",
+      "kind": "heal",
+      "numbers": {
+        "damage": 0,
+        "tick_sec": 0,
+        "aoe_radius_m": 0,
+        "heal_hero_hp": 20,
+        "heal_hearth_hp": 0,
+        "shield_hp": 0,
+        "taunt_max_targets": 0,
+        "damage_taken_mult": 1.0,
+        "summon_count": 0,
+        "summon_hp": 0,
+        "buff_mult": 1.0,
+        "cleanse": true
+      },
+      "cooldown_sec": 20.0,
+      "range_m": 9.0,
+      "duration_sec": 0,
+      "target_rule": "hero_or_lowest_ally",
+      "usable_in_hearth": false,
+      "unlock": {
+        "bond_level": 2,
+        "gold": 0,
+        "materials": [
+          {
+            "id": "mirage_fin_sap",
+            "count": 2
+          },
+          {
+            "id": "mutant_wing",
+            "count": 3
+          },
+          {
+            "id": "ore_beetle_shard",
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "slot": "ultimate",
+      "id": "sera_sanctuary",
+      "name_ko": "성역 결계",
+      "kind": "barrier",
+      "numbers": {
+        "damage": 0,
+        "tick_sec": 1.0,
+        "aoe_radius_m": 5.0,
+        "heal_hero_hp": 32,
+        "heal_hearth_hp": 0,
+        "shield_hp": 0,
+        "taunt_max_targets": 0,
+        "damage_taken_mult": 0.6,
+        "summon_count": 0,
+        "summon_hp": 0,
+        "buff_mult": 1.0,
+        "cleanse": false
+      },
+      "cooldown_sec": 120.0,
+      "range_m": 5.0,
+      "duration_sec": 8.0,
+      "target_rule": "ground_point_near_hero",
+      "usable_in_hearth": false,
+      "unlock": {
+        "bond_level": 3,
+        "gold": 0,
+        "materials": [
+          {
+            "id": "akra_heart_core",
+            "count": 1
+          },
+          {
+            "id": "mirage_fin_sap",
+            "count": 2
+          },
+          {
+            "id": "mutant_wing",
+            "count": 10
+          },
+          {
+            "id": "ore_beetle_shard",
+            "count": 10
+          }
+        ]
+      }
+    }
+  ],
+  "growth": [
+    {
+      "bond_level": 1,
+      "act": 1,
+      "opens": [
+        "skill:basic",
+        "perk:passive_regen"
+      ],
+      "stat_mult": {
+        "hp_mult": 1.0,
+        "damage_mult": 1.0,
+        "heal_mult": 1.0,
+        "cooldown_mult": 1.0,
+        "hearth_effect_mult": 1.0
+      }
+    },
+    {
+      "bond_level": 2,
+      "act": 1,
+      "opens": [
+        "skill:unique",
+        "scene:bond_2"
+      ],
+      "stat_mult": {
+        "hp_mult": 1.1,
+        "damage_mult": 1.1,
+        "heal_mult": 1.1,
+        "cooldown_mult": 0.95,
+        "hearth_effect_mult": 1.1
+      }
+    },
+    {
+      "bond_level": 3,
+      "act": 1,
+      "opens": [
+        "skill:ultimate",
+        "scene:bond_3"
+      ],
+      "stat_mult": {
+        "hp_mult": 1.2,
+        "damage_mult": 1.2,
+        "heal_mult": 1.2,
+        "cooldown_mult": 0.9,
+        "hearth_effect_mult": 1.2
+      }
+    },
+    {
+      "bond_level": 4,
+      "act": 2,
+      "opens": [
+        "scene:bond_4",
+        "rank:sera_purify"
+      ],
+      "stat_mult": {
+        "hp_mult": 1.35,
+        "damage_mult": 1.35,
+        "heal_mult": 1.35,
+        "cooldown_mult": 0.88,
+        "hearth_effect_mult": 1.35
+      }
+    },
+    {
+      "bond_level": 5,
+      "act": 3,
+      "opens": [
+        "scene:bond_5",
+        "rank:sera_sanctuary"
+      ],
+      "stat_mult": {
+        "hp_mult": 1.5,
+        "damage_mult": 1.5,
+        "heal_mult": 1.5,
+        "cooldown_mult": 0.85,
+        "hearth_effect_mult": 1.5
+      }
+    }
+  ],
+  "bond": {
+    "max_level": 5,
+    "thresholds": [
+      0,
+      10,
+      30,
+      70,
+      120
+    ],
+    "act_cap": [
+      {
+        "act": 1,
+        "max_level": 3
+      },
+      {
+        "act": 2,
+        "max_level": 4
+      },
+      {
+        "act": 3,
+        "max_level": 5
+      }
+    ],
+    "sources": {
+      "expedition_side": 5,
+      "expedition_hearth": 3,
+      "hearth_talk": 4,
+      "favorite_food": 6,
+      "other_food": 2
+    },
+    "favorite_food": {
+      "dish_id": "moss_herb_tea",
+      "name_ko": "이끼 약초차",
+      "status": "proposal"
+    }
+  },
+  "join_event": {
+    "trial_kind": "protect_target",
+    "duration_sec": 45,
+    "time_limit_sec": 0,
+    "target_count": 1,
+    "enemy_pool": [
+      "briar_wolf",
+      "horn_boar"
+    ],
+    "concurrent_enemy_max": 3,
+    "signal_radius_m": 3.0,
+    "signal_minimap_ping_m": 0,
+    "signal_window_sec": {
+      "earliest": 180,
+      "latest": 480
+    },
+    "weight": 1.0,
+    "fail_rule": "retry_once_per_run",
+    "join_bond_points": 2
+  },
+  "dialog_keys": {
+    "join_signal": "companion.sera.join_signal",
+    "trial_start": "companion.sera.trial_start",
+    "trial_clear": "companion.sera.trial_clear",
+    "trial_fail": "companion.sera.trial_fail",
+    "recruit": [
+      "companion.sera.recruit_offer",
+      "companion.sera.recruit_progress",
+      "companion.sera.recruit_join",
+      "companion.sera.recruit_pick_side",
+      "companion.sera.recruit_pick_hearth"
+    ],
+    "pick_side": "companion.sera.pick_side",
+    "pick_hearth": "companion.sera.pick_hearth",
+    "hearth_stay": "companion.sera.hearth_stay",
+    "bond": [
+      "companion.sera.bond_2",
+      "companion.sera.bond_3",
+      "companion.sera.bond_4",
+      "companion.sera.bond_5"
+    ],
+    "hearth_talk": [
+      "companion.sera.hearth_talk_1",
+      "companion.sera.hearth_talk_2",
+      "companion.sera.hearth_talk_3"
+    ],
+    "favorite_food": "companion.sera.favorite_food",
+    "skill_basic": "companion.sera.skill_basic",
+    "skill_unique": "companion.sera.skill_unique",
+    "skill_ultimate": "companion.sera.skill_ultimate",
+    "downed": "companion.sera.downed",
+    "revived": "companion.sera.revived"
+  },
+  "appearance": {
+    "model_path": "res://assets/models/sera.glb",
+    "model_status": "exists",
+    "collision_radius_m": 0.38,
+    "standing": {
+      "neutral": "res://assets/standing/sera_neutral.png",
+      "smile": "res://assets/standing/sera_smile.png",
+      "serious": "res://assets/standing/sera_serious.png",
+      "surprised": "res://assets/standing/sera_surprised.png"
+    },
+    "standing_status": "missing",
+    "color_accent": "#F2E6B8"
+  },
+  "balance_notes": "기준: 영웅 체력 120(run.json player_defaults), 직검 3단 콤보 10+12+17=39(약 1.1초, 약 35 DPS), 팔찌 베기 1레벨 22/1.25초(약 18 DPS)라 초반 영웅 DPS는 약 50. 잡몹 체력 24~40(돌진 뿔사슴 24, 붉은 뿔 들개 28, 포자 멧돼지 40), 근접 피해 8~12. 결계석 900, 큰 습격 자리 비움 40%(360), 보통 습격 간격 45초. 동시 공격 3·돌진 2는 동료의 도발·막이 넘기지 않는다. 곁 동료 목표는 영웅 초반 피해의 25~40% 또는 그만한 효용. 세라 곁: 빛줄기 6/1.4초=4.3 DPS(약 9%)로 공격은 약하다. 패시브 회복 1 HP/초(반경 8m), 정화는 20 회복과 상태 이상 해제(20초), 궁극은 8초간 받는 피해 40% 감소와 32 회복(120초)이라 화력 대신 생존 효용으로 25% 이상을 맡는다. 결계석: 받는 피해 -20%와 습격마다 막 90(결계석의 10%). 큰 습격 자리 비움 40%도 32%가 되어 한 번에 72 덜 깎인다. 결계가 먼저 받을 뿐 결계석이 꺼질 수 있다."
+}

@@ -1,0 +1,10 @@
+Name: 3 Pop Sounds
+Author: wubitog (OpenGameArt user)
+Source page: https://opengameart.org/content/3-pop-sounds
+Download URLs:
+https://opengameart.org/sites/default/files/3pops.zip
+License: CC0 1.0
+License URLs: https://creativecommons.org/publicdomain/zero/1.0
+Attribution (if CC-BY): '3 Pop Sounds' by wubitog, https://opengameart.org/content/3-pop-sounds
+Note: CC0 requires no credit; CC-BY requires credit above.
+Official page CC0 rechecked 2026-11-27 KST.

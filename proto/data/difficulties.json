@@ -1,0 +1,20 @@
+{
+  "default": "normal",
+  "first_run_recommended": "easy",
+  "tiers": [
+    {
+      "id": "easy",
+      "enemy_damage_mult": 0.75,
+      "enemy_growth_mult": 0.85,
+      "gold_mult": 2.0,
+      "first_expedition_late_damage_mult": 0.27
+    },
+    {
+      "id": "normal",
+      "enemy_damage_mult": 1.0,
+      "enemy_growth_mult": 1.0,
+      "gold_mult": 1.0,
+      "first_expedition_late_damage_mult": 0.38
+    }
+  ]
+}

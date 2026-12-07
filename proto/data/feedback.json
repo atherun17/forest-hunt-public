@@ -1,0 +1,9 @@
+{
+  "_note": "일시정지 화면의 '의견 남기기' 버튼이 여는 주소. form_url이 비어 있으면 버튼을 숨긴다. fields는 미리 채울 값(build·where·text)을 어느 주소 칸에 넣을지 정한다. 지금은 텔레그램 공유 창(t.me/share/url)을 열어 text를 url 칸에 넣는다. 구글 설문으로 바꾸면 form_url에 viewform?usp=pp_url 주소를, fields에 entry.N을 넣는다. build는 시험판을 낼 때 바꾼다.",
+  "form_url": "https://t.me/share/url",
+  "build": "대시 시험판 2",
+  "text_format": "[시험판 의견] {build} · {where} —",
+  "fields": {
+    "text": "url"
+  }
+}

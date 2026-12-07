@@ -1,0 +1,131 @@
+{
+  "creeps": {
+    "ngnb": {
+      "armor_type": "Large",
+      "attack_type": "Normal",
+      "stats": {
+        "armor": 2.0,
+        "attack_base": 25,
+        "attack_interval": 1.35,
+        "dice": 1,
+        "hp_regen": 4.0,
+        "mana_regen": 0,
+        "max_hp": 2025,
+        "max_mana": 0,
+        "sides": 4
+      }
+    }
+  },
+  "forms": {
+    "Nbrn": {
+      "A000": {
+        "level_skip": 30,
+        "ranks": [
+          {
+            "chance_pct": 10,
+            "multiplier": 5
+          },
+          {
+            "chance_pct": 10,
+            "multiplier": 8
+          },
+          {
+            "chance_pct": 10,
+            "multiplier": 11
+          },
+          {
+            "chance_pct": 10,
+            "multiplier": 14
+          }
+        ],
+        "required_level": 1
+      },
+      "armor_type": "Hero",
+      "attack_type": "Chaos",
+      "form": {
+        "agi": 37.0,
+        "agi_plus": 5.0,
+        "armor": 0,
+        "cooldown": 1.0,
+        "dice": 2.0,
+        "dmg_base": 800.0,
+        "hp": 1000.0,
+        "hp_regen": 500,
+        "int": 15.0,
+        "int_plus": 2.0,
+        "mana": 0,
+        "mana_regen": 0.01,
+        "primary": "agi",
+        "sides": 14.0,
+        "str": 21.0,
+        "str_plus": 1.5
+      },
+      "innate": {
+        "AIsx": {
+          "attack_speed": 2
+        }
+      },
+      "regen_type": "night"
+    }
+  },
+  "items": {
+    "I03D": {
+      "AItl": {
+        "dmg_base": 100
+      }
+    },
+    "brag": {
+      "A0QW": {
+        "attack_speed": 1
+      }
+    },
+    "ckng": {
+      "AIx2": {
+        "agi": 30,
+        "int": 30,
+        "str": 30
+      }
+    },
+    "klmm": {
+      "AItx": {
+        "dmg_base": 300
+      }
+    },
+    "ram1": {
+      "AIi1": {
+        "int": 70
+      },
+      "AItl": {
+        "dmg_base": 100
+      }
+    },
+    "ram2": {
+      "AIa1": {
+        "agi": 45
+      },
+      "AItl": {
+        "dmg_base": 100
+      }
+    },
+    "rat3": {
+      "AIs1": {
+        "str": 45
+      },
+      "AItl": {
+        "dmg_base": 100
+      }
+    },
+    "rhth": {
+      "AIlf": {
+        "hp": 5000
+      }
+    },
+    "rlif": {
+      "Arel": {
+        "hp_regen": 50
+      }
+    }
+  },
+  "max_hero_level": 999,
+  "version": "16988"
+}

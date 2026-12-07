@@ -1,0 +1,325 @@
+{
+  "segments": [
+    {
+      "segment_index": 0,
+      "start_sec": 0,
+      "end_sec": 30,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 1.2,
+      "enemy_weights": {
+        "charging_stag": 1.0
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 1,
+      "start_sec": 30,
+      "end_sec": 60,
+      "target_concurrent_enemies": 15,
+      "spawn_interval_sec": 1.145,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.35
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 2,
+      "start_sec": 60,
+      "end_sec": 90,
+      "target_concurrent_enemies": 18,
+      "spawn_interval_sec": 1.0899999999999999,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.35
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 3,
+      "start_sec": 90,
+      "end_sec": 120,
+      "target_concurrent_enemies": 21,
+      "spawn_interval_sec": 1.035,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.35,
+        "briar_wolf": 0.4
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 4,
+      "start_sec": 120,
+      "end_sec": 150,
+      "target_concurrent_enemies": 24,
+      "spawn_interval_sec": 0.98,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.4
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 5,
+      "start_sec": 150,
+      "end_sec": 180,
+      "target_concurrent_enemies": 27,
+      "spawn_interval_sec": 0.9249999999999999,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.4
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 6,
+      "start_sec": 180,
+      "end_sec": 210,
+      "target_concurrent_enemies": 30,
+      "spawn_interval_sec": 0.8699999999999999,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.4
+      },
+      "scheduled_event": "miniboss_briar_alpha_at_180s"
+    },
+    {
+      "segment_index": 7,
+      "start_sec": 210,
+      "end_sec": 240,
+      "target_concurrent_enemies": 33,
+      "spawn_interval_sec": 0.815,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.4
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 8,
+      "start_sec": 240,
+      "end_sec": 270,
+      "target_concurrent_enemies": 36,
+      "spawn_interval_sec": 0.76,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": "elite_horn_boar_at_240s"
+    },
+    {
+      "segment_index": 9,
+      "start_sec": 270,
+      "end_sec": 300,
+      "target_concurrent_enemies": 39,
+      "spawn_interval_sec": 0.705,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 10,
+      "start_sec": 300,
+      "end_sec": 330,
+      "target_concurrent_enemies": 42,
+      "spawn_interval_sec": 0.6499999999999999,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": "elite_briar_wolf_x2_at_300s"
+    },
+    {
+      "segment_index": 11,
+      "start_sec": 330,
+      "end_sec": 360,
+      "target_concurrent_enemies": 48,
+      "spawn_interval_sec": 0.55,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 12,
+      "start_sec": 360,
+      "end_sec": 390,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": "borg_at_360s"
+    },
+    {
+      "segment_index": 13,
+      "start_sec": 390,
+      "end_sec": 420,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 14,
+      "start_sec": 420,
+      "end_sec": 450,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 15,
+      "start_sec": 450,
+      "end_sec": 480,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 16,
+      "start_sec": 480,
+      "end_sec": 510,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 17,
+      "start_sec": 510,
+      "end_sec": 540,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 18,
+      "start_sec": 540,
+      "end_sec": 570,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 19,
+      "start_sec": 570,
+      "end_sec": 600,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 20,
+      "start_sec": 600,
+      "end_sec": 630,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 21,
+      "start_sec": 630,
+      "end_sec": 660,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 22,
+      "start_sec": 660,
+      "end_sec": 690,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    },
+    {
+      "segment_index": 23,
+      "start_sec": 690,
+      "end_sec": 720,
+      "target_concurrent_enemies": 12,
+      "spawn_interval_sec": 2.5,
+      "enemy_weights": {
+        "charging_stag": 1.0,
+        "horn_boar": 0.65,
+        "briar_wolf": 0.7
+      },
+      "scheduled_event": null
+    }
+  ],
+  "rushes": [
+    {
+      "start_sec": 160,
+      "end_sec": 180,
+      "extra_concurrent": 18,
+      "spawn_interval_sec": 0.25,
+      "enemy_weights": {
+        "charging_stag": 0.7,
+        "horn_boar": 0.3
+      },
+      "warn_sec": 3
+    }
+  ]
+}

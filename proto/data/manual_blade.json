@@ -1,0 +1,105 @@
+{
+  "kill_xp_bonus": 0.5,
+  "rage_gain_multiplier": 1.5,
+  "combo_window_sec": 0.55,
+  "aim_range_m": 2.7,
+  "stationary_buffer_sec": 0.15,
+  "buffer_sec": 0.36,
+  "dash_buffer_sec": 0.12,
+  "dash_chain_window_sec": 0.2,
+  "dash_duration_sec": 0.28,
+  "dash_distance_m": 4.5,
+  "dash_ease_power": 3,
+  "dash_cooldown_sec": 0.8,
+  "dash_iframes_sec": 0.25,
+  "dash_end_stop_sec": 0.05,
+  "dash_cut": {
+    "radius": 1.9,
+    "arc_deg": 86,
+    "damage": 21,
+    "duration": 0.11,
+    "knockback": 2.5,
+    "windup": 0.08,
+    "recovery": 0.31,
+    "clip_times": [0.14, 0.27, 0.42, 1.50]
+  },
+  "strikes": [
+    {
+      "radius": 1.7,
+      "arc_deg": 105,
+      "damage": 10,
+      "duration": 0.1,
+      "recovery": 0.22,
+      "sweep_sign": 1.0,
+      "knockback": 1,
+      "windup": 0.04,
+      "clip_times": [0.04, 0.19, 0.31, 0.43]
+    },
+    {
+      "radius": 1.85,
+      "arc_deg": 120,
+      "damage": 12,
+      "duration": 0.11,
+      "recovery": 0.26,
+      "sweep_sign": -1.0,
+      "knockback": 1.2,
+      "windup": 0.06,
+      "clip_times": [0.06, 0.21, 0.34, 0.52]
+    },
+    {
+      "radius": 2.05,
+      "arc_deg": 90,
+      "damage": 17,
+      "duration": 0.12,
+      "recovery": 0.38,
+      "sweep_sign": 1.0,
+      "launch_wave": true,
+      "knockback": 2,
+      "windup": 0.14,
+      "clip_times": [0.41, 0.60, 0.82, 1.14]
+    }
+  ],
+  "basic_weapons": {
+    "sword": {
+      "dmg_base": 13.0,
+      "cooldown": 0.50,
+      "attack_speed": 1.0,
+      "aim_range_m": 2.7,
+      "actions": [
+        {"release_source_sec": 0.240, "strike": 0, "windup": 0.115, "recovery": 0.40},
+        {"release_source_sec": 0.248, "strike": 1, "windup": 0.145, "recovery": 0.46},
+        {"release_source_sec": 0.664, "strike": 2, "windup": 0.240, "recovery": 0.64}
+      ]
+    },
+    "unarmed": {
+      "dmg_base": 10.0,
+      "cooldown": 0.34,
+      "attack_speed": 1.08,
+      "aim_range_m": 1.7,
+      "actions": [
+        {
+          "clip": "FormAttack/fist",
+          "show_cut": false,
+          "release_source_sec": 0.200,
+          "clip_times": [0.02, 0.20, 0.33, 0.72],
+          "radius": 0.85,
+          "arc_deg": 105,
+          "knockback": 0.65,
+          "windup": 0.12,
+          "duration": 0.09,
+          "recovery": 0.34
+        }
+      ]
+    }
+  },
+  "dash_release_source_sec": 0.316,
+  "run_native_speed_mps": 5.233370,
+  "wave": {
+    "radius": 0.85,
+    "arc_deg": 125,
+    "damage": 13,
+    "duration": 0.4,
+    "speed": 10,
+    "knockback": 1.4
+  }
+}

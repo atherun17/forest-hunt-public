@@ -1,0 +1,10 @@
+Name: Impact
+Author: qubodup (OpenGameArt user)
+Source page: https://opengameart.org/content/impact
+Download URLs:
+https://opengameart.org/sites/default/files/qubodupImpact.7z
+License: CC0 1.0
+License URLs: https://creativecommons.org/publicdomain/zero/1.0
+Attribution (if CC-BY): 'Impact' by qubodup, https://opengameart.org/content/impact
+Note: CC0 requires no credit; CC-BY requires credit above.
+Official page CC0 rechecked 2026-11-27 KST.

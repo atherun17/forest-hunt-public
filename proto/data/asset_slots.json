@@ -1,0 +1,25 @@
+{
+  "_doc": "Combat figure model slots. gait (cc0_path model, measured by probe): hip_y/blend = leg height band in mesh space, split_z = front/hind pair divider, front_z/hind_z = hip pivots, leg_x = min |x| of a leg, max_deg = swing at full speed, stride_m = metres per gait cycle. path: original .glb or .tscn; cc0_path: normal-path model; scale: uniform node scale; original_scale: optional original-model scale; offset/yaw_deg: alignment in model space; clips: imported animation names; bar_height_m: optional posed health-bar height; warning_contact_sec: clip timestamp when the attack becomes active; collision_radius_m: gameplay footprint the model is built for (enemies.json / encounters.json / HERO_RADIUS own the real value). procedural/original_procedural: use the authored code figure for the normal/original path, respectively.",
+  "hero": {"path": "res://assets/models/hero.glb", "cc0_path": "res://assets/models/yejun.glb", "scale": 1.0, "collision_radius_m": 0.36},
+  "charging_stag": {"path": "res://assets/models/charging_stag.glb", "cc0_path": "res://assets/third_party/quaternius_animals/stag.glb", "scale": 0.6, "collision_radius_m": 0.48, "outline_px": 0.0, "double_sided_palette": true,
+    "gait": {"hip_y": 1.12, "blend": 0.28, "split_z": -0.2, "leg_x": 0.12, "stride_m": 1.02, "step_height": 0.20}},
+  "horn_boar": {"path": "res://assets/models/horn_boar.glb", "cc0_path": "res://assets/third_party/quaternius_animals/horn_boar.glb", "scale": 0.9, "collision_radius_m": 0.6,
+    "gait": {"hip_y": 0.55, "blend": 0.22, "split_z": 0.0, "front_z": 0.6, "hind_z": -0.65, "leg_x": 0.1, "max_deg": 30, "stride_m": 1.1}},
+  "briar_wolf": {"path": "res://assets/models/briar_wolf.glb", "cc0_path": "res://assets/models/red_horn_hound.glb", "scale": 0.9, "collision_radius_m": 0.55, "outline_px": 0.9, "clips": {"idle": "idle", "walk": "walk", "warning": "attack"}, "warning_contact_sec": 0.70,
+    "gait": {"hip_y": 0.5, "blend": 0.2, "split_z": 0.0, "front_z": 0.5, "hind_z": -0.55, "leg_x": 0.08, "max_deg": 28, "stride_m": 1.2}},
+  "ruins_wisp": {"original_procedural": true, "cc0_path": "res://assets/third_party/quaternius_fantasy_cards/fireball_flame.glb", "scale": 0.68, "collision_radius_m": 0.45},
+  "cracked_stonekin": {"original_procedural": true, "cc0_path": "res://assets/third_party/shyr_stan/stan_stylized.glb", "scale": 0.105, "yaw_deg": -90, "bar_height_m": 1.40, "warning_contact_sec": 0.73, "collision_radius_m": 0.55,
+    "clips": {"idle": "Armature|Armature|Idle", "walk": "Armature|Armature|Walk", "warning": "Armature|Armature|Earthquake"}},
+  "spore_puff": {"original_procedural": true, "cc0_path": "res://assets/third_party/quaternius_ultimate_monsters/mushnub.glb", "scale": 0.31, "collision_radius_m": 0.45,
+    "clips": {"idle": "CharacterArmature|Idle", "walk": "CharacterArmature|Walk", "warning": "CharacterArmature|Bite_Front"}},
+  "corrupted_rune_knight": {"original_procedural": true, "cc0_path": "res://assets/third_party/quaternius_knight/knight.glb", "scale": 0.205, "collision_radius_m": 0.6,
+    "clips": {"idle": "Idle_swordRight", "walk": "Run_swordRight", "warning": "Run_swordAttack"}},
+  "boss_alpha": {"original_procedural": true, "cc0_path": "res://assets/third_party/quaternius_animals/briar_alpha.glb", "scale": 0.54, "collision_radius_m": 1.1},
+  "boss_commander": {"procedural": true, "original_procedural": true, "scale": 1.0, "collision_radius_m": 1.1},
+  "borg": {
+    "path": "res://assets/models/borg.glb", "cc0_path": "res://assets/models/a1_borg/borg.tscn", "scale": 1.0, "collision_radius_m": 2.2,
+    "broken_model": "borg_broken",
+    "damage_meshes": {"tusks": "tusk_stumps", "carapace": "wound"}
+  },
+  "borg_broken": {"path": "res://assets/models/borg_broken.glb", "cc0_path": "res://assets/models/a1_borg/borg_broken.tscn", "scale": 1.0, "collision_radius_m": 2.2}
+}

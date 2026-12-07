@@ -1,0 +1,430 @@
+M4-A18 / M4-A16 Game Icons (upstream 82d948812bfe3f269ef8f731dcdb07b08160edc4)
+CC BY 3.0 license: https://creativecommons.org/licenses/by/3.0/
+M4-A16 framed PNG paths and individual source hashes: game_icons/selection.json.
+Icons made by Caro Asercion. deer-head (CC BY 3.0); game_icons/material/slime_gel.svg; material/slime_gel; https://game-icons.net/1x1/caro-asercion/deer-head.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. boar-tusks (CC BY 3.0); game_icons/material/boar_tusk.svg; material/boar_tusk; https://game-icons.net/1x1/lorc/boar-tusks.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Skoll. fangs (CC BY 3.0); game_icons/material/briar_fang.svg; material/briar_fang; https://game-icons.net/1x1/skoll/fangs.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. pollen-dust (CC BY 3.0); game_icons/material/wisp_ash.svg; material/wisp_ash; https://game-icons.net/1x1/lorc/pollen-dust.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. stone-pile (CC BY 3.0); game_icons/material/stonekin_chunk.svg; material/stonekin_chunk; https://game-icons.net/1x1/delapouite/stone-pile.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Faithtoken. ore (CC BY 3.0); game_icons/material/spore_sac.svg; material/spore_sac; https://game-icons.net/1x1/faithtoken/ore.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. metal-bar (CC BY 3.0); game_icons/material/corrupted_iron.svg; material/corrupted_iron; https://game-icons.net/1x1/lorc/metal-bar.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. floating-crystal (CC BY 3.0); game_icons/material/rare_rune_fragment.svg; material/rare_rune_fragment; https://game-icons.net/1x1/lorc/floating-crystal.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. ivory-tusks (CC BY 3.0); game_icons/material/shattered_moon_antler.svg; material/shattered_moon_antler; https://game-icons.net/1x1/delapouite/ivory-tusks.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. animal-hide (CC BY 3.0); game_icons/material/mossy_rune_carapace.svg; material/mossy_rune_carapace; https://game-icons.net/1x1/delapouite/animal-hide.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. meat (CC BY 3.0); game_icons/material/wardens_vine_tail.svg; material/wardens_vine_tail; https://game-icons.net/1x1/lorc/meat.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. crystal-cluster (CC BY 3.0); game_icons/material/edeline_rune_core.svg; material/edeline_rune_core; https://game-icons.net/1x1/lorc/crystal-cluster.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. metal-scales (CC BY 3.0); game_icons/material/ancient_alloy_shard.svg; material/ancient_alloy_shard; https://game-icons.net/1x1/lorc/metal-scales.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. stegosaurus-scales (CC BY 3.0); game_icons/material/reed_lizard_scale.svg; material/reed_lizard_scale; https://game-icons.net/1x1/delapouite/stegosaurus-scales.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. frog (CC BY 3.0); game_icons/material/mistfrog_gland.svg; material/mistfrog_gland; https://game-icons.net/1x1/lorc/frog.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. gooey-impact (CC BY 3.0); game_icons/material/leech_jelly.svg; material/leech_jelly; https://game-icons.net/1x1/lorc/gooey-impact.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. fairy-wings (CC BY 3.0); game_icons/material/mutant_wing.svg; material/mutant_wing; https://game-icons.net/1x1/delapouite/fairy-wings.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. beetle-shell (CC BY 3.0); game_icons/material/ore_beetle_shard.svg; material/ore_beetle_shard; https://game-icons.net/1x1/lorc/beetle-shell.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. frog-prince (CC BY 3.0); game_icons/material/old_toad_wart.svg; material/old_toad_wart; https://game-icons.net/1x1/delapouite/frog-prince.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px. Removed the crown and added three warts to the PNG silhouette.
+Icons made by Lorc. heart-organ (CC BY 3.0); game_icons/material/warden_hound_core.svg; material/warden_hound_core; https://game-icons.net/1x1/lorc/heart-organ.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. fish-scales (CC BY 3.0); game_icons/material/mirage_glow_scale.svg; material/mirage_glow_scale; https://game-icons.net/1x1/delapouite/fish-scales.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. muscle-up (CC BY 3.0); game_icons/material/mirage_sinew.svg; material/mirage_sinew; https://game-icons.net/1x1/lorc/muscle-up.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Sbed. water-drop (CC BY 3.0); game_icons/material/mirage_fin_sap.svg; material/mirage_fin_sap; https://game-icons.net/1x1/sbed/water-drop.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. shark-fin (CC BY 3.0); game_icons/material/mirage_dorsal_fin.svg; material/mirage_dorsal_fin; https://game-icons.net/1x1/delapouite/shark-fin.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. whale-tail (CC BY 3.0); game_icons/material/mirage_tail_fin.svg; material/mirage_tail_fin; https://game-icons.net/1x1/delapouite/whale-tail.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. heart-bottle (CC BY 3.0); game_icons/material/akra_heart_core.svg; material/akra_heart_core; https://game-icons.net/1x1/lorc/heart-bottle.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. bat-wing (CC BY 3.0); game_icons/material/akra_wing_membrane.svg; material/akra_wing_membrane; https://game-icons.net/1x1/lorc/bat-wing.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. crystal-shine (CC BY 3.0); game_icons/material/akra_core_shard.svg; material/akra_core_shard; https://game-icons.net/1x1/lorc/crystal-shine.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Caro Asercion. bowl-of-rice (CC BY 3.0); game_icons/cooking/herb_porridge.svg; cooking/herb_porridge; https://game-icons.net/1x1/caro-asercion/bowl-of-rice.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. sliced-bread (CC BY 3.0); game_icons/cooking/honey_bread.svg; cooking/honey_bread; https://game-icons.net/1x1/lorc/sliced-bread.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. hot-meal (CC BY 3.0); game_icons/cooking/hunter_stew.svg; cooking/hunter_stew; https://game-icons.net/1x1/delapouite/hot-meal.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. bubbling-bowl (CC BY 3.0); game_icons/cooking/clam_soup.svg; cooking/clam_soup; https://game-icons.net/1x1/lorc/bubbling-bowl.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. cabbage (CC BY 3.0); game_icons/cooking/reed_pith_stew.svg; cooking/reed_pith_stew; https://game-icons.net/1x1/delapouite/cabbage.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. jelly (CC BY 3.0); game_icons/cooking/lily_jelly.svg; cooking/lily_jelly; https://game-icons.net/1x1/delapouite/jelly.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. teapot (CC BY 3.0); game_icons/cooking/moss_herb_tea.svg; cooking/moss_herb_tea; https://game-icons.net/1x1/lorc/teapot.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. kebab-spit (CC BY 3.0); game_icons/cooking/cog_skewer.svg; cooking/cog_skewer; https://game-icons.net/1x1/delapouite/kebab-spit.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. chicken-leg (CC BY 3.0); game_icons/cooking/wing_roast.svg; cooking/wing_roast; https://game-icons.net/1x1/lorc/chicken-leg.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. three-leaves (CC BY 3.0); game_icons/gathering/meadow_herb.svg; gathering/meadow_herb; https://game-icons.net/1x1/lorc/three-leaves.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. honeycomb (CC BY 3.0); game_icons/gathering/honeycomb.svg; gathering/honeycomb; https://game-icons.net/1x1/lorc/honeycomb.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. wheat (CC BY 3.0); game_icons/gathering/windmill_wheat.svg; gathering/windmill_wheat; https://game-icons.net/1x1/lorc/wheat.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. lotus-flower (CC BY 3.0); game_icons/gathering/water_lily.svg; gathering/water_lily; https://game-icons.net/1x1/lorc/lotus-flower.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. scallop (CC BY 3.0); game_icons/gathering/river_clam.svg; gathering/river_clam; https://game-icons.net/1x1/lorc/scallop.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. reed (CC BY 3.0); game_icons/gathering/reed_pith.svg; gathering/reed_pith; https://game-icons.net/1x1/delapouite/reed.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. cog (CC BY 3.0); game_icons/gathering/rusty_cog.svg; gathering/rusty_cog; https://game-icons.net/1x1/lorc/cog.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. fern (CC BY 3.0); game_icons/gathering/moss_herb.svg; gathering/moss_herb; https://game-icons.net/1x1/delapouite/fern.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. rock (CC BY 3.0); game_icons/gathering/starlight_stone.svg; gathering/starlight_stone; https://game-icons.net/1x1/lorc/rock.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. crescent-blade (CC BY 3.0); game_icons/form/Nbbc.svg; form/Nbbc; https://game-icons.net/1x1/lorc/crescent-blade.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. rock-golem (CC BY 3.0); game_icons/form/Nman.svg; form/Nman; https://game-icons.net/1x1/delapouite/rock-golem.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. contract (CC BY 3.0); game_icons/form/Uwar.svg; form/Uwar; https://game-icons.net/1x1/delapouite/contract.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. wolf-trap (CC BY 3.0); game_icons/form/Nngs.svg; form/Nngs; https://game-icons.net/1x1/lorc/wolf-trap.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. marrow-drain (CC BY 3.0); game_icons/form/N03W.svg; form/N03W; https://game-icons.net/1x1/lorc/marrow-drain.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. flaming-arrow (CC BY 3.0); game_icons/form/Npld.svg; form/Npld; https://game-icons.net/1x1/lorc/flaming-arrow.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. spider-web (CC BY 3.0); game_icons/form/Nmag.svg; form/Nmag; https://game-icons.net/1x1/lorc/spider-web.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. fire-punch (CC BY 3.0); game_icons/form/Nklj.svg; form/Nklj; https://game-icons.net/1x1/lorc/fire-punch.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. claw-slashes (CC BY 3.0); game_icons/form/Efur.svg; form/Efur; https://game-icons.net/1x1/lorc/claw-slashes.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. round-bottom-flask (CC BY 3.0); game_icons/form/Nal2.svg; form/Nal2; https://game-icons.net/1x1/lorc/round-bottom-flask.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Sbed. lava (CC BY 3.0); game_icons/form/Nalc.svg; form/Nalc; https://game-icons.net/1x1/sbed/lava.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. wind-slap (CC BY 3.0); game_icons/form/Ekgg.svg; form/Ekgg; https://game-icons.net/1x1/lorc/wind-slap.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. thorned-arrow (CC BY 3.0); game_icons/form/Hpb2.svg; form/Hpb2; https://game-icons.net/1x1/lorc/thorned-arrow.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. mouth-watering (CC BY 3.0); game_icons/form/Hmgd.svg; form/Hmgd; https://game-icons.net/1x1/lorc/mouth-watering.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. snowflake-1 (CC BY 3.0); game_icons/form/Hvsh.svg; form/Hvsh; https://game-icons.net/1x1/lorc/snowflake-1.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. feather-wound (CC BY 3.0); game_icons/form/Orkn.svg; form/Orkn; https://game-icons.net/1x1/lorc/feather-wound.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. archery-target (CC BY 3.0); game_icons/form/Nbrn.svg; form/Nbrn; https://game-icons.net/1x1/lorc/archery-target.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. daggers (CC BY 3.0); game_icons/form/Emfr.svg; form/Emfr; https://game-icons.net/1x1/lorc/daggers.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. fire-dash (CC BY 3.0); game_icons/form/Nplh.svg; form/Nplh; https://game-icons.net/1x1/lorc/fire-dash.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. graveyard (CC BY 3.0); game_icons/form/Uear.svg; form/Uear; https://game-icons.net/1x1/delapouite/graveyard.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. broken-bone (CC BY 3.0); game_icons/form/Umal.svg; form/Umal; https://game-icons.net/1x1/lorc/broken-bone.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. footprint (CC BY 3.0); game_icons/form/Etyr.svg; form/Etyr; https://game-icons.net/1x1/lorc/footprint.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. fangs-circle (CC BY 3.0); game_icons/form/Utic.svg; form/Utic; https://game-icons.net/1x1/lorc/fangs-circle.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. blindfold (CC BY 3.0); game_icons/form/Eill.svg; form/Eill; https://game-icons.net/1x1/delapouite/blindfold.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. shattered-glass (CC BY 3.0); game_icons/form/Nkjx.svg; form/Nkjx; https://game-icons.net/1x1/lorc/shattered-glass.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. quiver (CC BY 3.0); game_icons/form/Hvwd.svg; form/Hvwd; https://game-icons.net/1x1/delapouite/quiver.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. magic-palm (CC BY 3.0); game_icons/form/E00A.svg; form/E00A; https://game-icons.net/1x1/lorc/magic-palm.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. mailed-fist (CC BY 3.0); game_icons/form/Uvng.svg; form/Uvng; https://game-icons.net/1x1/lorc/mailed-fist.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. hatchets (CC BY 3.0); game_icons/form/Ogrh.svg; form/Ogrh; https://game-icons.net/1x1/lorc/hatchets.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. spell-book (CC BY 3.0); game_icons/form/Uktl.svg; form/Uktl; https://game-icons.net/1x1/delapouite/spell-book.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Sbed. poison-cloud (CC BY 3.0); game_icons/form/Udth.svg; form/Udth; https://game-icons.net/1x1/sbed/poison-cloud.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. bear-head (CC BY 3.0); game_icons/form/Orex.svg; form/Orex; https://game-icons.net/1x1/delapouite/bear-head.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. ninja-mask (CC BY 3.0); game_icons/form/Emns.svg; form/Emns; https://game-icons.net/1x1/lorc/ninja-mask.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. crowned-skull (CC BY 3.0); game_icons/form/Npbm.svg; form/Npbm; https://game-icons.net/1x1/lorc/crowned-skull.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. broken-tablet (CC BY 3.0); game_icons/form/Hhkl.svg; form/Hhkl; https://game-icons.net/1x1/lorc/broken-tablet.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. bull-horns (CC BY 3.0); game_icons/form/Ubal.svg; form/Ubal; https://game-icons.net/1x1/lorc/bull-horns.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. lightning-bow (CC BY 3.0); game_icons/form/Huth.svg; form/Huth; https://game-icons.net/1x1/lorc/lightning-bow.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. muscular-torso (CC BY 3.0); game_icons/form/Nbst.svg; form/Nbst; https://game-icons.net/1x1/delapouite/muscular-torso.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. bow-arrow (CC BY 3.0); game_icons/form/Odrt.svg; form/Odrt; https://game-icons.net/1x1/delapouite/bow-arrow.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. gas-mask (CC BY 3.0); game_icons/form/Uvar.svg; form/Uvar; https://game-icons.net/1x1/lorc/gas-mask.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Carl Olsen. spider-face (CC BY 3.0); game_icons/form/Naka.svg; form/Naka; https://game-icons.net/1x1/carl-olsen/spider-face.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. hourglass (CC BY 3.0); game_icons/form/Hant.svg; form/Hant; https://game-icons.net/1x1/lorc/hourglass.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. devil-mask (CC BY 3.0); game_icons/form/Osam.svg; form/Osam; https://game-icons.net/1x1/delapouite/devil-mask.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. cannon (CC BY 3.0); game_icons/form/Hmbr.svg; form/Hmbr; https://game-icons.net/1x1/lorc/cannon.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. werewolf (CC BY 3.0); game_icons/form/Othr.svg; form/Othr; https://game-icons.net/1x1/lorc/werewolf.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. campfire (CC BY 3.0); game_icons/form/Nfir.svg; form/Nfir; https://game-icons.net/1x1/lorc/campfire.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. magic-portal (CC BY 3.0); game_icons/form/Ecen.svg; form/Ecen; https://game-icons.net/1x1/lorc/magic-portal.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. barrel (CC BY 3.0); game_icons/form/Nsjs.svg; form/Nsjs; https://game-icons.net/1x1/delapouite/barrel.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. shield-bash (CC BY 3.0); game_icons/form/Harf.svg; form/Harf; https://game-icons.net/1x1/delapouite/shield-bash.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. spear-hook (CC BY 3.0); game_icons/form/Hart.svg; form/Hart; https://game-icons.net/1x1/lorc/spear-hook.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. third-eye (CC BY 3.0); game_icons/form/Hapm.svg; form/Hapm; https://game-icons.net/1x1/lorc/third-eye.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. saber-toothed-cat-head (CC BY 3.0); game_icons/form/Hdgo.svg; form/Hdgo; https://game-icons.net/1x1/delapouite/saber-toothed-cat-head.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. tree-roots (CC BY 3.0); game_icons/form/E00E.svg; form/E00E; https://game-icons.net/1x1/delapouite/tree-roots.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. snowflake-2 (CC BY 3.0); game_icons/form/Ocbh.svg; form/Ocbh; https://game-icons.net/1x1/lorc/snowflake-2.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. turtle-shell (CC BY 3.0); game_icons/form/Uanb.svg; form/Uanb; https://game-icons.net/1x1/lorc/turtle-shell.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. hook-swords (CC BY 3.0); game_icons/form/Opgh.svg; form/Opgh; https://game-icons.net/1x1/delapouite/hook-swords.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. ghost (CC BY 3.0); game_icons/form/Ogld.svg; form/Ogld; https://game-icons.net/1x1/lorc/ghost.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. fire-ace (CC BY 3.0); game_icons/form/Hkal.svg; form/Hkal; https://game-icons.net/1x1/lorc/fire-ace.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. fire-tail (CC BY 3.0); game_icons/form/Eilm.svg; form/Eilm; https://game-icons.net/1x1/lorc/fire-tail.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. shaking-hands (CC BY 3.0); game_icons/form/Hgam.svg; form/Hgam; https://game-icons.net/1x1/delapouite/shaking-hands.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. prayer (CC BY 3.0); game_icons/form/E001.svg; form/E001; https://game-icons.net/1x1/lorc/prayer.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. backstab (CC BY 3.0); game_icons/form/N008.svg; form/N008; https://game-icons.net/1x1/lorc/backstab.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. haunting (CC BY 3.0); game_icons/form/H005.svg; form/H005; https://game-icons.net/1x1/lorc/haunting.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. battle-axe (CC BY 3.0); game_icons/form/N00Q.svg; form/N00Q; https://game-icons.net/1x1/lorc/battle-axe.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Carl Olsen. crossbow (CC BY 3.0); game_icons/form/U001.svg; form/U001; https://game-icons.net/1x1/carl-olsen/crossbow.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. katana (CC BY 3.0); game_icons/form/N016.svg; form/N016; https://game-icons.net/1x1/delapouite/katana.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. thrown-knife (CC BY 3.0); game_icons/form/H00C.svg; form/H00C; https://game-icons.net/1x1/lorc/thrown-knife.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. moon-orbit (CC BY 3.0); game_icons/form/E006.svg; form/E006; https://game-icons.net/1x1/delapouite/moon-orbit.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. totem (CC BY 3.0); game_icons/form/O008.svg; form/O008; https://game-icons.net/1x1/delapouite/totem.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. dragon-head (CC BY 3.0); game_icons/form/O009.svg; form/O009; https://game-icons.net/1x1/lorc/dragon-head.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. falling-rocks (CC BY 3.0); game_icons/form/H00W.svg; form/H00W; https://game-icons.net/1x1/delapouite/falling-rocks.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. shining-sword (CC BY 3.0); game_icons/form/E008.svg; form/E008; https://game-icons.net/1x1/lorc/shining-sword.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. tower-bridge (CC BY 3.0); game_icons/form/O00D.svg; form/O00D; https://game-icons.net/1x1/delapouite/tower-bridge.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. axe-in-stump (CC BY 3.0); game_icons/form/O00E.svg; form/O00E; https://game-icons.net/1x1/lorc/axe-in-stump.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. biceps (CC BY 3.0); game_icons/form/N001.svg; form/N001; https://game-icons.net/1x1/delapouite/biceps.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Delapouite. spider-bot (CC BY 3.0); game_icons/form/N025.svg; form/N025; https://game-icons.net/1x1/delapouite/spider-bot.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. horse-head (CC BY 3.0); game_icons/form/O000.svg; form/O000; https://game-icons.net/1x1/delapouite/horse-head.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Skoll. raise-zombie (CC BY 3.0); game_icons/form/Uclc.svg; form/Uclc; https://game-icons.net/1x1/skoll/raise-zombie.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. angel-wings (CC BY 3.0); game_icons/form/H034.svg; form/H034; https://game-icons.net/1x1/lorc/angel-wings.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. sprout (CC BY 3.0); game_icons/form/O00K.svg; form/O00K; https://game-icons.net/1x1/lorc/sprout.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Delapouite. wood-club (CC BY 3.0); game_icons/form/O00Q.svg; form/O00Q; https://game-icons.net/1x1/delapouite/wood-club.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. boxing-glove (CC BY 3.0); game_icons/form/N04B.svg; form/N04B; https://game-icons.net/1x1/lorc/boxing-glove.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. vortex (CC BY 3.0); game_icons/form/U006.svg; form/U006; https://game-icons.net/1x1/lorc/vortex.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+Icons made by Lorc. ghost-ally (CC BY 3.0); game_icons/form/E00P.svg; form/E00P; https://game-icons.net/1x1/lorc/ghost-ally.html; SVG artwork unchanged (whitespace normalization only).
+Icons made by Lorc. rune-stone (CC BY 3.0); game_icons/form/H06F.svg; form/H06F; https://game-icons.net/1x1/lorc/rune-stone.html; M4-A16 PNG adaptation: cropped and tinted silhouette, MB-A01 frame, 64/128 px.
+
+Third-party character assets used in Act 1
+
+The creators released the source assets listed below under Creative Commons CC0 1.0 Universal. Their license files accompany the adapted models in this directory.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+M6-S04 (#330) — BGM 18 tracks selected, 2026-11-27 KST
+CC0 notices: https://creativecommons.org/publicdomain/zero/1.0/; source pages checked individually.
+bgm_title_a.ogg: A Legend Will Rise (Orchestral) — CodeManu; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/a-legend-will-rise-orchestral; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 69.642s; encoding gain -0.877 dB (baked in); playback gain -5.0 dB (apply once); measured after playback gain -16.0 LUFS / -5.6 dBTP.
+bgm_title_b.ogg: Medieval: The Bard's Tale — RandomMind; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/medieval-the-bards-tale; 원본에서 앞뒤 무음 제거, 자른 경계 20ms 페이드, 기존 인코딩 이득 유지 후 libvorbis q5 1회 재인코딩; 152.414s; encoding gain +0.000 dB (baked in); playback gain +1.5 dB (apply once); measured after playback gain -16.1 LUFS / -1.1 dBTP.
+bgm_village_day_a.ogg: Town Theme RPG — cynicmusic; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/town-theme-rpg; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 97.454s; encoding gain -0.926 dB (baked in); playback gain -2.1 dB (apply once); measured after playback gain -16.0 LUFS / -3.0 dBTP.
+bgm_village_day_b.ogg: Medieval: The Old Tower Inn — RandomMind; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/medieval-the-old-tower-inn; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 49.951s; encoding gain +0.000 dB (baked in); playback gain +1.1 dB (apply once); measured after playback gain -16.3 LUFS / -1.1 dBTP.
+bgm_village_night_a.ogg: Battle Theme B for RPG — cynicmusic; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/battle-theme-b-for-rpg; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 66.038s; encoding gain -0.904 dB (baked in); playback gain -2.3 dB (apply once); measured after playback gain -16.0 LUFS / -3.1 dBTP.
+bgm_village_night_b.ogg: Fantasy: Rising Moon — RandomMind; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/fantasy-rising-moon; 원본에서 앞뒤 무음 제거, 자른 경계 20ms 페이드, 기존 인코딩 이득 유지 후 libvorbis q5 1회 재인코딩; 221.250s; encoding gain -0.539 dB (baked in); playback gain -1.8 dB (apply once); measured after playback gain -16.0 LUFS / -2.9 dBTP.
+bgm_meadow_a.ogg: Meadow Thoughts — Écrivain; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/meadow-thoughts; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 149.744s; encoding gain -0.980 dB (baked in); playback gain -0.3 dB (apply once); measured after playback gain -16.0 LUFS / -1.1 dBTP.
+bgm_meadow_b.ogg: The Field Of Dreams — pauliuw; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/the-field-of-dreams; 원본에서 앞뒤 무음 제거, 자른 경계 20ms 페이드, 기존 인코딩 이득 유지 후 libvorbis q5 1회 재인코딩; 83.876s; encoding gain +0.000 dB (baked in); playback gain +6.6 dB (apply once); measured after playback gain -16.8 LUFS / -1.1 dBTP.
+bgm_reedwood_a.ogg: Dark Forest Theme — cynicmusic; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/dark-forest-theme; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 93.062s; encoding gain +0.000 dB (baked in); playback gain -0.5 dB (apply once); measured after playback gain -16.0 LUFS / -1.7 dBTP.
+bgm_reedwood_b.ogg: Forest Ambience — TinyWorlds; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/forest-ambience; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 44.736s; encoding gain +0.000 dB (baked in); playback gain +26.4 dB (apply once); measured after playback gain -20.0 LUFS / -1.9 dBTP.
+bgm_citadel_a.ogg: Great Labyrinth — MintoDog; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/great-labyrinthorchestral-dungeon-music; 원본 Vorbis 그대로; 132.750s; encoding gain +0.000 dB (baked in); playback gain -4.5 dB (apply once); measured after playback gain -16.0 LUFS / -5.4 dBTP.
+bgm_citadel_b.ogg: JRPG - End Dungeon — HydroGene; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/jrpg-end-dungeon; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 165.564s; encoding gain -0.655 dB (baked in); playback gain -3.2 dB (apply once); measured after playback gain -16.0 LUFS / -3.9 dBTP.
+bgm_boss_a.ogg: Boss Battle Music — Juhani Junkala (SubspaceAudio); CC0 1.0 (OpenGameArt page); https://opengameart.org/content/boss-battle-music; Vorbis 변환, 피크 감쇄; 123.429s; encoding gain -2.412 dB (baked in); playback gain -6.7 dB (apply once); measured after playback gain -16.0 LUFS / -7.4 dBTP.
+bgm_boss_b.ogg: Battle Theme A — cynicmusic; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/battle-theme-a; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 95.852s; encoding gain -0.350 dB (baked in); playback gain -5.3 dB (apply once); measured after playback gain -16.0 LUFS / -5.9 dBTP.
+bgm_seal_a.ogg: Dark Shrine Loop — qubodup / yd; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/dark-shrine-loop; 원본 Vorbis 그대로; 56.573s; encoding gain +0.000 dB (baked in); playback gain +5.8 dB (apply once); measured after playback gain -16.1 LUFS / -1.1 dBTP.
+bgm_seal_b.ogg: Ancient Power Of Serpents — Kevin MacLeod; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/ancient-power-of-serpents; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 108.826s; encoding gain -1.088 dB (baked in); playback gain -0.3 dB (apply once); measured after playback gain -16.4 LUFS / -1.1 dBTP.
+bgm_ending_a.ogg: New Sunrise — nene; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/new-sunrise; 원본에서 앞뒤 무음 제거, 자른 경계 20ms 페이드, 기존 인코딩 이득 유지 후 libvorbis q5 1회 재인코딩; 119.158s; encoding gain +0.000 dB (baked in); playback gain +1.9 dB (apply once); measured after playback gain -17.2 LUFS / -1.1 dBTP.
+bgm_ending_b.ogg: Medieval: Victory Theme — RandomMind; CC0 1.0 (OpenGameArt page); https://opengameart.org/content/medieval-victory-theme; Vorbis 변환, 원본 길이/채널/샘플레이트 유지; 32.438s; encoding gain -0.869 dB (baked in); playback gain -5.4 dB (apply once); measured after playback gain -17.0 LUFS / -6.3 dBTP.
+08B: Kevin MacLeod; OGA reupload by josepharaoh99; original FreePD.com closed (https://freepd.com/); verify original grant before commercial release.
+
+Yejun R2 — project-owned body and atlas from atherun17/nitro-library@49e56c7.
+- Quaternius, Universal Animation Library (Standard). Idle_Loop, Jog_Fwd_Loop and Sword_Attack drive waiting, running and attacking. License_Universal_Animation_Library.txt.
+  https://quaternius.com/packs/universalanimationlibrary.html
+- Quaternius, Universal Animation Library 2 (Standard). Sword_Regular_A, Sword_Regular_B (with Sword_Regular_B_Rec), Sword_Regular_C and Sword_Dash_RM drive the manual blade. Translation of the root is removed. combat_feel/UAL2-Standard-License.txt.
+  https://quaternius.com/packs/universalanimationlibrary2.html
+- Quaternius, RPG Characters. The sword comes from the Warrior_Sword mesh of Warrior.gltf. License_RPG_Characters.txt.
+  https://quaternius.com/packs/rpgcharacters.html
+
+Charging stag — Ultimate Animated Animal Pack, by Quaternius
+Publisher and download: https://quaternius.com/packs/ultimateanimatedanimals.html
+Source: Stag.gltf. Adaptation: chestnut game palette, closed antler branches, orientation, scale and a four-hoof neutral pose for the crowd walk cycle.
+Local: quaternius_animals/stag.glb and quaternius_animals/License.txt
+
+Borg — Boar, by Teh_Bucket
+Creator's release and CC0 notice: https://opengameart.org/content/boar
+Source: https://opengameart.org/sites/default/files/boar_0.blend
+Local: teh_bucket_boar/boar.glb and teh_bucket_boar/LICENSE.txt
+Both encounter states use the original boar body with game palette, orientation and scale. Encounter-specific equipment in assets/models/a1_borg/ is part of this game. The breakable tusks, dorsal armour and their damaged forms, along with the fitted coat and hoof guards, are separate from the author's CC0 boar.
+
+Act 1 crowd animals, miniboss and meadow props (CC0 1.0)
+
+Horn boar (horn_boar.glb) - Ultimate Animated Animal Pack, by Quaternius (Bull)
+Briar wolf (briar_wolf.glb) and Briar Alpha (briar_alpha.glb) - same pack (Wolf)
+Official page: https://quaternius.com/packs/ultimateanimatedanimals.html (the Drive folder was over quota; the CC0 mirror https://poly.pizza/u/Quaternius supplied the same models)
+Local: quaternius_animals/ and quaternius_animals/License.txt
+Adaptation: boar and wolf are one static mesh in a gallop pose sampled from the source Gallop clip, game palette, decimated to <= 1900 triangles, gait row in data/asset_slots.json. The stag was decimated the same way and its neutral pose was subsequently edited. The Alpha keeps its rig, with the clips Gallop/Attack/Idle renamed run/attack/idle and a darker palette. Script: tools/models/cc0_animals.py.
+
+Meadow trees, pines, rocks, bush, grass, flowers - Stylized Nature MegaKit, by Quaternius
+Official page: https://quaternius.com/packs/stylizednaturemegakit.html (models fetched from the CC0 mirror on poly.pizza)
+Local: quaternius_nature/ and quaternius_nature/License.txt
+Models: Tree (x2), Pine (x2), Dead_Tree, Rock_Medium (x2), Bush, Tall_Grass, Flower_Group.
+Adaptation: decimated to 250-1000 triangles, textures replaced by game-palette vertex colours (moss on upward faces of rocks), scaled to game metres. Script: tools/models/props.py.
+
+Stone wall and wooden fence - KayKit: Medieval Hexagon Pack 1.0, by Kay Lousberg
+Official page: https://kaylousberg.com/game-assets/medieval-hexagon-pack (source: https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0)
+Local: kaykit_hexagon/ and kaykit_hexagon/LICENSE.txt
+Models: fence_stone_straight (wall), fence_wood_straight (fence). Adaptation: decimated, game-palette vertex colours with moss on top faces, scaled. Script: tools/models/props.py.
+
+Camp palisade, watchtower, banner and supplies - KayKit: Medieval Hexagon Pack 1.0, by Kay Lousberg
+Official page: https://kaylousberg.com/game-assets/medieval-hexagon-pack (source: https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0)
+Local: kaykit_hexagon/camp_palisade.glb, camp_tower.glb, camp_props.glb and kaykit_hexagon/LICENSE.txt
+Models: fence_wood_straight (palisade section, stretched to 1.25 x 1.0 m), building_tower_A_red (watchtower, 3.6 m), flag_red, crate_A_big, barrel, sack (banner and supplies, merged into one mesh). Adaptation: game-palette vertex colours sampled from the atlas, the roof in the game red, the banner cloth in the hero's teal, scaled to game metres. Script: tools/models/camp.py.
+
+Manual sword and melee telegraphs (CC0 1.0)
+
+
+M6-S05 (#331) — non-skill SFX selections, checked 2026-11-27 KST
+sfx_enemy_hit: proto/assets/sfx/sfx_enemy_hit.wav; sfx_enemy_hit.wav; Forest Hunt 자체 합성; 프로젝트 자체 생성물; proto/assets/sfx/README.txt; 0.140s; none.
+sfx_enemy_die: proto/assets/sfx/sfx_enemy_die.wav; sfx_enemy_die.wav; Forest Hunt 자체 합성; 프로젝트 자체 생성물; proto/assets/sfx/README.txt; 0.380s; none.
+sfx_enemy_moss_slime_hit: proto/assets/sfx/sfx_enemy_moss_slime_hit.ogg; slime_07.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-creture-sfx-2; 0.376s; none.
+sfx_enemy_moss_slime_die: proto/assets/sfx/sfx_enemy_moss_slime_die.ogg; 3pops/pop2.ogg; wubitog (OpenGameArt user); CC0 1.0; https://opengameart.org/content/3-pop-sounds; 0.291s; gain-only +17.961 dB; Ogg Vorbis re-encode (decoded peak <= -3 dBFS).
+sfx_enemy_horn_boar_telegraph: proto/assets/sfx/combat_cry_boar.ogg; grunt_02.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-creature-sfx; 0.535s; none.
+sfx_enemy_horn_boar_hit: proto/assets/sfx/sfx_enemy_horn_boar_hit.ogg; Audio/impactSoft_medium_000.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.118s; none.
+sfx_enemy_horn_boar_die: proto/assets/sfx/sfx_enemy_horn_boar_die.ogg; die_01.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-creture-sfx-2; 0.472s; none.
+sfx_enemy_briar_wolf_telegraph: proto/assets/sfx/combat_cry_wolf.ogg; howl.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-creature-sfx; 0.717s; none.
+sfx_enemy_briar_wolf_hit: proto/assets/sfx/sfx_enemy_briar_wolf_hit.wav; hurt_04.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-creature-sfx; 0.349s; gain-only to -3 dBFS; PCM16 WAV.
+sfx_enemy_briar_wolf_die: proto/assets/sfx/sfx_enemy_briar_wolf_die.ogg; die_02.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-creture-sfx-2; 0.656s; none.
+sfx_enemy_ruins_wisp_telegraph: proto/assets/sfx/sfx_enemy_ruins_wisp_telegraph.ogg; spell_02.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-rpg-sfx; 0.546s; none.
+sfx_enemy_ruins_wisp_hit: proto/assets/sfx/sfx_enemy_ruins_wisp_hit.ogg; Audio/impactGlass_light_000.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.210s; none.
+sfx_enemy_ruins_wisp_die: proto/assets/sfx/sfx_enemy_ruins_wisp_die.ogg; bell_02.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/100-cc0-sfx; 0.531s; none.
+sfx_enemy_cracked_stonekin_hit: proto/assets/sfx/sfx_enemy_cracked_stonekin_hit.ogg; Audio/impactMining_002.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.805s; none.
+sfx_enemy_cracked_stonekin_die: proto/assets/sfx/sfx_enemy_cracked_stonekin_die.wav; stones_04.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-rpg-sfx; 0.383s; gain-only to -3 dBFS; PCM16 WAV.
+sfx_enemy_spore_puff_telegraph: proto/assets/sfx/sfx_enemy_spore_puff_telegraph.ogg; sfx100v2_air_02.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/100-cc0-sfx-2; 1.105s; none.
+sfx_enemy_spore_puff_hit: proto/assets/sfx/sfx_enemy_spore_puff_hit.ogg; Audio/impactWood_light_000.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.266s; none.
+sfx_enemy_spore_puff_die: proto/assets/sfx/sfx_enemy_spore_puff_die.ogg; 3pops/pop1.ogg; wubitog (OpenGameArt user); CC0 1.0; https://opengameart.org/content/3-pop-sounds; 0.399s; gain-only +7.150 dB; Ogg Vorbis re-encode (decoded peak <= -3 dBFS).
+sfx_enemy_corrupted_rune_knight_telegraph: proto/assets/sfx/sfx_enemy_corrupted_rune_knight_telegraph.ogg; Audio/drawKnife2.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/rpg-audio; 0.446s; gain-only +19.829 dB; Ogg Vorbis re-encode (decoded peak <= -3 dBFS).
+sfx_enemy_corrupted_rune_knight_hit: proto/assets/sfx/sfx_enemy_corrupted_rune_knight_hit.ogg; Audio/impactPlate_medium_002.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.515s; none.
+sfx_enemy_corrupted_rune_knight_die: proto/assets/sfx/sfx_enemy_corrupted_rune_knight_die.ogg; Audio/impactMetal_heavy_001.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.359s; none.
+sfx_miniboss_briar_alpha_spawn: proto/assets/sfx/sfx_miniboss_briar_alpha_spawn.ogg; roar_02.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-creature-sfx; 0.903s; none.
+sfx_miniboss_briar_alpha_die: proto/assets/sfx/sfx_miniboss_briar_alpha_die.ogg; die_04.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-creture-sfx-2; 0.781s; none.
+sfx_miniboss_rune_commander_spawn: proto/assets/sfx/sfx_miniboss_rune_commander_spawn.ogg; stomp_01.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-creture-sfx-2; 0.443s; none.
+sfx_miniboss_rune_commander_die: proto/assets/sfx/sfx_miniboss_rune_commander_die.ogg; sfx100v2_metal_hit_01.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/100-cc0-sfx-2; 0.811s; none.
+sfx_boss_borg_spawn: proto/assets/sfx/sfx_boss_borg_spawn.wav; sfx_boss_borg_spawn.wav; Forest Hunt 자체 합성; 프로젝트 자체 생성물; proto/assets/sfx/README.txt; 1.500s; none.
+sfx_boss_borg_moonlit_charge: proto/assets/sfx/sfx_boss_borg_moonlit_charge.wav; sfx_boss_borg_moonlit_charge.wav; Forest Hunt 자체 합성; 프로젝트 자체 생성물; proto/assets/sfx/README.txt; 0.850s; none.
+sfx_boss_borg_lunar_shockwave: proto/assets/sfx/sfx_boss_borg_lunar_shockwave.ogg; Audio/impactGlass_heavy_001.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.429s; none.
+sfx_boss_borg_thorny_snare: proto/assets/sfx/sfx_boss_borg_thorny_snare.ogg; wood_04.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-rpg-sfx; 0.649s; none.
+sfx_boss_borg_ancient_rune_burst: proto/assets/sfx/sfx_boss_borg_ancient_rune_burst.ogg; explosion.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/100-cc0-sfx; 0.562s; none.
+sfx_boss_borg_part_break: proto/assets/sfx/sfx_boss_borg_part_break.wav; sfx_boss_borg_part_break.wav; Forest Hunt 자체 합성; 프로젝트 자체 생성물; proto/assets/sfx/README.txt; 0.850s; none.
+sfx_boss_borg_phase2: proto/assets/sfx/sfx_boss_borg_phase2.ogg; gong_02.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/100-cc0-sfx; 1.193s; none.
+sfx_boss_borg_die: proto/assets/sfx/sfx_boss_borg_die.ogg; roar_05.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-creture-sfx-2; 1.127s; none.
+sfx_player_dash: proto/assets/sfx/sfx_player_dash.wav; sfx_player_dash.wav; Forest Hunt 자체 합성; 프로젝트 자체 생성물; proto/assets/sfx/README.txt; 0.220s; none.
+sfx_player_hurt: proto/assets/sfx/sfx_player_hurt.wav; sfx_player_hurt.wav; Forest Hunt 자체 합성; 프로젝트 자체 생성물; proto/assets/sfx/README.txt; 0.250s; none.
+sfx_pickup_material: proto/assets/sfx/sfx_pickup_material.ogg; item_gem_02.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-rpg-sfx; 0.200s; none.
+sfx_chest_open: proto/assets/sfx/sfx_chest_open.ogg; wooded_box_open.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/100-cc0-sfx; 0.374s; none.
+sfx_result_clear: proto/assets/sfx/sfx_result_clear.ogg; Audio/Pizzicato jingles/jingles_PIZZI07.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/music-jingles; 1.324s; none.
+sfx_result_death: proto/assets/sfx/sfx_result_death.ogg; Audio/Steel jingles/jingles_STEEL12.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/music-jingles; 1.256s; none.
+sfx_ui_click: proto/assets/sfx/sfx_ui_click.ogg; Audio/click_001.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/interface-sounds; 0.100s; none.
+sfx_ui_forge_craft_ok: proto/assets/sfx/sfx_ui_forge_craft_ok.ogg; Audio/impactBell_heavy_003.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.654s; none.
+sfx_ui_facility_upgrade_ok: proto/assets/sfx/sfx_ui_facility_upgrade_ok.ogg; Audio/confirmation_004.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/interface-sounds; 0.490s; none.
+sfx_ui_action_fail: proto/assets/sfx/sfx_ui_action_fail.ogg; Audio/error_007.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/interface-sounds; 0.192s; none.
+sfx_ui_locked: proto/assets/sfx/sfx_ui_locked.ogg; lock_03.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-rpg-sfx; 0.340s; none.
+sfx_level_gain: proto/assets/sfx/sfx_level_up.wav; sfx_level_up.wav; Forest Hunt 자체 합성; 프로젝트 자체 생성물; proto/assets/sfx/README.txt; 0.700s; none.
+sfx_raid_warning: proto/assets/sfx/sfx_raid_warning.wav; gong_01.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/100-cc0-sfx; 1.424s; gain-only to -3 dBFS; PCM16 WAV.
+sfx_hearth_warning: proto/assets/sfx/sfx_hearth_warning.ogg; Forest Hunt original synthesized three-pulse rising warning; project-generated; 0.800s; see docs/research/audio/m6_s05_sfx_selection.md.
+sfx_village_door: proto/assets/sfx/sfx_village_door.wav; Audio/doorOpen_1.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/rpg-audio; 0.919s; gain-only to -3 dBFS; PCM16 WAV.
+sfx_village_market: proto/assets/sfx/sfx_village_market.ogg; Audio/handleCoins2.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/rpg-audio; 0.338s; gain-only +7.575 dB; Ogg Vorbis re-encode (decoded peak <= -3 dBFS).
+sfx_village_cook: proto/assets/sfx/sfx_village_cook.wav; Audio/metalPot2.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/rpg-audio; 0.938s; gain-only to -3 dBFS; PCM16 WAV.
+sfx_gather_plant: proto/assets/sfx/sfx_gather_plant.wav; Audio/chop.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/rpg-audio; 0.240s; gain-only to -3 dBFS; PCM16 WAV.
+sfx_gather_ore: proto/assets/sfx/sfx_gather_ore.ogg; Audio/impactMining_004.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.830s; none.
+sfx_footstep_grass: proto/assets/sfx/sfx_footstep_grass.ogg; Audio/footstep_grass_004.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.123s; trim trailing silence below -50 dBFS by 0.4667 s; 5 ms quiet tail fade; Ogg Vorbis re-encode.
+sfx_footstep_stone: proto/assets/sfx/sfx_footstep_stone.ogg; Audio/footstep_concrete_004.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.114s; none.
+sfx_footstep_wood: proto/assets/sfx/sfx_footstep_wood.ogg; Audio/footstep_wood_004.ogg; Kenney Vleugels (kenney.nl); CC0 1.0; https://kenney.nl/assets/impact-sounds; 0.248s; none.
+sfx_footstep_wet: proto/assets/sfx/sfx_footstep_wet.ogg; sfx100v2_footstep_wet_01.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/100-cc0-sfx-2; 0.283s; gain-only +12.299 dB; Ogg Vorbis re-encode (decoded peak <= -3 dBFS).
+sfx_ambient_water: proto/assets/sfx/sfx_ambient_water.ogg; sfx100v2_loop_water_03.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/100-cc0-sfx-2; 9.707s; none.
+sfx_ambient_field: proto/assets/sfx/sfx_ambient_field.ogg; sfx100v2_loop_ambient_04.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/100-cc0-sfx-2; 10.125s; none.
+sfx_hearth_revive: proto/assets/sfx/sfx_hearth_revive.wav; item_gem_04.ogg; rubberduck (OpenGameArt user); CC0 1.0; https://opengameart.org/content/80-cc0-rpg-sfx; 0.592s; gain-only to -3 dBFS; PCM16 WAV.
+
+combat_sword_1.wav = oga_swish_bamboo_stick_weapon_swhoshes/swosh-09.flac (candidate 1).
+combat_sword_2.wav = oga_swish_bamboo_stick_weapon_swhoshes/swosh-16.flac (candidate 3).
+combat_sword_3.wav = oga_swish_bamboo_stick_weapon_swhoshes/swosh-40.flac (candidate 5).
+combat_dash.wav = oga_swish_bamboo_stick_weapon_swhoshes/swosh-24.flac (candidate 10).
+combat_enemy_hit.ogg = oga_impact/qubodupImpactMeat01.ogg (candidate 12).
+combat_heavy_hit.ogg = kenney_impact_sounds/impactSoft_heavy_000.ogg (candidate 20).
+combat_crit_hit.ogg = oga_20_sword_sound_effects_attacks_and_clashes/sword.6.ogg (candidate 22).
+combat_cry_boar.ogg = oga_80_cc0_creature_sfx/grunt_02.ogg (candidate 24).
+combat_cry_wolf.ogg = oga_80_cc0_creature_sfx/howl.ogg (candidate 26).
+combat_cry_deer.ogg = oga_80_cc0_creature_sfx/barking_02.ogg (candidate 28).
+combat_cry_roar.ogg = oga_80_cc0_rpg_sfx/creature_roar_01.ogg (candidate 29).
+combat_enemy_die.ogg = oga_pop_sounds/pop3.ogg (candidate 30).
+
+The swing and dash FLAC files are losslessly decoded to PCM WAV for Godot.
+Pack authors, source pages and CC0 notices are in combat_feel/*.txt.
+
+MB-A01 common combat art
+Kenney, Particle Pack (CC0). Eight particle textures resized to 96 px. https://kenney.nl/assets/particle-pack
+Lorc, Game-icons.net (CC BY 3.0). All 42 silhouettes in art/combat_library/icons/ are by Lorc. Backgrounds removed, colors and frames changed. Each file's basename is its title slug at https://game-icons.net/1x1/lorc/SLUG.html . Source https://game-icons.net/ and license https://creativecommons.org/licenses/by/3.0/
+Kay Lousberg, KayKit Adventurers (CC0). One-handed crossbow and staff repacked from glTF as GLB. https://kaylousberg.itch.io/kaykit-adventurers
+Quaternius, Universal Animation Library (CC0). Pistol_Shoot, Spell_Simple_Shoot, Punch_Jab retargeted to the player. https://quaternius.com/packs/universalanimationlibrary.html
+Quaternius, Universal Animation Library 2 (CC0). Existing sword combo clips reused. https://quaternius.com/packs/universalanimationlibrary2.html
+
+M4-M07 citadel terrain
+Kay Lousberg, KayKit Dungeon Remastered (CC0 1.0). Fourteen original GLBs in assets/terrain/fortress; in-game scale and surface colours adjusted. https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/tree/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07
+
+M4-M14 monster and village selections (CC0 1.0; license verified 2026-11-27)
+Quaternius, Green Blob (CC0 1.0). 이끼 슬라임. quaternius_ultimate_monsters/green_blob.glb. https://poly.pizza/m/y4kJh8EeYS
+Quaternius, Fireball (불꽃 부분만) (CC0 1.0). 도깨비불. quaternius_fantasy_cards/fireball_flame.glb. https://poly.pizza/m/wMkC4EmH8P
+Shyr, Stan - The Golem (CC0 1.0). 돌정령. shyr_stan/stan_stylized.glb. Original mesh, rig and 6 animation clips preserved; 10 texture images replaced by opaque matte stone materials. https://shyr.itch.io/stan-the-golem
+Quaternius, Mushnub (CC0 1.0). 포자. quaternius_ultimate_monsters/mushnub.glb. https://poly.pizza/m/LWKmS30Xxl
+Quaternius, Lowpoly Animated Knight (CC0 1.0). 룬기사(몸체와 오른손 검). quaternius_knight/knight.glb + quaternius_knight/sword.glb. https://opengameart.org/content/lowpoly-animated-knight
+Kay Lousberg, building_blacksmith_red (CC0 1.0). 대장간. kaykit_hexagon/building_blacksmith_red.glb. https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0
+Kay Lousberg, building_barracks_red (CC0 1.0). 길드. kaykit_hexagon/building_barracks_red.glb. https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0
+Kay Lousberg, building_tavern_red (CC0 1.0). 여관. kaykit_hexagon/building_tavern_red.glb. https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0
+Kay Lousberg, building_market_red (CC0 1.0). 시장. kaykit_hexagon/building_market_red.glb. https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0
+Quaternius, Helmet1 and Sword (CC0 1.0). Sword mounted on Palm.R; Helmet1 retained as a source asset. Original diffuse material colours restored in knight.glb, helmet1.glb and sword.glb. https://opengameart.org/content/lowpoly-animated-knight
+
+M6-S06 combat skill SFX (#332; source verified 2026-11-27; all CC0 1.0)
+sfx_skill_fist_swing: proto/assets/sfx/sfx_skill_fist_swing.wav; sfx100v2_air_03.ogg; rubberduck; CC0 1.0; https://opengameart.org/content/100-cc0-sfx-2; 0.277s; 맨손 공격 휘두름(피해 아님); PCM16 mono WAV 44100Hz; gain -4.300 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_hit_2: proto/assets/sfx/sfx_skill_hit_2.wav; qubodupImpactMeat02.ogg; qubodup; CC0 1.0; https://opengameart.org/content/impact; 0.476s; 2단 일반 명중; PCM16 mono WAV 44100Hz; gain -4.190 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_hit_3: proto/assets/sfx/sfx_skill_hit_3.wav; qubodupPunch04.ogg; qubodup; CC0 1.0; https://opengameart.org/content/punch; 0.447s; 3단 강한 일반 명중; PCM16 mono WAV 44100Hz; gain -3.310 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_bow_launch: proto/assets/sfx/sfx_skill_bow_launch.wav; English Longbow Shoot.wav; Ben Jaszczak & Brian Nelson; CC0 1.0; https://opengameart.org/content/medieval-sound-effects-weapon-textures; 0.230s; 활 발사 단일 샷; PCM16 mono WAV 44100Hz; gain +4.920 dB; source interval (0.09, 0.32); trim/fade; active-tail cap False; limiter True.
+sfx_skill_crossbow_launch: proto/assets/sfx/sfx_skill_crossbow_launch.wav; Crossbow Shoot.wav; Ben Jaszczak & Brian Nelson; CC0 1.0; https://opengameart.org/content/medieval-sound-effects-weapon-textures; 0.161s; 석궁 발사 단일 샷; PCM16 mono WAV 44100Hz; gain +0.780 dB; source interval (0.3, 0.65); trim/fade; active-tail cap False; limiter True.
+sfx_skill_fire_launch: proto/assets/sfx/sfx_skill_fire_launch.wav; spell_fire_07.ogg; rubberduck; CC0 1.0; https://opengameart.org/content/80-cc0-rpg-sfx; 0.538s; 불 투사체 발사; PCM16 mono WAV 44100Hz; gain +10.170 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_ice_launch: proto/assets/sfx/sfx_skill_ice_launch.wav; ice.wav; bart; CC0 1.0; https://opengameart.org/content/ice-spells; 0.771s; 얼음 투사체 발사 후보(얼음 주문); PCM16 mono WAV 44100Hz; gain +2.050 dB; source interval None; trim/fade; active-tail cap False; limiter True.
+sfx_skill_arcane_launch: proto/assets/sfx/sfx_skill_arcane_launch.wav; spell_01.ogg; rubberduck; CC0 1.0; https://opengameart.org/content/80-cc0-rpg-sfx; 0.553s; 비전/마법 일반 투사체 발사; PCM16 mono WAV 44100Hz; gain -5.120 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_poison_launch: proto/assets/sfx/sfx_skill_poison_launch.wav; bubble_02.ogg; rubberduck; CC0 1.0; https://opengameart.org/content/40-cc0-water-splash-slime-sfx; 0.269s; 독 투사체 발사 후보(기포); PCM16 mono WAV 44100Hz; gain -1.450 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_impact_wood: proto/assets/sfx/sfx_skill_impact_wood.wav; qubodupImpactWood.ogg; qubodup; CC0 1.0; https://opengameart.org/content/impact; 0.387s; 물리 탄착: 목재; PCM16 mono WAV 44100Hz; gain -6.760 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_impact_metal: proto/assets/sfx/sfx_skill_impact_metal.wav; qubodupImpactMetal.ogg; qubodup; CC0 1.0; https://opengameart.org/content/impact; 0.389s; 물리 탄착: 금속/갑옷; PCM16 mono WAV 44100Hz; gain -3.710 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_impact_stone: proto/assets/sfx/sfx_skill_impact_stone.wav; qubodupImpactStone.ogg; qubodup; CC0 1.0; https://opengameart.org/content/impact; 0.333s; 물리 탄착: 돌; PCM16 mono WAV 44100Hz; gain -5.880 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_impact_fire: proto/assets/sfx/sfx_skill_impact_fire.wav; Fire Spell Impact 5_s06.wav; lentikula; CC0 1.0; https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx; distributed in https://opengameart.org/content/150-combat-sound-effects (s06); 0.750s; 불 적중; PCM16 mono WAV 44100Hz; gain -7.540 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_impact_ice: proto/assets/sfx/sfx_skill_impact_ice.wav; Ice Spell Impact 5_s06.wav; lentikula; CC0 1.0; https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx; distributed in https://opengameart.org/content/150-combat-sound-effects (s06); 0.750s; 얼음 적중; PCM16 mono WAV 44100Hz; gain -4.140 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_impact_lightning: proto/assets/sfx/sfx_skill_impact_lightning.wav; Lightning Spell Impact 5_s06.wav; lentikula; CC0 1.0; https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx; distributed in https://opengameart.org/content/150-combat-sound-effects (s06); 0.850s; 번개 적중; PCM16 mono WAV 44100Hz; gain -1.700 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_impact_poison: proto/assets/sfx/sfx_skill_impact_poison.wav; slime_15.ogg; rubberduck; CC0 1.0; https://opengameart.org/content/40-cc0-water-splash-slime-sfx; 0.428s; 독 적중 후보(점성 액체); PCM16 mono WAV 44100Hz; gain -3.540 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_impact_water: proto/assets/sfx/sfx_skill_impact_water.wav; Water Spell Impact 1_s06.wav; lentikula; CC0 1.0; https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx; distributed in https://opengameart.org/content/150-combat-sound-effects (s06); 0.850s; 물 적중(명시된 속성만); PCM16 mono WAV 44100Hz; gain -6.750 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_impact_earth: proto/assets/sfx/sfx_skill_impact_earth.wav; Earth Spell Impact 2_s07.wav; lentikula; CC0 1.0; https://lentikula.itch.io/druid-spell-impacts; distributed in https://opengameart.org/content/150-combat-sound-effects (s07); 0.850s; 대지 적중(명시된 속성만); PCM16 mono WAV 44100Hz; gain -9.690 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_impact_wind: proto/assets/sfx/sfx_skill_impact_wind.wav; Wind Spell Impact 3_s07.wav; lentikula; CC0 1.0; https://lentikula.itch.io/druid-spell-impacts; distributed in https://opengameart.org/content/150-combat-sound-effects (s07); 0.850s; 바람 적중(명시된 속성만); PCM16 mono WAV 44100Hz; gain -6.870 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_pulse: proto/assets/sfx/sfx_skill_pulse.wav; Earth Spell Impact 4_s07.wav; lentikula; CC0 1.0; https://lentikula.itch.io/druid-spell-impacts; distributed in https://opengameart.org/content/150-combat-sound-effects (s07); 1.200s; 충격파/범위 지면 타격; PCM16 mono WAV 44100Hz; gain -7.990 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_fire_nova: proto/assets/sfx/sfx_skill_fire_nova.wav; Fire Spell Impact 4_s06.wav; lentikula; CC0 1.0; https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx; distributed in https://opengameart.org/content/150-combat-sound-effects (s06); 1.500s; 불 범위 폭발; PCM16 mono WAV 44100Hz; gain -11.590 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_frost_field: proto/assets/sfx/sfx_skill_frost_field.wav; Ice Spell Impact 4_s06.wav; lentikula; CC0 1.0; https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx; distributed in https://opengameart.org/content/150-combat-sound-effects (s06); 1.316s; 얼음 장판 최초 생성; PCM16 mono WAV 44100Hz; gain -7.030 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_poison_field: proto/assets/sfx/sfx_skill_poison_field.wav; bubble_01.ogg; rubberduck; CC0 1.0; https://opengameart.org/content/40-cc0-water-splash-slime-sfx; 0.562s; 독 장판 최초 생성 후보(기포); PCM16 mono WAV 44100Hz; gain -2.840 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_chain_lightning: proto/assets/sfx/sfx_skill_chain_lightning.wav; Lightning Spell Impact 1_s06.wav; lentikula; CC0 1.0; https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx; distributed in https://opengameart.org/content/150-combat-sound-effects (s06); 1.700s; 연쇄 번개 시작/첫 적중; PCM16 mono WAV 44100Hz; gain -5.070 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_heal: proto/assets/sfx/sfx_skill_heal.wav; Cure2.wav; Someoneman; CC0 1.0; https://opengameart.org/content/cure-magic; 1.019s; 치유 공용(일반/연쇄); PCM16 mono WAV 44100Hz; gain -1.140 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_leech: proto/assets/sfx/sfx_skill_leech.wav; qubodup-PowerDrain.ogg; qubodup; CC0 1.0; https://opengameart.org/content/energy-drain; 1.300s; 생명력 흡수 후보(에너지 감소); PCM16 mono WAV 44100Hz; gain -3.140 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_stun: proto/assets/sfx/sfx_skill_stun.wav; hit_04.ogg; rubberduck; CC0 1.0; https://opengameart.org/content/100-cc0-sfx; 0.353s; 기절 적용 후보(둔탁한 충돌); PCM16 mono WAV 44100Hz; gain -1.720 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_root: proto/assets/sfx/sfx_skill_root.wav; chain_02.ogg; rubberduck; CC0 1.0; https://opengameart.org/content/80-cc0-rpg-sfx; 0.386s; 속박 적용 후보(사슬); PCM16 mono WAV 44100Hz; gain -3.460 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_interrupt: proto/assets/sfx/sfx_skill_interrupt.wav; qubodup-PowerDrain.ogg; qubodup; CC0 1.0; https://opengameart.org/content/energy-drain; 0.650s; 시전 중단/침묵 후보(에너지 감소); PCM16 mono WAV 44100Hz; gain -4.140 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_slow: proto/assets/sfx/sfx_skill_slow.wav; magical_6_0.ogg; JaggedStone; CC0 1.0; https://opengameart.org/content/magic-spell-sfx; 0.850s; 비원소 둔화 적용 후보(일반 마법); PCM16 mono WAV 44100Hz; gain +17.710 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_lift: proto/assets/sfx/sfx_skill_lift.wav; Wind Spell Impact 1_s07.wav; lentikula; CC0 1.0; https://lentikula.itch.io/druid-spell-impacts; distributed in https://opengameart.org/content/150-combat-sound-effects (s07); 0.850s; 띄우기 적용 후보(바람); PCM16 mono WAV 44100Hz; gain -12.830 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_summon: proto/assets/sfx/sfx_skill_summon.wav; magical_1_0.ogg; JaggedStone; CC0 1.0; https://opengameart.org/content/magic-spell-sfx; 1.550s; 소환 성립 후보(일반 마법); PCM16 mono WAV 44100Hz; gain +6.120 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_ward: proto/assets/sfx/sfx_skill_ward.wav; magical_2.ogg; JaggedStone; CC0 1.0; https://opengameart.org/content/magic-spell-sfx; 1.350s; 와드 설치 후보(일반 마법); PCM16 mono WAV 44100Hz; gain +8.720 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_mirror: proto/assets/sfx/sfx_skill_mirror.wav; magical_5.ogg; JaggedStone; CC0 1.0; https://opengameart.org/content/magic-spell-sfx; 1.350s; 분신 생성 후보(일반 마법); PCM16 mono WAV 44100Hz; gain +11.980 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_transform: proto/assets/sfx/sfx_skill_transform.wav; magical_4.ogg; JaggedStone; CC0 1.0; https://opengameart.org/content/magic-spell-sfx; 1.650s; 변신 성립 후보(일반 마법); PCM16 mono WAV 44100Hz; gain +11.400 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_resurrect: proto/assets/sfx/sfx_skill_resurrect.wav; Cure6.wav; Someoneman; CC0 1.0; https://opengameart.org/content/cure-magic; 1.423s; 부활 성립 후보(회복 마법); PCM16 mono WAV 44100Hz; gain +3.560 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_blink: proto/assets/sfx/sfx_skill_blink.wav; teleport.wav; Ogrebane; CC0 1.0; https://opengameart.org/content/teleport-spell; 1.300s; 순간이동 성립; PCM16 mono WAV 44100Hz; gain -3.100 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_shield: proto/assets/sfx/sfx_skill_shield.wav; magical_3.ogg; JaggedStone; CC0 1.0; https://opengameart.org/content/magic-spell-sfx; 1.350s; 보호막 활성화 후보(일반 마법); PCM16 mono WAV 44100Hz; gain -1.460 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_reflect: proto/assets/sfx/sfx_skill_reflect.wav; impact.3.ogg; starninjas; CC0 1.0; https://opengameart.org/content/10-impactshield-blocks; 0.550s; 실제 반사/방패 충돌; PCM16 mono WAV 44100Hz; gain -9.300 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+sfx_skill_haste: proto/assets/sfx/sfx_skill_haste.wav; swosh-01.flac; qubodup; CC0 1.0; https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes; 0.277s; 가속 적용 후보(바람 소리); PCM16 mono WAV 44100Hz; gain -6.470 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_cast_start: proto/assets/sfx/sfx_skill_cast_start.wav; spell_02.ogg; rubberduck; CC0 1.0; https://opengameart.org/content/80-cc0-rpg-sfx; 0.459s; 긴 시전 시작 공용 후보(중복 재생 금지); PCM16 mono WAV 44100Hz; gain -5.990 dB; source interval None; trim/fade; active-tail cap False; limiter False.
+sfx_skill_cast_confirm: proto/assets/sfx/sfx_skill_cast_confirm.wav; magical_7_0.ogg; JaggedStone; CC0 1.0; https://opengameart.org/content/magic-spell-sfx; 0.950s; 고유 소리 없는 비피해 시전 완료 후보; PCM16 mono WAV 44100Hz; gain +15.420 dB; source interval None; trim/fade; active-tail cap True; limiter False.
+combat_sword_1: proto/assets/sfx/combat_sword_1.wav; swosh-09.flac; qubodup; CC0 1.0; https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes; 0.186s; 1단 검 휘두름; existing bytes unchanged.
+combat_sword_2: proto/assets/sfx/combat_sword_2.wav; swosh-16.flac; qubodup; CC0 1.0; https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes; 0.437s; 2단 검 휘두름; existing bytes unchanged.
+combat_sword_3: proto/assets/sfx/combat_sword_3.wav; swosh-40.flac; qubodup; CC0 1.0; https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes; 0.533s; 3단 검 휘두름; existing bytes unchanged.
+combat_enemy_hit: proto/assets/sfx/combat_enemy_hit.ogg; qubodupImpactMeat01.ogg; qubodup; CC0 1.0; https://opengameart.org/content/impact; 0.500s; 1단 일반 명중 및 속성 미확정 투사체 공용 적중; existing bytes unchanged.
+combat_dash: proto/assets/sfx/combat_dash.wav; swosh-24.flac; qubodup; CC0 1.0; https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes; 0.714s; 대시 이동(기존); existing bytes unchanged.
+
+SL-06 painted combat VFX
+ChatGPT image generation, original sword, impact, defeat, earthquake, level gain, staff projectile, fire and magic seal art.
+Sheets cropped into four-frame rows and converted to transparent additive textures.
+Kenney Particle Pack (CC0 1.0), https://kenney.nl/assets/particle-pack. Flare_01 and scratch_01 are tinted and composited into painted_blade.png. Spark_03 is resized for Storm Circle and Chain Lightning.
+
+SL-06 revision: Kenney Particle Pack (CC0 1.0), https://kenney.nl/assets/particle-pack —
+dirt, flare, flame, star and spark shapes composited into the combat flipbooks
+and used for airborne Tremor fragments.
+
+Chronicle UI skin: proto/assets/ui/chronicle/*.png; pzUH, Free Fantasy Game GUI; CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); https://opengameart.org/content/free-fantasy-game-gui. Existing wood and parchment textures adapted with redrawn brass bevels, corner plates, edge shading, fibers and stains for the title menu and submenus.
+
+[MS-M01] 브렌트 첫 화면 손칠 재질 견본 (#484)
+생성: 2026-11-29 KST, Codex 내장 image_gen, 텍스트 프롬프트로 5개를 각각 생성. 입력 그림 없음.
+grass.webp: 위에서 수직으로 본 풀. 올리브·황록·이끼색의 넓은 구아슈 붓질.
+dirt.webp: 위에서 수직으로 본 다져진 흙. 황토·계피색의 붓자국, 자갈과 얕은 균열.
+edge.webp: 흙에서 풀로 넘어가는 수평 경계 데칼. 진짜 투명 배경과 흩어진 붓끝.
+wall.webp: 정면으로 본 석회 회반죽. 아이보리와 노출된 황토색 석재.
+roof.webp: 지붕 면에 수직인 시점의 테라코타 기와. 따뜻한 벽돌색, 어두운 겹침선.
+경로: ../terrain/brent_paint/. 반복 타일은 양축 겹침 보정과 색 조정 뒤 512×512 WebP로 저장. 데칼은 알파를 살려 저장.
+살림집 house_2의 벽과 지붕에 면별 UV를 매겼다. 작은 풀은 기존 meadow_tuft, 꽃과 돌은 Quaternius CC0의 flowers.glb와 rock_a.glb를 사용했다.
+
+[MS-M01] 브렌트 여관·길드·결계석 견본 (#468)
+masonry.webp·oak.webp: 포레스트헌트용 원본 512×512 타일. 돌 쌓임·이끼·나뭇결을 로컬 Pillow로 그려 WebP로 저장했다.
+여관의 회반죽과 두 건물의 기와는 #484의 wall.webp·roof.webp를 재사용했다. 결계석 둘레는 기존 meadow_tuft와 Quaternius CC0 flowers.glb를 같은 배치에서 재사용한다.
+
+SL-07 animated combat textures
+Kenney Particle Pack (CC0 1.0), https://kenney.nl/assets/particle-pack —
+transparent particle originals composited and tinted into painted_links, painted_projectiles, painted_delivery,
+painted_conditions, painted_zones, painted_manifest, painted_support and tremor_grit_1–3.
+Kenney Smoke Particles (CC0 1.0), https://kenney.nl/assets/smoke-particles —
+White puff frames 04–18 composited as airborne dirt in painted_delivery.
+
+SL-13 combat textures
+Kenney Smoke Particles (CC0 1.0), https://kenney.nl/assets/smoke-particles
+White puff frames 00–16 composited and recolored for the Tremor dust in painted_delivery.
+The tusk chips in painted_delivery and the thorn strands in painted_conditions are original.
+
+SL-08 rush dust
+Kenney Particle Pack (CC0 1.0), https://kenney.nl/assets/particle-pack
+Transparent smoke_01.png alpha resized and remapped onto a white brush in rush_dust.png, tinted during playback.
+SL-08 revision: transparent smoke_01.png alpha is stamped into the painted edges and cracks of charge_warning.png.
+
+SL-02 #473 Valen
+Forest Hunt project originals. Body, coat, hands and shield are generated from the project drawings and traces in tools/factory/characters/valen using the factory male rig. The board uses the front and side sections and the shield paint from Valen's parts sheet.
+KayKit Character Animations 1.1 (CC0 1.0), by Kay Lousberg. Rig_Medium idle, walk, hit and fall provide source poses. The character proportions, stance, shield actions and coat follow-through are produced by the factory. See tools/factory/lines_shield_motion.py.
+The factory's shared 65-bone reference is documented in tools/factory/SOURCES.md, section 2. Its exact source pack remains unverified.
+
+SL-683 Cradle audio (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/). Source filenames, filtered/resampled to WAV:
+cradle/dishes.wav — dishes_02.ogg; rubberduck (OpenGameArt user); https://opengameart.org/content/100-cc0-sfx
+cradle/tray.wav — metalPot2.ogg; Kenney Vleugels (kenney.nl); https://kenney.nl/assets/rpg-audio
+cradle/crystal.wav — bell_02.ogg; rubberduck (OpenGameArt user); https://opengameart.org/content/100-cc0-sfx
+cradle/leaves.wav — cloth2.ogg; Kenney Vleugels (kenney.nl); https://kenney.nl/assets/rpg-audio
+cradle/gravel.wav — sfx100v2_stones_01.ogg; rubberduck (OpenGameArt user); https://opengameart.org/content/100-cc0-sfx-2
+cradle/door.wav — sfx100v2_door_02.ogg; rubberduck (OpenGameArt user); https://opengameart.org/content/100-cc0-sfx-2
+cradle/sword_drop.wav — sfx100v2_metal_hit_02.ogg; rubberduck (OpenGameArt user); https://opengameart.org/content/100-cc0-sfx-2
+cradle/breath.wav — breath.ogg; rubberduck (OpenGameArt user); https://opengameart.org/content/80-cc0-creature-sfx
+cradle/scratch.wav — scratch_002.ogg; Kenney Vleugels (kenney.nl); https://kenney.nl/assets/interface-sounds
+cradle/pad.wav — impactGeneric_light_001.ogg; Kenney Vleugels (kenney.nl); https://kenney.nl/assets/impact-sounds
+cradle/arm.wav — sfx100v2_loop_machine_01.ogg; rubberduck (OpenGameArt user); https://opengameart.org/content/100-cc0-sfx-2
+cradle/wedge.wav — glass_03.ogg; rubberduck (OpenGameArt user); https://opengameart.org/content/100-cc0-sfx
+cradle/latch.wav — metalLatch.ogg; Kenney Vleugels (kenney.nl); https://kenney.nl/assets/rpg-audio
+cradle/room.wav — sfx100v2_loop_ambient_02.ogg; rubberduck (OpenGameArt user); https://opengameart.org/content/100-cc0-sfx-2
+cradle/core.wav — sfx100v2_stones_02.ogg; rubberduck (OpenGameArt user); https://opengameart.org/content/100-cc0-sfx-2
+cradle/mother_near.wav and mother_room.wav — both derived from bell_02.ogg above; no voice recording.
+SL-770 revision: wind.wav uses the existing CC0 SL-683 wind sample, with phase/speed-varied overlapping excerpts and slow cyclic gain variation (44 seconds; no new source).
+SL-683 revision: room.wav (six speed-varied overlapping excerpts of ambient_02) and arm.wav use cyclic crossfades; wind.wav uses sfx100v2_loop_ambient_03; gravel2/3.wav use sfx100v2_stones_02/03. All from rubberduck, 100 CC0 SFX #2, https://opengameart.org/content/100-cc0-sfx-2.
+
+[ART-TA-06 / #653] Project-owned approved Lina body (#654), painted dagger and scabbard. Fitted companion rig and authored dagger motion.
+
+assets/models/red_horn_hound.glb: derivative of 3D wolf animation for game by tomek (CC0 1.0), https://opengameart.org/content/3d-wolf-animation-for-game ; donor wolf_1.blend and wolf_4.png, local source in [local source path omitted] Red horn and coat modifications by Forest Hunt.
+[MS-M03 / #723] KayKit Medieval Hexagon Pack 1.0, Kay Lousberg, CC0 1.0. https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0
+Home A blue, blacksmith blue, straight wall, tower A blue, barrel, crate A big, sack, wheelbarrow, resource lumber. Original geometry; new projected UVs and shared project-owned brent_paint derivatives (residential/workshop). Quaternius Nature CC0 props already credited above.
+
+MS-M03 revision: Kenney Nature Kit, Kenney Vleugels, CC0 1.0, https://kenney.nl/assets/nature-kit; plant_bushDetailed, grass_leafs, grass_large; original meshes, muted scene materials. Source license in kaykit_hexagon/brent_sample/nature/.

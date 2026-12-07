@@ -1,0 +1,201 @@
+{
+  "H00C/hero_skill/1/A0EW": {
+    "version": 1,
+    "row": "H00C/hero_skill/1/A0EW",
+    "ability": "A0EW",
+    "levels": {
+      "1": {
+        "BuffID": "BPSE",
+        "Cool": 8,
+        "Cost": 50,
+        "DataA": 2000,
+        "Dur": 2,
+        "HeroDur": 1,
+        "Rng": 800,
+        "targs": "structure,air,mechanical,organic,enemies,neutral,ground"
+      },
+      "2": {
+        "BuffID": "BPSE",
+        "Cool": 8,
+        "Cost": 70,
+        "DataA": 3500,
+        "Dur": 2,
+        "HeroDur": 1,
+        "Rng": 900,
+        "targs": "structure,air,mechanical,organic,enemies,neutral,ground"
+      },
+      "3": {
+        "BuffID": "BPSE",
+        "Cool": 8,
+        "Cost": 100,
+        "DataA": 5000,
+        "Dur": 2,
+        "HeroDur": 1,
+        "Rng": 1000,
+        "targs": "structure,air,mechanical,organic,enemies,neutral,ground"
+      },
+      "4": {
+        "BuffID": "BPSE",
+        "Cool": 8.0,
+        "Cost": 140,
+        "DataA": 6500.0,
+        "Dur": 2.0,
+        "HeroDur": 1.0,
+        "Rng": 1100.0,
+        "targs": "structure,air,mechanical,organic,enemies,neutral,ground"
+      },
+      "5": {
+        "Cool": 8.0,
+        "Cost": 190,
+        "DataA": 8000.0,
+        "Dur": 2.0,
+        "HeroDur": 1.0,
+        "Rng": 1200.0,
+        "targs": "structure,air,mechanical,organic,enemies,neutral,ground"
+      },
+      "6": {
+        "Cool": 8.0,
+        "Cost": 250,
+        "DataA": 9500.0,
+        "Dur": 2.0,
+        "HeroDur": 1.0,
+        "Rng": 1300.0,
+        "targs": "structure,air,mechanical,organic,enemies,neutral,ground"
+      }
+    },
+    "effects": [
+      {
+        "id": "storm_bolt",
+        "side": "base",
+        "when": "cast_success",
+        "target": {
+          "kind": "event.target"
+        },
+        "do": [
+          {
+            "op": "damage",
+            "amount": {
+              "level_field": "DataA"
+            },
+            "attack_type": "Spells",
+            "damage_type": "magic"
+          },
+          {
+            "op": "stun",
+            "group": "BPSE",
+            "seconds": {
+              "choose": [
+                {
+                  "get": "target.hero"
+                },
+                {
+                  "level_field": "HeroDur"
+                },
+                {
+                  "level_field": "Dur"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "Ba_lightning",
+        "side": "trigger",
+        "when": "cast_success",
+        "target": {
+          "kind": "event.target"
+        },
+        "do": [
+          {
+            "op": "damage",
+            "amount": {
+              "mul": [
+                {
+                  "get": "caster.stats.agi"
+                },
+                10
+              ]
+            },
+            "attack_type": "Spells",
+            "damage_type": "lightning"
+          }
+        ]
+      }
+    ],
+    "cast": {
+      "cost": {
+        "level_field": "Cost"
+      },
+      "cooldown": {
+        "level_field": "Cool"
+      },
+      "target": {
+        "kind": "nearest",
+        "team": "enemy",
+        "radius": {
+          "level_field": "Rng"
+        }
+      }
+    }
+  },
+  "Nbrn/hero_skill/2/A000": {
+    "version": 1,
+    "row": "Nbrn/hero_skill/2/A000",
+    "ability": "A000",
+    "levels": {
+      "1": {
+        "DataA": 10,
+        "DataB": 5,
+        "targs": "air,ground"
+      },
+      "2": {
+        "DataA": 10,
+        "DataB": 8,
+        "targs": "air,ground"
+      },
+      "3": {
+        "DataA": 10,
+        "DataB": 11,
+        "targs": "air,ground"
+      },
+      "4": {
+        "DataA": 10,
+        "DataB": 14,
+        "targs": "air,ground"
+      }
+    },
+    "effects": [
+      {
+        "id": "basic_critical",
+        "side": "base",
+        "when": "before_basic_damage",
+        "target": {
+          "kind": "event.target"
+        },
+        "do": [
+          {
+            "op": "critical",
+            "chance_pct": {
+              "level_field": "DataA"
+            },
+            "multiplier": {
+              "level_field": "DataB"
+            }
+          }
+        ],
+        "if": {
+          "in": [
+            {
+              "get": "target.layer"
+            },
+            [
+              "air",
+              "ground"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_doc": "Fixed hunting grounds in field UV metres from the wardstone. IDs are saved; keep them stable when moving/reordering sites. Distance bands are lower bounds.",
+  "respawn_sec": 240,
+  "mb": {
+    "first_sec": 130,
+    "interval_sec": 110,
+    "cap": 5,
+    "reference_index": {
+      "meadow": {"north": 0, "northwest": 1, "southwest": 2, "south": 3, "east": 4, "southeast": 1},
+      "reedwood": {"nw_edge": 0, "nw_deep": 1, "north": 2, "northeast": 3, "southeast": 0, "south": 1, "sw_deep": 2, "sw_edge": 3},
+      "citadel": {"east": 0, "south": 1, "southwest": 2, "southeast": 3, "east_gate": 0, "northwest": 1, "north": 2, "northeast": 3}
+    }
+  },
+  "load_m": 30,
+  "sleep_m": 42,
+  "bands": [
+    {"min_distance_m": 0, "count": 5, "hp_mult": 1, "elite_count": 0, "home_radius_m": 1, "damage_mult": 0.85, "xp_mult": 0.75, "materials": 1, "rare_material_chance": 0.05, "rare_material_count": 1, "kinds": ["charging_stag", "charging_stag", "horn_boar", "charging_stag", "charging_stag"]},
+    {"min_distance_m": 50, "count": 11, "hp_mult": 1.3, "elite_count": 1, "home_radius_m": 2.3, "damage_mult": 1.05, "xp_mult": 1.5, "materials": 2, "rare_material_chance": 0.2, "rare_material_count": 1, "kinds": ["charging_stag", "horn_boar", "briar_wolf", "horn_boar", "charging_stag"]},
+    {"min_distance_m": 56, "count": 17, "hp_mult": 1.7, "elite_count": 2, "home_radius_m": 3.2, "damage_mult": 1.25, "xp_mult": 2.25, "materials": 3, "rare_material_chance": 0.35, "rare_material_count": 1, "kinds": ["horn_boar", "briar_wolf", "briar_wolf", "horn_boar", "briar_wolf"]},
+    {"min_distance_m": 80, "count": 19, "hp_mult": 2.35, "elite_count": 3, "home_radius_m": 3.4, "damage_mult": 1.65, "xp_mult": 3.5, "materials": 4, "rare_material_chance": 0.55, "rare_material_count": 2, "kinds": ["horn_boar", "briar_wolf", "charging_stag", "horn_boar", "briar_wolf"]},
+    {"min_distance_m": 120, "count": 22, "hp_mult": 3.2, "elite_count": 4, "home_radius_m": 3.6, "damage_mult": 2, "xp_mult": 5, "materials": 5, "rare_material_chance": 0.75, "rare_material_count": 2, "kinds": ["briar_wolf", "horn_boar", "briar_wolf", "charging_stag", "horn_boar"]}
+  ],
+  "elite": {
+    "hp_mult": 1.6,
+    "damage_mult": 1.15,
+    "scale_mult": 1.35
+  },
+  "regions": {
+    "meadow": [
+      ["north", 0, -43],
+      ["northwest", -30, -32],
+      ["southwest", -20, 47],
+      ["south", 15, 52],
+      ["east", 56, 11],
+      ["southeast", 56, 40]
+    ],
+    "reedwood": [
+      ["nw_edge", -53, -68],
+      ["nw_deep", -30, -96],
+      ["north", 36, -92],
+      ["northeast", 91, -37],
+      ["southeast", 92, 38],
+      ["south", 38, 93],
+      ["sw_deep", -30, 96],
+      ["sw_edge", -55, 68]
+    ],
+    "citadel": [
+      ["east", 176, 39],
+      ["south", 17, 179],
+      ["southwest", -53, 156],
+      ["southeast", 145, 112],
+      ["east_gate", 185, -12],
+      ["northwest", -17, -179],
+      ["north", 91, -155],
+      ["northeast", 165, -72]
+    ]
+  }
+}

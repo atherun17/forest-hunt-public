@@ -1,0 +1,107 @@
+{
+  "regions": [
+    {
+      "id": "meadow",
+      "hunt_targets": ["borg"],
+      "name_key": "port.stages.meadow.name",
+      "inner": 18,
+      "unlock": {},
+      "ground": [
+        1,
+        1,
+        1
+      ],
+      "props": [
+        1,
+        1,
+        1
+      ],
+      "trees": {
+        "broadleaf": [
+          "tree_a",
+          "tree_b",
+          "pine_a",
+          "tree_b"
+        ],
+        "evergreen": [
+          "pine_a",
+          "tree_b",
+          "pine_b",
+          "pine_a",
+          "dead_tree"
+        ]
+      }
+    },
+    {
+      "id": "reedwood",
+      "hunt_targets": ["borg", "mirage"],
+      "name_key": "port.stages.reedwood.name",
+      "outer": 120,
+      "unlock": {
+        "event": "boss_kill",
+        "target": "borg"
+      },
+      "ground": [
+        0.79,
+        0.89,
+        0.78
+      ],
+      "props": [
+        0.87,
+        0.92,
+        0.87
+      ],
+      "trees": {
+        "broadleaf": [
+          "tree_a",
+          "tree_b",
+          "pine_a",
+          "tree_b"
+        ],
+        "evergreen": [
+          "pine_a",
+          "tree_b",
+          "pine_b",
+          "pine_a",
+          "dead_tree"
+        ]
+      }
+    },
+    {
+      "id": "citadel",
+      "hunt_targets": ["borg", "ark_04"],
+      "name_key": "port.stages.citadel.name",
+      "inner": 120,
+      "outer": 195,
+      "unlock": {
+        "event": "boss_kill",
+        "target": "mirage"
+      },
+      "ground": [
+        0.5925,
+        0.7209,
+        0.5772
+      ],
+      "props": [
+        0.7,
+        0.79,
+        0.72
+      ],
+      "trees": {
+        "broadleaf": [
+          "tree_a",
+          "tree_b",
+          "pine_a",
+          "tree_b"
+        ],
+        "evergreen": [
+          "pine_a",
+          "tree_b",
+          "pine_b",
+          "pine_a",
+          "dead_tree"
+        ]
+      }
+    }
+  ]
+}

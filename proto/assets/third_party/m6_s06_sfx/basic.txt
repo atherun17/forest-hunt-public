@@ -1,0 +1,8 @@
+Name: Basic Spell Impacts
+Author: lentikula
+Source: https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx
+License: CC0 1.0 Universal
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Official page directly checked: 2026-11-27
+Archive: 150gameeffectsounds.zip
+Distribution: https://opengameart.org/content/150-combat-sound-effects; LICENSES.txt original source IDs s06/s07; author official page independently checked.

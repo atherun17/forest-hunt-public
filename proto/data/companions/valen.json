@@ -1,0 +1,405 @@
+{
+  "threat_mult": 1.2,
+  "_doc": "동료 데이터: 발렌. 구조 설명은 _template.json. 로더는 M3-C01. 수치는 시작값.",
+  "schema_version": 1,
+  "id": "valen",
+  "name_ko": "발렌",
+  "name_en": "Valen",
+  "facility": "guild",
+  "new_ids": [
+    "briar_alpha_mane",
+    "borg_hide"
+  ],
+  "unlock": {
+    "quest_id": "recruit_valen_meadow_training",
+    "region": "meadow",
+    "type": "kill_target",
+    "summary_ko": "1구역 목초지 훈련 의뢰. 발렌과 함께 들개 우두머리를 잡는다.",
+    "requires": [
+      "region_open:meadow"
+    ],
+    "completion": {
+      "kind": "kill_target",
+      "target": "miniboss_briar_alpha",
+      "count": 1,
+      "time_sec": 0,
+      "fail": "retry_free"
+    },
+    "reward": {
+      "gold": 200,
+      "items": []
+    }
+  },
+  "modes": {
+    "side": {
+      "role_ko": "방패로 사냥감과 무리의 주의를 끌어 영웅이 옆구리를 치게 한다.",
+      "behavior": {
+        "follow": {
+          "hero_distance_m": 2.5,
+          "leash_m": 12.0,
+          "catchup_speed_mult": 1.25
+        },
+        "attack": {
+          "engage_range_m": 2.0,
+          "target_rule": "hero_target",
+          "prefers": "melee_front"
+        },
+        "evade": {
+          "on_telegraph": true,
+          "reaction_sec": 0.35
+        }
+      },
+      "numbers": {
+        "aggro_range_m": 7.0,
+        "evade_cooldown_sec": 3.0,
+        "evade_dist_m": 2.0,
+        "evade_iframes_sec": 0.25,
+        "gather_time_mult": 1.0,
+        "hero_regen_per_sec": 0.0,
+        "hero_regen_radius_m": 0.0,
+        "est_dps_vs_hero_ratio": 0.16
+      }
+    },
+    "hearth": {
+      "role_ko": "다음 습격에서 가장 센 방향의 입구를 막고 서서 일반 적의 절반을 붙든다.",
+      "stands_at": "front_gate_strongest",
+      "numbers": {
+        "keeper_hp": 330,
+        "keeper_hit_share": 1.0,
+        "keeper_respawn_sec": 30,
+        "own_dps": 8,
+        "gate_block_ratio": 0.5,
+        "gate_hold_attackers": 3,
+        "gate_open_sec_on_down": 15,
+        "repair_hp_per_sec": 0,
+        "repair_cap_ratio_per_run": 0,
+        "hero_regen_in_hearth_per_sec": 0,
+        "tower_damage_mult": 1.0,
+        "tower_interval_mult": 1.0,
+        "tower_hp_mult": 1.0,
+        "hearth_damage_taken_mult": 1.0,
+        "barrier_shield_hp": 0
+      }
+    }
+  },
+  "base_stats": {
+    "hp": 220,
+    "move_speed_mps": 4.6,
+    "collider_radius_m": 0.45,
+    "armor_flat": 1,
+    "downed": {
+      "revive_by_hero_hold_sec": 2.0,
+      "revive_range_m": 2.0,
+      "auto_return_sec": 25,
+      "revive_hp_ratio": 0.5,
+      "invulnerable_sec": 2.0,
+      "max_downs_per_run": 3
+    }
+  },
+  "skills": [
+    {
+      "slot": "attack",
+      "id": "valen_sword",
+      "name_key": "companion.valen.attack",
+      "kind": "attack",
+      "numbers": {
+        "damage": 10,
+        "swing_sec": 0.50
+      },
+      "cooldown_sec": 1.25,
+      "range_m": 1.15,
+      "duration_sec": 0,
+      "target_rule": "hero_target",
+      "usable_in_hearth": false,
+      "unlock": {
+        "bond_level": 1,
+        "gold": 0,
+        "materials": []
+      }
+    },
+    {
+      "slot": "basic",
+      "id": "valen_sword_chain",
+      "name_key": "companion.valen.skill_basic",
+      "kind": "combo",
+      "numbers": {
+        "damage": 4,
+        "damage_per_bond": 1,
+        "swings": 5,
+        "swing_sec": 0.24,
+        "stun_sec": 1.0
+      },
+      "cooldown_sec": 8.0,
+      "range_m": 1.15,
+      "target_rule": "hero_target",
+      "usable_in_hearth": false,
+      "unlock": {
+        "bond_level": 1,
+        "gold": 0,
+        "materials": []
+      }
+    },
+    {
+      "slot": "unique",
+      "id": "valen_shield_charge",
+      "name_key": "companion.valen.skill_unique",
+      "kind": "shield_charge",
+      "numbers": {
+        "min_run_m": 1.5,
+        "windup_sec": 0.24,
+        "recovery_sec": 0.46,
+        "run_sec": 1.2,
+        "damage_per_m": 2.5,
+        "stomp_radius_m": 3.0,
+        "stomp_rank_radius_m": 4.0,
+        "stomp_rank_bond": 5,
+        "stun_sec": 1.0,
+        "force_sec": 3.0,
+        "hold_hp_ratio": 0.35
+      },
+      "cooldown_sec": 20.0,
+      "range_m": 8.0,
+      "target_rule": "hero_target",
+      "usable_in_hearth": false,
+      "unlock": {
+        "bond_level": 2,
+        "gold": 0,
+        "materials": [
+          {
+            "id": "briar_alpha_mane",
+            "count": 2
+          },
+          {
+            "id": "briar_fang",
+            "count": 3
+          },
+          {
+            "id": "boar_tusk",
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "slot": "ultimate",
+      "id": "valen_knight_wall",
+      "name_ko": "기사의 벽",
+      "kind": "barrier",
+      "numbers": {
+        "damage": 30,
+        "tick_sec": 0,
+        "aoe_radius_m": 5.0,
+        "heal_hero_hp": 0,
+        "heal_hearth_hp": 0,
+        "shield_hp": 0,
+        "taunt_max_targets": 3,
+        "damage_taken_mult": 0.6,
+        "summon_count": 0,
+        "summon_hp": 0,
+        "buff_mult": 1.0,
+        "cleanse": false
+      },
+      "cooldown_sec": 90.0,
+      "range_m": 5.0,
+      "duration_sec": 6.0,
+      "target_rule": "ground_point_near_hero",
+      "usable_in_hearth": false,
+      "unlock": {
+        "bond_level": 3,
+        "gold": 0,
+        "materials": [
+          {
+            "id": "borg_hide",
+            "count": 2
+          },
+          {
+            "id": "boar_tusk",
+            "count": 28
+          },
+          {
+            "id": "briar_fang",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "growth": [
+    {
+      "bond_level": 1,
+      "act": 1,
+      "opens": [
+        "skill:basic"
+      ],
+      "stat_mult": {
+        "hp_mult": 1.0,
+        "damage_mult": 1.0,
+        "heal_mult": 1.0,
+        "cooldown_mult": 1.0,
+        "hearth_effect_mult": 1.0
+      }
+    },
+    {
+      "bond_level": 2,
+      "act": 1,
+      "opens": [
+        "skill:unique",
+        "scene:bond_2"
+      ],
+      "stat_mult": {
+        "hp_mult": 1.1,
+        "damage_mult": 1.1,
+        "heal_mult": 1.1,
+        "cooldown_mult": 0.95,
+        "hearth_effect_mult": 1.1
+      }
+    },
+    {
+      "bond_level": 3,
+      "act": 1,
+      "opens": [
+        "skill:ultimate",
+        "scene:bond_3"
+      ],
+      "stat_mult": {
+        "hp_mult": 1.2,
+        "damage_mult": 1.2,
+        "heal_mult": 1.2,
+        "cooldown_mult": 0.9,
+        "hearth_effect_mult": 1.2
+      }
+    },
+    {
+      "bond_level": 4,
+      "act": 2,
+      "opens": [
+        "scene:bond_4"
+      ],
+      "stat_mult": {
+        "hp_mult": 1.35,
+        "damage_mult": 1.35,
+        "heal_mult": 1.35,
+        "cooldown_mult": 0.88,
+        "hearth_effect_mult": 1.35
+      }
+    },
+    {
+      "bond_level": 5,
+      "act": 3,
+      "opens": [
+        "scene:bond_5",
+        "rank:valen_shield_charge",
+        "rank:valen_knight_wall"
+      ],
+      "stat_mult": {
+        "hp_mult": 1.5,
+        "damage_mult": 1.5,
+        "heal_mult": 1.5,
+        "cooldown_mult": 0.85,
+        "hearth_effect_mult": 1.5
+      }
+    }
+  ],
+  "bond": {
+    "max_level": 5,
+    "thresholds": [
+      0,
+      10,
+      30,
+      70,
+      120
+    ],
+    "act_cap": [
+      {
+        "act": 1,
+        "max_level": 3
+      },
+      {
+        "act": 2,
+        "max_level": 4
+      },
+      {
+        "act": 3,
+        "max_level": 5
+      }
+    ],
+    "sources": {
+      "expedition_side": 5,
+      "expedition_hearth": 3,
+      "hearth_talk": 4,
+      "favorite_food": 6,
+      "other_food": 2
+    },
+    "favorite_food": {
+      "dish_id": "hunter_stew",
+      "name_ko": "목살 스튜",
+      "status": "proposal"
+    }
+  },
+  "join_event": {
+    "trial_kind": "kill_pack",
+    "duration_sec": 0,
+    "time_limit_sec": 45,
+    "target_count": 8,
+    "enemy_pool": [
+      "briar_wolf"
+    ],
+    "concurrent_enemy_max": 3,
+    "signal_radius_m": 3.0,
+    "signal_minimap_ping_m": 0,
+    "signal_window_sec": {
+      "earliest": 120,
+      "latest": 420
+    },
+    "weight": 1.0,
+    "fail_rule": "retry_once_per_run",
+    "join_bond_points": 2
+  },
+  "dialog_keys": {
+    "join_signal": "companion.valen.join_signal",
+    "trial_start": "companion.valen.trial_start",
+    "trial_clear": "companion.valen.trial_clear",
+    "trial_fail": "companion.valen.trial_fail",
+    "recruit": [
+      "companion.valen.recruit_offer",
+      "companion.valen.recruit_progress",
+      "companion.valen.recruit_join",
+      "companion.valen.recruit_pick_side",
+      "companion.valen.recruit_pick_hearth"
+    ],
+    "pick_side": "companion.valen.pick_side",
+    "pick_hearth": "companion.valen.pick_hearth",
+    "hearth_stay": "companion.valen.hearth_stay",
+    "bond": [
+      "companion.valen.bond_2",
+      "companion.valen.bond_3",
+      "companion.valen.bond_4",
+      "companion.valen.bond_5"
+    ],
+    "hearth_talk": [
+      "companion.valen.hearth_talk_1",
+      "companion.valen.hearth_talk_2",
+      "companion.valen.hearth_talk_3"
+    ],
+    "favorite_food": "companion.valen.favorite_food",
+    "skill_basic": "companion.valen.skill_basic",
+    "skill_unique": "companion.valen.skill_unique",
+    "skill_ultimate": "companion.valen.skill_ultimate",
+    "downed": "companion.valen.downed",
+    "revived": "companion.valen.revived"
+  },
+  "appearance": {
+    "model_path": "res://assets/models/valen.glb",
+    "model_status": "exists",
+    "collision_radius_m": 0.45,
+    "standing": {
+      "neutral": "res://assets/standing/valen_neutral.png",
+      "smile": "res://assets/standing/valen_smile.png",
+      "serious": "res://assets/standing/valen_serious.png",
+      "surprised": "res://assets/standing/valen_surprised.png"
+    },
+    "standing_status": "missing",
+    "color_accent": "#7F93AD"
+  },
+  "balance_notes": "검 평타와 연속 베기 수치는 CMP-V01의 시작값. 연속 베기는 끝까지 대상을 붙잡으면 한 번 더 길게 비틀거리게 해 예준이 옆을 잡을 틈을 준다."
+}

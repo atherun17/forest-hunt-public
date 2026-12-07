@@ -1,0 +1,464 @@
+{
+  "whetstone": {
+    "id": "keen_whetstone",
+    "name": "예리한 숫돌",
+    "category": "패시브",
+    "description": "모든 무기가 주는 피해를 높입니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "damage_multiplier_add": 0.12,
+        "card_text": "피해 +12%"
+      },
+      {
+        "level": 2,
+        "damage_multiplier_add": 0.24,
+        "card_text": "피해 +24%"
+      },
+      {
+        "level": 3,
+        "damage_multiplier_add": 0.36,
+        "card_text": "피해 +36%"
+      },
+      {
+        "level": 4,
+        "damage_multiplier_add": 0.48,
+        "card_text": "피해 +48%"
+      },
+      {
+        "level": 5,
+        "damage_multiplier_add": 0.6,
+        "card_text": "피해 +60%"
+      }
+    ]
+  },
+  "feather": {
+    "id": "wind_feather",
+    "name": "바람의 깃털",
+    "category": "패시브",
+    "description": "다음 공격까지 기다리는 시간이 줄어듭니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "cooldown_reduction_add": 0.08,
+        "card_text": "재사용 시간 −8%"
+      },
+      {
+        "level": 2,
+        "cooldown_reduction_add": 0.16,
+        "card_text": "재사용 시간 −16%"
+      },
+      {
+        "level": 3,
+        "cooldown_reduction_add": 0.24,
+        "card_text": "재사용 시간 −24%"
+      },
+      {
+        "level": 4,
+        "cooldown_reduction_add": 0.32,
+        "card_text": "재사용 시간 −32%"
+      },
+      {
+        "level": 5,
+        "cooldown_reduction_add": 0.4,
+        "card_text": "재사용 시간 −40%"
+      }
+    ]
+  },
+  "echo_crystal": {
+    "id": "echo_crystal",
+    "name": "메아리의 수정",
+    "category": "패시브",
+    "description": "한 번 공격할 때 무기마다 타격 횟수나 발사체가 늘어납니다.",
+    "max_level": 3,
+    "levels": [
+      {
+        "level": 1,
+        "extra_projectiles": 1,
+        "card_text": "발사·타격 +1"
+      },
+      {
+        "level": 2,
+        "extra_projectiles": 2,
+        "card_text": "발사·타격 +2"
+      },
+      {
+        "level": 3,
+        "extra_projectiles": 3,
+        "card_text": "발사·타격 +3"
+      }
+    ]
+  },
+  "seal_of_expansion": {
+    "id": "seal_of_expansion",
+    "name": "확산의 인장",
+    "category": "패시브",
+    "description": "베기와 공전, 폭발이 더 넓은 범위를 덮습니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "area_multiplier_add": 0.12,
+        "card_text": "범위 +12%"
+      },
+      {
+        "level": 2,
+        "area_multiplier_add": 0.24,
+        "card_text": "범위 +24%"
+      },
+      {
+        "level": 3,
+        "area_multiplier_add": 0.36,
+        "card_text": "범위 +36%"
+      },
+      {
+        "level": 4,
+        "area_multiplier_add": 0.48,
+        "card_text": "범위 +48%"
+      },
+      {
+        "level": 5,
+        "area_multiplier_add": 0.6,
+        "card_text": "범위 +60%"
+      }
+    ]
+  },
+  "stride": {
+    "id": "moonlit_stride",
+    "name": "달빛 가속",
+    "category": "패시브",
+    "description": "이동 속도가 빨라집니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "move_speed_multiplier_add": 0.08,
+        "card_text": "이동 속도 +8%"
+      },
+      {
+        "level": 2,
+        "move_speed_multiplier_add": 0.16,
+        "card_text": "이동 속도 +16%"
+      },
+      {
+        "level": 3,
+        "move_speed_multiplier_add": 0.24,
+        "card_text": "이동 속도 +24%"
+      },
+      {
+        "level": 4,
+        "move_speed_multiplier_add": 0.32,
+        "card_text": "이동 속도 +32%"
+      },
+      {
+        "level": 5,
+        "move_speed_multiplier_add": 0.4,
+        "card_text": "이동 속도 +40%"
+      }
+    ]
+  },
+  "weakspot_insight": {
+    "id": "weakspot_insight",
+    "name": "약점 간파",
+    "category": "패시브",
+    "description": "보스 부위에 더 큰 피해를 줍니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "part_damage_multiplier_add": 0.18,
+        "card_text": "부위 피해 +18%"
+      },
+      {
+        "level": 2,
+        "part_damage_multiplier_add": 0.36,
+        "card_text": "부위 피해 +36%"
+      },
+      {
+        "level": 3,
+        "part_damage_multiplier_add": 0.54,
+        "card_text": "부위 피해 +54%"
+      },
+      {
+        "level": 4,
+        "part_damage_multiplier_add": 0.72,
+        "card_text": "부위 피해 +72%"
+      },
+      {
+        "level": 5,
+        "part_damage_multiplier_add": 0.9,
+        "card_text": "부위 피해 +90%"
+      }
+    ]
+  },
+  "starlit_luck": {
+    "id": "starlit_luck",
+    "name": "별의 행운",
+    "category": "패시브",
+    "description": "치명타가 더 자주, 더 강하게 터집니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "crit_chance_add": 0.05,
+        "crit_damage_multiplier_add": 0.15,
+        "card_text": "치명 확률 +5% · 치명 피해 +15%"
+      },
+      {
+        "level": 2,
+        "crit_chance_add": 0.1,
+        "crit_damage_multiplier_add": 0.3,
+        "card_text": "치명 확률 +10% · 치명 피해 +30%"
+      },
+      {
+        "level": 3,
+        "crit_chance_add": 0.15,
+        "crit_damage_multiplier_add": 0.45,
+        "card_text": "치명 확률 +15% · 치명 피해 +45%"
+      },
+      {
+        "level": 4,
+        "crit_chance_add": 0.2,
+        "crit_damage_multiplier_add": 0.6,
+        "card_text": "치명 확률 +20% · 치명 피해 +60%"
+      },
+      {
+        "level": 5,
+        "crit_chance_add": 0.25,
+        "crit_damage_multiplier_add": 0.75,
+        "card_text": "치명 확률 +25% · 치명 피해 +75%"
+      }
+    ]
+  },
+  "ancient_plate": {
+    "id": "ancient_plate",
+    "name": "고대인의 갑주",
+    "category": "패시브",
+    "description": "받는 피해를 줄이고 최대 체력을 높입니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "armor_flat": 2,
+        "max_hp_flat": 15,
+        "card_text": "방어 +2 · 최대 체력 +15"
+      },
+      {
+        "level": 2,
+        "armor_flat": 4,
+        "max_hp_flat": 30,
+        "card_text": "방어 +4 · 최대 체력 +30"
+      },
+      {
+        "level": 3,
+        "armor_flat": 6,
+        "max_hp_flat": 45,
+        "card_text": "방어 +6 · 최대 체력 +45"
+      },
+      {
+        "level": 4,
+        "armor_flat": 8,
+        "max_hp_flat": 60,
+        "card_text": "방어 +8 · 최대 체력 +60"
+      },
+      {
+        "level": 5,
+        "armor_flat": 10,
+        "max_hp_flat": 75,
+        "card_text": "방어 +10 · 최대 체력 +75"
+      }
+    ]
+  },
+  "dew_of_life": {
+    "id": "dew_of_life",
+    "name": "생명의 이슬",
+    "category": "패시브",
+    "description": "시간이 지나면 체력이 차오릅니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "hp_regen_per_sec": 0.8,
+        "card_text": "초당 회복 +0.8"
+      },
+      {
+        "level": 2,
+        "hp_regen_per_sec": 1.6,
+        "card_text": "초당 회복 +1.6"
+      },
+      {
+        "level": 3,
+        "hp_regen_per_sec": 2.4,
+        "card_text": "초당 회복 +2.4"
+      },
+      {
+        "level": 4,
+        "hp_regen_per_sec": 3.2,
+        "card_text": "초당 회복 +3.2"
+      },
+      {
+        "level": 5,
+        "hp_regen_per_sec": 4,
+        "card_text": "초당 회복 +4"
+      }
+    ]
+  },
+  "magnet": {
+    "id": "magnet_rune",
+    "name": "자석의 룬",
+    "category": "패시브",
+    "description": "더 멀리서 경험치 보석을 끌어당깁니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "pickup_radius_multiplier_add": 0.3,
+        "card_text": "흡수 반경 +30%"
+      },
+      {
+        "level": 2,
+        "pickup_radius_multiplier_add": 0.6,
+        "card_text": "흡수 반경 +60%"
+      },
+      {
+        "level": 3,
+        "pickup_radius_multiplier_add": 0.9,
+        "card_text": "흡수 반경 +90%"
+      },
+      {
+        "level": 4,
+        "pickup_radius_multiplier_add": 1.2,
+        "card_text": "흡수 반경 +120%"
+      },
+      {
+        "level": 5,
+        "pickup_radius_multiplier_add": 1.5,
+        "card_text": "흡수 반경 +150%"
+      }
+    ]
+  },
+  "tablet_of_wisdom": {
+    "id": "tablet_of_wisdom",
+    "name": "지혜의 서판",
+    "category": "패시브",
+    "description": "보석 하나로 얻는 경험치가 늘어납니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "xp_gain_multiplier_add": 0.12,
+        "card_text": "경험치 +12%"
+      },
+      {
+        "level": 2,
+        "xp_gain_multiplier_add": 0.24,
+        "card_text": "경험치 +24%"
+      },
+      {
+        "level": 3,
+        "xp_gain_multiplier_add": 0.36,
+        "card_text": "경험치 +36%"
+      },
+      {
+        "level": 4,
+        "xp_gain_multiplier_add": 0.48,
+        "card_text": "경험치 +48%"
+      },
+      {
+        "level": 5,
+        "xp_gain_multiplier_add": 0.6,
+        "card_text": "경험치 +60%"
+      }
+    ]
+  },
+  "piercing_tip": {
+    "id": "piercing_tip",
+    "name": "관통의 화살촉",
+    "category": "패시브",
+    "description": "투사체가 빨라지고 더 많은 적을 꿰뚫습니다.",
+    "max_level": 3,
+    "levels": [
+      {
+        "level": 1,
+        "extra_pierce": 1,
+        "projectile_speed_multiplier_add": 0.12,
+        "card_text": "관통 +1 · 탄속 +12%"
+      },
+      {
+        "level": 2,
+        "extra_pierce": 2,
+        "projectile_speed_multiplier_add": 0.24,
+        "card_text": "관통 +2 · 탄속 +24%"
+      },
+      {
+        "level": 3,
+        "extra_pierce": 3,
+        "projectile_speed_multiplier_add": 0.36,
+        "card_text": "관통 +3 · 탄속 +36%"
+      }
+    ]
+  },
+  "resonance_bell": {
+    "id": "resonance_bell",
+    "name": "공명의 종",
+    "category": "패시브",
+    "description": "무기의 효과가 오래 남습니다.",
+    "max_level": 5,
+    "levels": [
+      {
+        "level": 1,
+        "duration_multiplier_add": 0.15,
+        "card_text": "지속 시간 +15%"
+      },
+      {
+        "level": 2,
+        "duration_multiplier_add": 0.3,
+        "card_text": "지속 시간 +30%"
+      },
+      {
+        "level": 3,
+        "duration_multiplier_add": 0.45,
+        "card_text": "지속 시간 +45%"
+      },
+      {
+        "level": 4,
+        "duration_multiplier_add": 0.6,
+        "card_text": "지속 시간 +60%"
+      },
+      {
+        "level": 5,
+        "duration_multiplier_add": 0.75,
+        "card_text": "지속 시간 +75%"
+      }
+    ]
+  },
+  "hunters_pouch": {
+    "id": "hunters_pouch",
+    "name": "사냥꾼의 주머니",
+    "category": "패시브",
+    "description": "부위 재료를 추가로 얻을 확률과 파편 획득량이 늘어납니다.",
+    "max_level": 3,
+    "levels": [
+      {
+        "level": 1,
+        "bonus_part_drop_chance_add": 0.2,
+        "fragment_gain_multiplier_add": 0.15,
+        "card_text": "추가 드롭 확률 +20% · 파편 +15%"
+      },
+      {
+        "level": 2,
+        "bonus_part_drop_chance_add": 0.4,
+        "fragment_gain_multiplier_add": 0.3,
+        "card_text": "추가 드롭 확률 +40% · 파편 +30%"
+      },
+      {
+        "level": 3,
+        "bonus_part_drop_chance_add": 0.6,
+        "fragment_gain_multiplier_add": 0.45,
+        "card_text": "추가 드롭 확률 +60% · 파편 +45%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "version": 1,
+  "_assumptions": [
+    "요리는 리나의 여관(GDD 7.4)에서 레시피를 해금한 뒤 재료와 금화를 내고 만든다. 만든 요리는 다음 원정 1회에만 적용되고(port_services.json meals와 같은 흐름), 원정 하나에 요리 하나만 켜진다.",
+    "버프는 있으면 기분 좋고 없어도 되는 크기로 잡았다. 기준: 영웅 체력 120, 이동 속도 5.0m/s, 줍기 반경 3.5m(run.json player_defaults), 대시 쿨다운 0.8초(manual_blade.json), 결계석 체력 900(run_rules.json hearth), 치명 확률 5%. 크기: 체력 +21%(25), 이동 +6%, 대시 쿨다운 -10%(0.8초에서 0.72초), 줍기 반경 +30%, 결계석 체력 +10%(90), 치명 +4%p, 결계석 회복 초당 0.4(700초 판에서 약 280, 결계석 체력의 31%), 영웅 회복 초당 0.25(같은 판에서 약 175).",
+    "구역마다 역할을 나눴다. 1구역: 방어(목살 스튜) / 이동(꿀벌집 밀빵) / 결계석(들풀 보리죽). 2구역: 방어·회복(갈대 심 데침) / 이동(안개 조개 수프) / 줍기·경제(수련 젤리). 3구역: 방어·회복(이끼 약초차) / 결계석(화덕 꼬치구이) / 공격(별빛 날개구이). 3구역은 이동을 이미 두 구역이 가졌으므로 마지막 하나를 공격으로 잡았다.",
+    "좋아하는 요리(docs/story/settings.md 제안): 발렌=목살 스튜(hunter_stew), 카일=꿀벌집 밀빵(honey_bread), 세라=이끼 약초차(moss_herb_tea). favorite_of 필드로 표시했다. 유대 가산 수치는 이 파일 범위 밖이다.",
+    "해금: region_open은 그 구역이 열리면 바로, boss_first_kill은 그 큰 사냥감 첫 토벌 뒤에 열린다. 구역마다 사냥감 소재를 쓰는 요리는 하나씩이고(목살, 맑은 수액, 성수 심장핵) 그 요리가 그 사냥감 첫 토벌에 열린다. 나머지 둘은 채집물과 잡몹 소재만 쓰므로 구역에 처음 들어간 판 뒤에 바로 만들 수 있다.",
+    "기존 port_services.json meals.hunter_stew(금화 0, wardens_vine_tail 1, 최대 체력 25, 방어 1)는 id와 효과를 그대로 두고 목살 스튜로 옮긴다. 달라지는 것은 금화 0에서 50, 재료에 들풀 2와 멧돼지 이빨 2가 더해지는 것뿐이다. 목살의 id는 wardens_vine_tail(act1-text 이름 '보르그의 목살', 시장 70금)이며 gear.json 메모의 borg_neck_meat는 같은 물건이라 새 id를 만들지 않는다.",
+    "buff는 {stat, value, kind} 배열이다. kind=add는 해당 값에 더하고, mult는 곱한다(dash_cooldown_mult 0.9는 manual_blade dash_cooldown_sec * 0.9, gear.json의 같은 키).",
+    "금화 수수료는 판당 수입 약 800(gear.json 가정) 대비 구역 1은 4~6%, 구역 2는 10~12%, 구역 3은 19~28%다. 장비 제작 금화와 경쟁하지 않는 작은 지출로 잡았다.",
+    "요리 재료도 장비와 같은 소재 창고를 쓴다. curve_check는 요리 한 개만 보며, 같은 구역 장비 1단과 소재를 나눠 쓰는 경쟁(특히 들풀, 별빛 돌)은 gear.json curve_check의 판수에 더해 보아야 한다."
+  ],
+  "new_stat_keys": {
+    "hearth_max_hp_flat": "결계석 최대 체력에 더함(cross_recipes.json _effect_keys에 정의되어 있고 .gd에는 아직 없음). 구현 필요.",
+    "hearth_regen_per_sec": "결계석 초당 회복(cross_recipes.json에 정의되어 있고 .gd에는 아직 없음). 구현 필요.",
+    "dash_cooldown_mult": "manual_blade.dash_cooldown_sec에 곱함(gear.json에 정의되어 있고 .gd에는 아직 없음). 구현 필요."
+  },
+  "existing_stat_keys": [
+    "max_hp_flat",
+    "armor_flat",
+    "move_speed_multiplier_add",
+    "pickup_radius_multiplier_add",
+    "hp_regen_per_sec",
+    "heal_efficiency_multiplier_add",
+    "crit_chance_add"
+  ],
+  "recipes": [
+    {
+      "id": "herb_porridge",
+      "name_ko": "들풀 보리죽",
+      "name_en": "Herb Barley Porridge",
+      "region": "meadow",
+      "role": "hearth",
+      "unlock": {
+        "event": "region_open",
+        "target": "meadow"
+      },
+      "ingredients": {
+        "meadow_herb": 4,
+        "windmill_wheat": 2
+      },
+      "gold_cost": 30,
+      "buff": [
+        {
+          "stat": "hearth_max_hp_flat",
+          "value": 90,
+          "kind": "add"
+        }
+      ],
+      "duration": "next_expedition",
+      "description_ko": "들풀과 밀을 푹 끓인 죽. 든든하게 먹고 나가면 결계석이 한 번 더 버틴다."
+    },
+    {
+      "id": "honey_bread",
+      "name_ko": "꿀벌집 밀빵",
+      "name_en": "Honeycomb Wheat Bread",
+      "region": "meadow",
+      "role": "mobility",
+      "unlock": {
+        "event": "region_open",
+        "target": "meadow"
+      },
+      "ingredients": {
+        "honeycomb": 2,
+        "windmill_wheat": 3
+      },
+      "gold_cost": 40,
+      "buff": [
+        {
+          "stat": "move_speed_multiplier_add",
+          "value": 0.06,
+          "kind": "add"
+        }
+      ],
+      "duration": "next_expedition",
+      "description_ko": "꿀을 바른 밀빵. 한 손으로 먹으며 뛰어도 발걸음이 가볍다.",
+      "favorite_of": "kyle"
+    },
+    {
+      "id": "hunter_stew",
+      "name_ko": "목살 스튜",
+      "name_en": "Neck-Meat Stew",
+      "region": "meadow",
+      "role": "defense",
+      "unlock": {
+        "event": "boss_first_kill",
+        "target": "borg"
+      },
+      "ingredients": {
+        "wardens_vine_tail": 1,
+        "meadow_herb": 2,
+        "boar_tusk": 2
+      },
+      "gold_cost": 50,
+      "buff": [
+        {
+          "stat": "max_hp_flat",
+          "value": 25,
+          "kind": "add"
+        },
+        {
+          "stat": "armor_flat",
+          "value": 1,
+          "kind": "add"
+        }
+      ],
+      "duration": "next_expedition",
+      "description_ko": "보르그 목살을 푹 삶은 스튜. 맞아도 한 번 더 버틴다.",
+      "favorite_of": "valen",
+      "migrated_from": "port_services.json meals.hunter_stew"
+    },
+    {
+      "id": "clam_soup",
+      "name_ko": "안개 조개 수프",
+      "name_en": "Mist Clam Soup",
+      "region": "reedwood",
+      "role": "mobility",
+      "unlock": {
+        "event": "region_open",
+        "target": "reedwood"
+      },
+      "ingredients": {
+        "river_clam": 3,
+        "water_lily": 1,
+        "mistfrog_gland": 2
+      },
+      "gold_cost": 80,
+      "buff": [
+        {
+          "stat": "dash_cooldown_mult",
+          "value": 0.9,
+          "kind": "mult"
+        }
+      ],
+      "duration": "next_expedition",
+      "description_ko": "뜨끈한 조개 수프. 몸이 풀려 대시를 더 자주 쓸 수 있다."
+    },
+    {
+      "id": "reed_pith_stew",
+      "name_ko": "갈대 심 데침",
+      "name_en": "Blanched Reed Pith",
+      "region": "reedwood",
+      "role": "defense",
+      "unlock": {
+        "event": "boss_first_kill",
+        "target": "mirage"
+      },
+      "ingredients": {
+        "reed_pith": 3,
+        "leech_jelly": 3,
+        "mirage_fin_sap": 1
+      },
+      "gold_cost": 100,
+      "buff": [
+        {
+          "stat": "hp_regen_per_sec",
+          "value": 0.25,
+          "kind": "add"
+        }
+      ],
+      "duration": "next_expedition",
+      "description_ko": "맑은 수액을 곁들인 갈대 심 요리. 걷는 동안 상처가 천천히 아문다."
+    },
+    {
+      "id": "lily_jelly",
+      "name_ko": "수련 젤리",
+      "name_en": "Water Lily Jelly",
+      "region": "reedwood",
+      "role": "economy",
+      "unlock": {
+        "event": "region_open",
+        "target": "reedwood"
+      },
+      "ingredients": {
+        "water_lily": 3,
+        "reed_lizard_scale": 3
+      },
+      "gold_cost": 90,
+      "buff": [
+        {
+          "stat": "pickup_radius_multiplier_add",
+          "value": 0.3,
+          "kind": "add"
+        }
+      ],
+      "duration": "next_expedition",
+      "description_ko": "향긋한 젤리. 눈이 밝아져 보석을 더 멀리서 줍는다."
+    },
+    {
+      "id": "moss_herb_tea",
+      "name_ko": "이끼 약초차",
+      "name_en": "Moss Herb Tea",
+      "region": "citadel",
+      "role": "defense",
+      "unlock": {
+        "event": "region_open",
+        "target": "citadel"
+      },
+      "ingredients": {
+        "moss_herb": 3,
+        "starlight_stone": 1
+      },
+      "gold_cost": 150,
+      "buff": [
+        {
+          "stat": "heal_efficiency_multiplier_add",
+          "value": 0.3,
+          "kind": "add"
+        }
+      ],
+      "duration": "next_expedition",
+      "description_ko": "쌉싸름한 약초차. 회복 효과가 한결 잘 듣는다.",
+      "favorite_of": "sera"
+    },
+    {
+      "id": "cog_skewer",
+      "name_ko": "화덕 꼬치구이",
+      "name_en": "Hearth-Side Skewer",
+      "region": "citadel",
+      "role": "hearth",
+      "unlock": {
+        "event": "region_open",
+        "target": "citadel"
+      },
+      "ingredients": {
+        "rusty_cog": 2,
+        "ore_beetle_shard": 4
+      },
+      "gold_cost": 180,
+      "buff": [
+        {
+          "stat": "hearth_regen_per_sec",
+          "value": 0.4,
+          "kind": "add"
+        }
+      ],
+      "duration": "next_expedition",
+      "description_ko": "녹슨 톱니를 꼬치 삼아 구운 딱정벌레. 결계석 빛이 천천히 되살아난다."
+    },
+    {
+      "id": "wing_roast",
+      "name_ko": "별빛 날개구이",
+      "name_en": "Starlight Wing Roast",
+      "region": "citadel",
+      "role": "offense",
+      "unlock": {
+        "event": "boss_first_kill",
+        "target": "akra"
+      },
+      "ingredients": {
+        "mutant_wing": 4,
+        "starlight_stone": 2,
+        "akra_heart_core": 1
+      },
+      "gold_cost": 220,
+      "buff": [
+        {
+          "stat": "crit_chance_add",
+          "value": 0.04,
+          "kind": "add"
+        }
+      ],
+      "duration": "next_expedition",
+      "description_ko": "별빛 소금을 뿌린 날개구이. 급소가 눈에 잘 들어온다."
+    }
+  ],
+  "curve_check": [
+    {
+      "id": "herb_porridge",
+      "region": "meadow",
+      "ingredients_needed": {
+        "meadow_herb": 4,
+        "windmill_wheat": 2
+      },
+      "expected_supply_per_run": {
+        "meadow_herb": 12.8,
+        "windmill_wheat": 8.0
+      },
+      "runs_to_cook_expected": 0.31,
+      "runs_to_cook_after_failed_run": 0.5,
+      "bottleneck": "meadow_herb",
+      "gold_cost": 30
+    },
+    {
+      "id": "honey_bread",
+      "region": "meadow",
+      "ingredients_needed": {
+        "honeycomb": 2,
+        "windmill_wheat": 3
+      },
+      "expected_supply_per_run": {
+        "honeycomb": 6.4,
+        "windmill_wheat": 8.0
+      },
+      "runs_to_cook_expected": 0.38,
+      "runs_to_cook_after_failed_run": 0.6,
+      "bottleneck": "windmill_wheat",
+      "gold_cost": 40
+    },
+    {
+      "id": "hunter_stew",
+      "region": "meadow",
+      "ingredients_needed": {
+        "wardens_vine_tail": 1,
+        "meadow_herb": 2,
+        "boar_tusk": 2
+      },
+      "expected_supply_per_run": {
+        "wardens_vine_tail": 1.2,
+        "meadow_herb": 12.8,
+        "boar_tusk": 22.4
+      },
+      "runs_to_cook_expected": 0.83,
+      "runs_to_cook_after_failed_run": 0.83,
+      "bottleneck": "wardens_vine_tail",
+      "gold_cost": 50
+    },
+    {
+      "id": "clam_soup",
+      "region": "reedwood",
+      "ingredients_needed": {
+        "river_clam": 3,
+        "water_lily": 1,
+        "mistfrog_gland": 2
+      },
+      "expected_supply_per_run": {
+        "river_clam": 7.2,
+        "water_lily": 11.2,
+        "mistfrog_gland": 24
+      },
+      "runs_to_cook_expected": 0.42,
+      "runs_to_cook_after_failed_run": 0.67,
+      "bottleneck": "river_clam",
+      "gold_cost": 80
+    },
+    {
+      "id": "reed_pith_stew",
+      "region": "reedwood",
+      "ingredients_needed": {
+        "reed_pith": 3,
+        "leech_jelly": 3,
+        "mirage_fin_sap": 1
+      },
+      "expected_supply_per_run": {
+        "reed_pith": 9.6,
+        "leech_jelly": 20.8,
+        "mirage_fin_sap": 1.8
+      },
+      "runs_to_cook_expected": 0.56,
+      "runs_to_cook_after_failed_run": 0.56,
+      "bottleneck": "mirage_fin_sap",
+      "gold_cost": 100
+    },
+    {
+      "id": "lily_jelly",
+      "region": "reedwood",
+      "ingredients_needed": {
+        "water_lily": 3,
+        "reed_lizard_scale": 3
+      },
+      "expected_supply_per_run": {
+        "water_lily": 11.2,
+        "reed_lizard_scale": 28.8
+      },
+      "runs_to_cook_expected": 0.27,
+      "runs_to_cook_after_failed_run": 0.43,
+      "bottleneck": "water_lily",
+      "gold_cost": 90
+    },
+    {
+      "id": "moss_herb_tea",
+      "region": "citadel",
+      "ingredients_needed": {
+        "moss_herb": 3,
+        "starlight_stone": 1
+      },
+      "expected_supply_per_run": {
+        "moss_herb": 9.6,
+        "starlight_stone": 5.6
+      },
+      "runs_to_cook_expected": 0.31,
+      "runs_to_cook_after_failed_run": 0.5,
+      "bottleneck": "moss_herb",
+      "gold_cost": 150
+    },
+    {
+      "id": "cog_skewer",
+      "region": "citadel",
+      "ingredients_needed": {
+        "rusty_cog": 2,
+        "ore_beetle_shard": 4
+      },
+      "expected_supply_per_run": {
+        "rusty_cog": 9.6,
+        "ore_beetle_shard": 19.2
+      },
+      "runs_to_cook_expected": 0.21,
+      "runs_to_cook_after_failed_run": 0.33,
+      "bottleneck": "ore_beetle_shard",
+      "gold_cost": 180
+    },
+    {
+      "id": "wing_roast",
+      "region": "citadel",
+      "ingredients_needed": {
+        "mutant_wing": 4,
+        "starlight_stone": 2,
+        "akra_heart_core": 1
+      },
+      "expected_supply_per_run": {
+        "mutant_wing": 24,
+        "starlight_stone": 5.6,
+        "akra_heart_core": 0.6
+      },
+      "runs_to_cook_expected": 1.67,
+      "runs_to_cook_after_failed_run": 1.67,
+      "bottleneck": "akra_heart_core",
+      "gold_cost": 220
+    }
+  ],
+  "materials_used": [
+    "akra_heart_core",
+    "boar_tusk",
+    "honeycomb",
+    "leech_jelly",
+    "meadow_herb",
+    "mirage_fin_sap",
+    "mistfrog_gland",
+    "moss_herb",
+    "mutant_wing",
+    "ore_beetle_shard",
+    "reed_lizard_scale",
+    "reed_pith",
+    "river_clam",
+    "rusty_cog",
+    "starlight_stone",
+    "wardens_vine_tail",
+    "water_lily",
+    "windmill_wheat"
+  ]
+}

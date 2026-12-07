@@ -1,0 +1,18 @@
+Name: Pop sounds
+Author: cogitollc (OpenGameArt user)
+Source page: https://opengameart.org/content/pop-sounds
+Download URLs:
+https://opengameart.org/sites/default/files/pop1.ogg
+https://opengameart.org/sites/default/files/pop10.ogg
+https://opengameart.org/sites/default/files/pop2.ogg
+https://opengameart.org/sites/default/files/pop3.ogg
+https://opengameart.org/sites/default/files/pop4.ogg
+https://opengameart.org/sites/default/files/pop5.ogg
+https://opengameart.org/sites/default/files/pop6.ogg
+https://opengameart.org/sites/default/files/pop7.ogg
+https://opengameart.org/sites/default/files/pop8.ogg
+https://opengameart.org/sites/default/files/pop9.ogg
+License: CC0 1.0
+License URLs: https://creativecommons.org/publicdomain/zero/1.0
+Attribution (if CC-BY): 'Pop sounds' by cogitollc, https://opengameart.org/content/pop-sounds
+Note: CC0 requires no credit; CC-BY requires credit above.

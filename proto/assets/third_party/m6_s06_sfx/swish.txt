@@ -1,0 +1,7 @@
+Name: Swish - bamboo stick weapon swhoshes
+Author: qubodup
+Source: https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes
+License: CC0 1.0 Universal
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Official page directly checked: 2026-11-27
+Archive: swoshes.7z

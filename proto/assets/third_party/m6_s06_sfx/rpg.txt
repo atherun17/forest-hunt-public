@@ -1,0 +1,7 @@
+Name: 80 CC0 RPG SFX
+Author: rubberduck
+Source: https://opengameart.org/content/80-cc0-rpg-sfx
+License: CC0 1.0 Universal
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Official page directly checked: 2026-11-27
+Archive: 80-CC0-RPG-SFX_0.zip
